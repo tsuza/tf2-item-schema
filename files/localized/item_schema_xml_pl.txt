@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -2867,7 +2867,7 @@ Służy też do podgrzewania zupy.</item_description>
 			<name>Respectless Rubber Glove</name>
 			<defindex>102</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Rękawica</item_type_name>
 			<item_name>Niepoważna gumowa rękawica</item_name>
 			<item_description>Nie ma znaczenia, czy cię szanują czy nie, gdy właśnie płoną.</item_description>
 			<proper_name>false</proper_name>
@@ -2915,7 +2915,7 @@ Służy też do podgrzewania zupy.</item_description>
 			<name>Camera Beard</name>
 			<defindex>103</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Zarost</item_type_name>
+			<item_type_name>Kamera</item_type_name>
 			<item_name>Broda z aparatem</item_name>
 			<item_description>Czy masz coś przeciwko temu, abym odczytał te tajne dokumenty moją brodą?</item_description>
 			<proper_name>false</proper_name>
@@ -2963,7 +2963,7 @@ Służy też do podgrzewania zupy.</item_description>
 			<name>Otolaryngologist&apos;s Mirror</name>
 			<defindex>104</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Lustro na czole</item_type_name>
 			<item_name>Lustro otolaryngologa</item_name>
 			<item_description>My też nie potrafimy tego wymówić.</item_description>
 			<proper_name>false</proper_name>
@@ -4987,7 +4987,7 @@ Działka, które przestały być sterowane, będą wyłączone przez 3 sekundy.<
 			<name>Engineer Welding Mask</name>
 			<defindex>148</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Maska</item_type_name>
+			<item_type_name>Tarcza</item_type_name>
 			<item_name>Hotrod</item_name>
 			<item_description>Zadrwij ze strumieni ognia słońca, podczas gdy promienie UV odbijają się nieszkodliwie od twoich oczu.</item_description>
 			<proper_name>false</proper_name>
@@ -5481,6 +5481,11 @@ Atak alternatywny: podziel się czekoladą ze znajomym (działa jak mała aptecz
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -5591,6 +5596,11 @@ Atak alternatywny: podziel się czekoladą ze znajomym (działa jak mała aptecz
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -6071,7 +6081,7 @@ Nie każ swoim przyjaciołom czekać.</item_description>
 			<name>Scout Whoopee Cap</name>
 			<defindex>174</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Korona</item_type_name>
 			<item_name>Pierdziuszka</item_name>
 			<item_description>Trzeba być nieprzeciętnym tępakiem, by nie zauważyć, iż jest to najnowszy krzyk mody dla wymagającej młodzieży.</item_description>
 			<proper_name>false</proper_name>
@@ -6167,7 +6177,7 @@ Nie każ swoim przyjaciołom czekać.</item_description>
 			<name>Medic Goggles</name>
 			<defindex>177</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Okulary</item_type_name>
+			<item_type_name>Gogle</item_type_name>
 			<item_name>Gógle</item_name>
 			<item_description>One nic nie robią!</item_description>
 			<proper_name>false</proper_name>
@@ -6214,7 +6224,7 @@ Nie każ swoim przyjaciołom czekać.</item_description>
 			<name>Engineer Earmuffs</name>
 			<defindex>178</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Słuchawki</item_type_name>
 			<item_name>Safe&apos;n&apos;Sound</item_name>
 			<item_description>Trudno jest obliczyć moment obrotowy ciała z uwzględnieniem wektora momentu pędu, gdy rozprasza cię odgłos wymiany ognia i konających wokół wrogów. Zbuduj lepsze, bezpieczniejsze urządzenie w ciszy zapewnianej przez Safe&apos;n&apos;Sound!</item_description>
 			<proper_name>false</proper_name>
@@ -8978,7 +8988,7 @@ Zwiększ jej poziom, wygrywając więcej pojedynków!</item_description>
 			<name>Old Guadalajara</name>
 			<defindex>247</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Sombrero</item_type_name>
 			<item_name>Stara Guadalajara</item_name>
 			<item_description>To nakrycie dodaje wigoru przy każdej okazji.</item_description>
 			<proper_name>false</proper_name>
@@ -9545,7 +9555,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Polycount Pin</name>
 			<defindex>262</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Odznaka</item_type_name>
+			<item_type_name>Medal społeczności</item_type_name>
 			<item_name>Broszka Polycount</item_name>
 			<item_description>Przyznana uczestnikom konkursu Polycount.</item_description>
 			<proper_name>false</proper_name>
@@ -9859,7 +9869,7 @@ do tych, które tkwią w Wyszczerbcu.</item_description>
 			<name>Halloween Mask - Scout</name>
 			<defindex>268</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Maska</item_type_name>
 			<item_name>Maska Skauta</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9900,7 +9910,7 @@ do tych, które tkwią w Wyszczerbcu.</item_description>
 			<name>Halloween Mask - Sniper</name>
 			<defindex>269</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Maska</item_type_name>
 			<item_name>Maska Snajpera</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9941,7 +9951,7 @@ do tych, które tkwią w Wyszczerbcu.</item_description>
 			<name>Halloween Mask - Soldier</name>
 			<defindex>270</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Maska</item_type_name>
 			<item_name>Maska Żołnierza</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9982,7 +9992,7 @@ do tych, które tkwią w Wyszczerbcu.</item_description>
 			<name>Halloween Mask - Demoman</name>
 			<defindex>271</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Maska</item_type_name>
 			<item_name>Maska Demomana</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10023,7 +10033,7 @@ do tych, które tkwią w Wyszczerbcu.</item_description>
 			<name>Halloween Mask - Medic</name>
 			<defindex>272</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Maska</item_type_name>
 			<item_name>Maska Medyka</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10064,7 +10074,7 @@ do tych, które tkwią w Wyszczerbcu.</item_description>
 			<name>Halloween Mask - Heavy</name>
 			<defindex>273</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Maska</item_type_name>
 			<item_name>Maska Grubego</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10105,7 +10115,7 @@ do tych, które tkwią w Wyszczerbcu.</item_description>
 			<name>Halloween Mask - Spy</name>
 			<defindex>274</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Maska</item_type_name>
 			<item_name>Maska Szpiega</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10146,7 +10156,7 @@ do tych, które tkwią w Wyszczerbcu.</item_description>
 			<name>Halloween Mask - Engineer</name>
 			<defindex>275</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Maska</item_type_name>
 			<item_name>Maska Inżyniera</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10187,7 +10197,7 @@ do tych, które tkwią w Wyszczerbcu.</item_description>
 			<name>Halloween Mask - Pyro</name>
 			<defindex>276</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Maska</item_type_name>
 			<item_name>Maska Pyro</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10228,7 +10238,7 @@ do tych, które tkwią w Wyszczerbcu.</item_description>
 			<name>Halloween Mask - Saxton Hale</name>
 			<defindex>277</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Maska</item_type_name>
 			<item_name>Maska Saxtona Hale&apos;a</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10783,7 +10793,7 @@ do tych, które tkwią w Wyszczerbcu.</item_description>
 			<name>Horrific Headsplitter</name>
 			<defindex>291</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Ból głowy</item_type_name>
 			<item_name>Makabryczny rozłupywacz</item_name>
 			<item_description>Przy noszeniu takiej części garderoby lepiej mieć otwarty umysł.</item_description>
 			<proper_name>false</proper_name>
@@ -10828,7 +10838,7 @@ do tych, które tkwią w Wyszczerbcu.</item_description>
 			<name>Poker Visor</name>
 			<defindex>292</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Przyłbica</item_type_name>
 			<item_name>Daszek krupiera</item_name>
 			<item_description>Nigdy nie próbuj blefować Saszy.</item_description>
 			<proper_name>false</proper_name>
@@ -10898,6 +10908,11 @@ do tych, które tkwią w Wyszczerbcu.</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -11123,7 +11138,7 @@ Nie można atakować, będąc niewidzialnym. Po wpadnięciu na wroga twoja sylwe
 			<name>Camera Helm</name>
 			<defindex>302</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Kamera</item_type_name>
 			<item_name>Polowy rejestrator pola walki</item_name>
 			<item_description>Jestem scenarzystą, reżyserem i gwiazdą.</item_description>
 			<proper_name>false</proper_name>
@@ -11324,7 +11339,7 @@ Ta broń przeładuje się automatycznie, gdy nie jest dobyta.</item_description>
 			<name>Scotch Bonnet</name>
 			<defindex>306</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Hełm</item_type_name>
 			<item_name>Szkocki kask</item_name>
 			<item_description>Nie pozwól, coby te chłystki wyłupiły ci drugie oko!</item_description>
 			<proper_name>false</proper_name>
@@ -11967,7 +11982,7 @@ Komu potrzebny chleb?</item_description>
 			<name>Prancer&apos;s Pride</name>
 			<defindex>318</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Poroże</item_type_name>
 			<item_name>Duma renifera</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12780,7 +12795,7 @@ Uwaga na głowonożną kłódkę.</item_description>
 			<name>KF Pyro Tie</name>
 			<defindex>336</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Krawat</item_type_name>
 			<item_name>Szalik maklera</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12914,7 +12929,7 @@ Uwaga na głowonożną kłódkę.</item_description>
 			<name>Exquisite Rack</name>
 			<defindex>339</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Przedmiot ozdobny</item_type_name>
+			<item_type_name>Poroże</item_type_name>
 			<item_name>Pokaźne poroże</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13051,7 +13066,7 @@ Uwaga na głowonożną kłódkę.</item_description>
 			<name>Prince Tavish&apos;s Crown</name>
 			<defindex>342</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Korona</item_type_name>
 			<item_name>Korona księcia Tavisha</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -14718,7 +14733,7 @@ a drugie na wszystko inne.</item_description>
 			<name>Reggaelator</name>
 			<defindex>390</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Włosy</item_type_name>
 			<item_name>Reggaelator</item_name>
 			<item_description>Jak to śpiewał Bob Marley: „Every little thing is gonna be alright”.</item_description>
 			<proper_name>false</proper_name>
@@ -15628,7 +15643,7 @@ Zapewnia obrażenia krytyczne bronią do walki wręcz po zderzeniu z wrogiem na 
 			<name>Benefactor&apos;s Kanmuri</name>
 			<defindex>409</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Korona</item_type_name>
 			<item_name>Kanmuri dobroczyńcy</item_name>
 			<item_description>Wsparcie dla dotkniętej katastrofą Japonii.</item_description>
 			<proper_name>false</proper_name>
@@ -15674,7 +15689,7 @@ Zapewnia obrażenia krytyczne bronią do walki wręcz po zderzeniu z wrogiem na 
 			<name>Mangnanimous Monarch</name>
 			<defindex>410</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Korona</item_type_name>
 			<item_name>Wielkoduszny monarcha</item_name>
 			<item_description>Wsparcie dla dotkniętej katastrofą Japonii.</item_description>
 			<proper_name>false</proper_name>
@@ -16871,7 +16886,7 @@ Przekaż swoim ofiarom, że tworzysz powtórkę ich żałosnych poczynań i podz
 			<name>Lord Cockswain&apos;s Pith Helmet</name>
 			<defindex>439</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Hełm</item_type_name>
 			<item_name>Hełm korkowy lorda Cockswaina</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -18167,7 +18182,7 @@ który może upuścić na grób przeciwnika.</item_description>
 			<name>Scout MtG Hat</name>
 			<defindex>468</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Okulary</item_type_name>
+			<item_type_name>Gogle</item_type_name>
 			<item_name>Gogle obieżysfera</item_name>
 			<item_description>Nie martw się więcej o swoje oczy! Mknij przez mapę, nie bacząc na owady.</item_description>
 			<proper_name>true</proper_name>
@@ -20144,8 +20159,8 @@ O BOŻE TO JEST PRZYŚRUBOWANE DO JEGO GŁOWY!</item_description>
 			<image_inventory>backpack/player/items/soldier/ro_helmet</image_inventory>
 			<min_ilevel>10</min_ilevel>
 			<max_ilevel>10</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.77decfd553bf7f92b6dee93659d74d05746bf50d.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.3cd35448abe2f1cd575ee4dcede76d2998a19fae.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.16819575fb33093467434cbf0df5a04c9775b59b.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.55d8ebcc2dd316618b5e4af0bec3a6b531b1bea3.png</image_url_large>
 			<drop_type>drop</drop_type>
 			<craft_class>hat</craft_class>
 			<craft_material_type>hat</craft_material_type>
@@ -20382,7 +20397,7 @@ O BOŻE TO JEST PRZYŚRUBOWANE DO JEGO GŁOWY!</item_description>
 			<name>Belltower Spec Ops</name>
 			<defindex>521</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Kominiarka</item_type_name>
 			<item_name>Nanokominiarka</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -20860,7 +20875,7 @@ Gamescom 2011</item_description>
 			<name>Sniper&apos;s Snipin&apos; Glass</name>
 			<defindex>534</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Okulary</item_type_name>
 			<item_name>Snajperskie gogle Kardela</item_name>
 			<item_description>Mistrzostwa The International w DOTA 2
 Gamescom 2011</item_description>
@@ -21288,7 +21303,7 @@ Gamescom 2011</item_description>
 			<name>Hair of the Dog</name>
 			<defindex>543</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Włosy</item_type_name>
 			<item_name>Psa urok</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21340,7 +21355,7 @@ Gamescom 2011</item_description>
 			<name>Scottish Snarl</name>
 			<defindex>544</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Maska</item_type_name>
 			<item_name>Szkockie ujadanie</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21392,7 +21407,7 @@ Gamescom 2011</item_description>
 			<name>Pickled Paws</name>
 			<defindex>545</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Buty</item_type_name>
 			<item_name>Spreparowane łapy</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21496,7 +21511,7 @@ Gamescom 2011</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Narzutka</item_type_name>
 			<item_name>B-ankh!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21548,7 +21563,7 @@ Gamescom 2011</item_description>
 			<name>Futankhamun</name>
 			<defindex>548</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Buty</item_type_name>
 			<item_name>Stopanchamon</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21600,7 +21615,7 @@ Gamescom 2011</item_description>
 			<name>Blazing Bull</name>
 			<defindex>549</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Rogi</item_type_name>
 			<item_name>Ognisty byk</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21652,7 +21667,7 @@ Gamescom 2011</item_description>
 			<name>Fallen Angel</name>
 			<defindex>550</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Skrzydła</item_type_name>
 			<item_name>Upadły anioł</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21756,7 +21771,7 @@ Gamescom 2011</item_description>
 			<name>Einstein</name>
 			<defindex>552</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Włosy</item_type_name>
 			<item_name>Einstein</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21808,7 +21823,7 @@ Gamescom 2011</item_description>
 			<name>Dr. Gogglestache</name>
 			<defindex>553</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Gogle</item_type_name>
 			<item_name>Dr Goglowąs</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21860,7 +21875,7 @@ Gamescom 2011</item_description>
 			<name>Emerald Jarate</name>
 			<defindex>554</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Plecak</item_type_name>
 			<item_name>Szmaragdowe sikwondo</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22016,7 +22031,7 @@ Gamescom 2011</item_description>
 			<name>Shoestring Budget</name>
 			<defindex>557</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Buty</item_type_name>
 			<item_name>Papierowy budżet</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22120,7 +22135,7 @@ Gamescom 2011</item_description>
 			<name>Griffin&apos;s Gog</name>
 			<defindex>559</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Gogle</item_type_name>
 			<item_name>Gogle Griffina</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22328,7 +22343,7 @@ Gamescom 2011</item_description>
 			<name>Steel-Toed Stompers</name>
 			<defindex>563</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Buty</item_type_name>
 			<item_name>Wzmocnione wgniatacze</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22432,7 +22447,7 @@ Gamescom 2011</item_description>
 			<name>Silver Bullets</name>
 			<defindex>565</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Ozdobna amunicja</item_type_name>
 			<item_name>Srebrne kule</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22588,7 +22603,7 @@ Gamescom 2011</item_description>
 			<name>Frontier Flyboy</name>
 			<defindex>568</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Skrzydła</item_type_name>
 			<item_name>Pluskwiak z pogranicza</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22640,7 +22655,7 @@ Gamescom 2011</item_description>
 			<name>Legend of Bugfoot</name>
 			<defindex>569</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Buty</item_type_name>
 			<item_name>Chitynowe chodaki</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -23652,7 +23667,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Hairpiece</name>
 			<defindex>590</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Zarost</item_type_name>
+			<item_type_name>Włosy</item_type_name>
 			<item_name>Peruka mózgowca</item_name>
 			<item_description>Wzmagająca zdolności matematyczne peruka mająca usprawnić rozum noszącego, niezależnie czy jest nim wytworny dżentelmen, który na jej dobrodziejstwa zasługuje, czy też obmierzły kmiot, którego wybatożyć by należało.</item_description>
 			<proper_name>true</proper_name>
@@ -23712,7 +23727,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Goggles</name>
 			<defindex>591</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Okulary</item_type_name>
+			<item_type_name>Gogle</item_type_name>
 			<item_name>Gogle mózgowca</item_name>
 			<item_description>Lecznicze gogle dla strzelca, które mają dać wytchnienie jego oczom od rozbłysków z lufy broni, którą prowadzi ogień, jednocześnie niosąc ulgę w przypadkach diplopii, zeza, krótkowzroczności, wczesnej starczowzroczności oraz kilku innych rodzajów wad wzroku.</item_description>
 			<proper_name>true</proper_name>
@@ -24900,7 +24915,7 @@ W środku znajdziesz darmową próbkę z naszej jesiennej kolekcji.</item_descri
 			<name>The Hot Dogger</name>
 			<defindex>614</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Wieprzowina</item_type_name>
 			<item_name>Hotdoggista</item_name>
 			<item_description>W fabryce hot dogów miała miejsce straszliwa eksplozja! Możesz mówić ludziom takie rzeczy, a oni ci uwierzą, ponieważ wyglądasz na eksperta od hot dogów.</item_description>
 			<proper_name>true</proper_name>
@@ -25497,7 +25512,7 @@ Własne naklejki mogą zostać użyte na tym przedmiocie.</item_description>
 			<name>The Flamboyant Flamenco</name>
 			<defindex>627</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Sombrero</item_type_name>
 			<item_name>Fatalne flamenco</item_name>
 			<item_description>Pomóż twoim przeciwnikom świętować Dzień Zmarłych, zakładając tę czapkę, a następnie zabijając ich.</item_description>
 			<proper_name>true</proper_name>
@@ -26073,7 +26088,7 @@ Własne naklejki mogą zostać użyte na tym przedmiocie.</item_description>
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Koszula</item_type_name>
+			<item_type_name>Bow Tie</item_type_name>
 			<item_name>Dr Whoa</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -26321,7 +26336,7 @@ Własne naklejki mogą zostać użyte na tym przedmiocie.</item_description>
 			<name>The Head Warmer</name>
 			<defindex>644</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Kaptur</item_type_name>
 			<item_name>Ocieplacz głowy</item_name>
 			<item_description>Ten termiczny ochraniacz piromaniaka utrzymuje twoją głowę w idealnej temperaturze 40 stopni, jednocześnie tłumiąc głosy halucynacji wywołanych przez noszenie czapki, która powoli gotuje twój mózg.</item_description>
 			<proper_name>true</proper_name>
@@ -26466,6 +26481,11 @@ Własne naklejki mogą zostać użyte na tym przedmiocie.</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -26803,7 +26823,7 @@ Własne naklejki mogą zostać użyte na tym przedmiocie.</item_description>
 			<name>The Bootie Time</name>
 			<defindex>653</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ubranie</item_type_name>
+			<item_type_name>Buty</item_type_name>
 			<item_name>Seksowne trzewiczki</item_name>
 			<item_description>Fircyku ty! Pyszałku! Tancerzu! AMORKU! Ciągnij sanie Mikołaja zupełnie sam, seksowny koleżko.</item_description>
 			<proper_name>true</proper_name>
@@ -29829,7 +29849,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<defindex>734</defindex>
 			<item_class>tf_wearable</item_class>
 			<item_type_name>Buty</item_type_name>
-			<item_name>Teufordzkie kopacze trzonowców</item_name>
+			<item_name>Teuforckie kopacze trzonowców</item_name>
 			<item_description>Te okute stalą kamasze zostały zaprojektowane (z wykorzystaniem tunelu aerodynamicznego) przez wiodące amerykańskie autorytety w dziedzinie kopania w zęby tak, by idealnie wpasowywały się w usta idioty.</item_description>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -30827,7 +30847,7 @@ Potoczą się głowy.</item_description>
 			<name>The Toss-Proof Towel</name>
 			<defindex>757</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ubranie</item_type_name>
+			<item_type_name>Ręcznik</item_type_name>
 			<item_name>Rzutoodporny ręcznik</item_name>
 			<item_description>Upewnij się, że nigdy nie rzucisz ręcznikiem, nawet przez przypadek, mając go blisko siebie, skąd nie może uciec i poddać się jak tchórz, gdy nie patrzysz.</item_description>
 			<proper_name>true</proper_name>
@@ -30964,7 +30984,7 @@ Potoczą się głowy.</item_description>
 			<name>The Front Runner</name>
 			<defindex>760</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Opaska</item_type_name>
 			<item_name>Przodownik</item_name>
 			<item_description>Ta pamiątkowa opaska na czoło powstała w hołdzie bohaterom (takich słów na wiatr nie rzucamy), którzy wiodą swe żywoty niczym spocone świece na wietrze.</item_description>
 			<proper_name>true</proper_name>
@@ -31676,6 +31696,11 @@ Potoczą się głowy.</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -32140,7 +32165,7 @@ Potoczą się głowy.</item_description>
 			<name>The Business Casual</name>
 			<defindex>782</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Koszula</item_type_name>
+			<item_type_name>Garnitur</item_type_name>
 			<item_name>Luźny biznes</item_name>
 			<item_description>Luźny biznes z przodu, luźny biznes z tyłu. A teraz popatrz z boku. Aha. Tam też masz luźny biznes. Ta odpięta marynarka to kompletny luźny pakiet biznesowy.</item_description>
 			<proper_name>true</proper_name>
@@ -32253,7 +32278,7 @@ Potoczą się głowy.</item_description>
 			<name>The Idea Tube</name>
 			<defindex>784</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Plecak</item_type_name>
+			<item_type_name>Plany</item_type_name>
 			<item_name>Pomysłowy tubus</item_name>
 			<item_description>Ten elegancki skórzany cylinder przebija pamiętnik pod każdym względem. Masz sekretne myśli? Zapisz je, zgnieć i upchnij w tubusie. Zbieranie myśli nigdy nie było tak proste. A gdy zaczniesz gubić się w myślach, po prostu opróżnij tubus. Pozostaje tylko rozwinąć tę pożądaną i gotowe.</item_description>
 			<proper_name>true</proper_name>
@@ -32302,7 +32327,7 @@ Potoczą się głowy.</item_description>
 			<name>Robot Chicken Hat</name>
 			<defindex>785</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Ozdobne usprawnienie</item_type_name>
 			<item_name>Robokurczak</item_name>
 			<item_description>Dlaczego TAK NAPRAWDĘ kurczak przeszedł przez jezdnię? By wpaść pod samochód, dać się porwać szalonemu naukowcowi i zostać przezeń przemienionym w potwornego cyborga, którego da się nosić na głowie. Zatem gdy następnym razem ktoś będzie opowiadał kawał o kurczaku, wyprowadź tego zarozumiałego jajcarza z błędu, bo to TY znasz fakty.</item_description>
 			<proper_name>false</proper_name>
@@ -33877,7 +33902,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Russian Rocketeer</name>
 			<defindex>820</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Plecak</item_type_name>
+			<item_type_name>Zbiornik paliwa</item_type_name>
 			<item_name>Rakietowy Rusek</item_name>
 			<item_description>Ostatnia nowinka w dziedzinie napędu dla kosmicznych naczelnych! Ten plecak rakietowy testowały wyłącznie małpy. Nie możemy chyba bardziej podkreślić tego, jak niewiele lotów z ludźmi wykonano podczas testów tego produktu!</item_description>
 			<proper_name>true</proper_name>
@@ -33982,7 +34007,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Pocket Purrer</name>
 			<defindex>823</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Torba</item_type_name>
+			<item_type_name>Kieszonkowy kumpel</item_type_name>
 			<item_name>Kieszonkowy kiciuś</item_name>
 			<item_description>Mało znany fakt: koty to wyśmienici inżynierowie. Nie krępuj się i zapytaj, gdy jakiegoś spotkasz. Jeśli nie znasz kociego, to „miau” znaczy: „Ten wspornik załamuje się nad dźwigarem stropowym typu G”. Pewnie usłyszysz to wiele razy.</item_description>
 			<proper_name>true</proper_name>
@@ -34036,7 +34061,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Koala Compact</name>
 			<defindex>824</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Torba</item_type_name>
+			<item_type_name>Kieszonkowy kumpel</item_type_name>
 			<item_name>Kompaktowy koala</item_name>
 			<item_description>Niech twoi wrogowie zadrżą ze strachu przed tą malusieńką koalą! Niechaj krzyczą przerażeni widokiem jej kapelusika! Niechaj wiją się przejęci trwogą na myśl o jej piekielnie małych gabarytach! Uwaga: sam noszący może nie znieść tego koszmaru!</item_description>
 			<proper_name>true</proper_name>
@@ -34196,7 +34221,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Track Terrorizer</name>
 			<defindex>827</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Koszula</item_type_name>
+			<item_type_name>Kurtka</item_type_name>
 			<item_name>Bezecnik z bieżni</item_name>
 			<item_description>Chodząc do szkoły średniej, Skaut dołączył na jakiś czas do drużyny lekkoatletycznej w ramach jednego z wielu planów wyrywania lasek. Wyrzucono go po trzech dniach, gdy wszyscy zdali sobie sprawę, że ma 23 lata i nie ma go na liście uczniów.</item_description>
 			<proper_name>true</proper_name>
@@ -35091,7 +35116,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Tin Pot</name>
 			<defindex>844</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Hełm</item_type_name>
 			<item_name>Ołowiany żołnierzyk</item_name>
 			<item_description>Najlepszą cechą tego hełmu jest to, że zatrzymuje pociski (wcale nie)! Spójrz tylko - to metal z robota! Pociski nie przebiją metalu z robota (oczywiście, że przebiją)! Naprawdę nie ma szans, żeby coś ci się w tym hełmie stało (jak najbardziej są).</item_description>
 			<proper_name>true</proper_name>
@@ -35287,7 +35312,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Tin-1000</name>
 			<defindex>848</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Hełm</item_type_name>
 			<item_name>Ti-1000</item_name>
 			<item_description>Ludzie przeszkadzają ci, gdy usiłujesz pracować? Po prostu wsadź na głowę Ti-1000, skieruj na nich swoje niewzruszone, bezduszne, czerwone oczy robota i patrz, jak usiłują oddalić się w popłochu. To świetny sposób, by w ekspresowym tempie przerzedzić szeregi twoich przyjaciół!</item_description>
 			<proper_name>true</proper_name>
@@ -35514,7 +35539,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>Area 451</name>
 			<defindex>854</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Maska</item_type_name>
 			<item_name>Strefa 451</item_name>
 			<item_description>Jeśli kosmici dokonaliby kiedyś inwazji na Badlands i użyli swoich specjalnych mocy, by sprawić, żeby nasze głowy wyglądały jak ich głowy, to według przeprowadzonych przez nas badań tak wyglądałaby głowa Pyro. Próbowaliśmy wykonać podobne modele dla reszty zespołu TF2, ale od ukończenia głowy Grubego nie byliśmy w stanie przestać płakać i wymiotować na tyle długo, żeby zająć się pozostałymi.</item_description>
 			<proper_name>false</proper_name>
@@ -35895,6 +35920,11 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -36533,7 +36563,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Foppish Physician</name>
 			<defindex>878</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ubranie</item_type_name>
+			<item_type_name>Mundur</item_type_name>
 			<item_name>Gogusiowaty medyk</item_name>
 			<item_description>Nieważne czy dokonujesz trepanacji czaszki, by wygnać duchy choroby, czy aplikujesz pacjentowi porcję pijawek wystarczającą, by zemdlał od utraty krwi, nim zdążysz amputować jakieś podejrzanie wyglądające kończyny - ten elegancki płaszcz i koszula z kryzą upewnią twoich pacjentów, że dobrze trafili, jeśli potrzebują obłąkańczo niebezpiecznych osiemnastowiecznych medycznych rozwiązań.</item_description>
 			<proper_name>true</proper_name>
@@ -36590,7 +36620,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Distinguished Rogue</name>
 			<defindex>879</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ubranie</item_type_name>
+			<item_type_name>Mundur</item_type_name>
 			<item_name>Dystyngowany łotrzyk</item_name>
 			<item_description>Ten płaszcz wręcz krzyczy, że jesteś wytrawnym szpiegiem, w związku z czym nie musisz właściwie nosić nic poza nim. Poczekaj, aż zobaczysz reakcje, gdy przy następnej okazji pojawisz się na uroczystej gali ubrany jedynie w płaszcz. Goście zzielenieją z zazdrości. Ten gość wzywający policję? Czy ON zazdrości? No ba.</item_description>
 			<proper_name>true</proper_name>
@@ -38253,7 +38283,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Scarecrow</name>
 			<defindex>919</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Część przebrania</item_type_name>
 			<item_name>Strach na wróble</item_name>
 			<item_description>Potrzebujesz stracha na wróble, ale nie masz drewna ani siana? Czemu by nie porwać Szpiega, zaszyć mu usta, dać mu guziki zamiast oczu i postawić go na twoim polu kukurydzy? Pewnie nie będzie miał nic przeciw temu. Wszyscy lubią kukurydzę.</item_description>
 			<proper_name>true</proper_name>
@@ -38345,7 +38375,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Executioner</name>
 			<defindex>921</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Kaptur</item_type_name>
 			<item_name>Spojrzenie kata</item_name>
 			<item_description>Bycie katem jest czymś więcej niż zabijaniem ludzi. Czasami najpierw się ich torturuje. Wskazówka: aby uczynić rzeczy interesującymi, dlaczego nie torturować kogoś, zanim wykrzyczy sekretne słowo (podpowiedź: sekretne słowo brzmi „wolność”)?</item_description>
 			<proper_name>true</proper_name>
@@ -38597,7 +38627,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Zipperface</name>
 			<defindex>926</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Rana</item_type_name>
 			<item_name>Twarz na zamek błyskawiczny</item_name>
 			<item_description>„Tatusiu, jak wygląda twoja czaszka?” „Domyślam się, że nigdy nie będziemy wiedzieć dzięki mojej głupiej twarzy.” Zip! Twarz na zamek błyskawiczny! Nigdy więcej nie wyglądaj jak idiota przed swoimi dziećmi!</item_description>
 			<proper_name>true</proper_name>
@@ -38842,7 +38872,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Grand Duchess Fairy Wings</name>
 			<defindex>931</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Skrzydła</item_type_name>
 			<item_name>Baśniowe skrzydła wielkiej księżnej</item_name>
 			<item_description>Uczcij pamięć wielkiej księżnej Anastazji Nikołajewnej w tym posępnym, historycznym przebraniu. Ciesz się repliką skrzydełek, które nosiła, sprawując władzę nad Rosją ze swego wysokiego na trzydzieści metrów żelkowego tronu.</item_description>
 			<proper_name>true</proper_name>
@@ -38892,7 +38922,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Grand Duchess Tiara</name>
 			<defindex>932</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Część przebrania</item_type_name>
+			<item_type_name>Korona</item_type_name>
 			<item_name>Diadem wielkiej księżnej</item_name>
 			<item_description>Uczcij pamięć wielkiej księżnej Anastazji Nikołajewnej w tym posępnym, historycznym przebraniu. Ciesz się repliką diademu, który nosiła, sprawując władzę nad Rosją ze swego wysokiego na trzydzieści metrów żelkowego tronu.</item_description>
 			<proper_name>true</proper_name>
@@ -39136,7 +39166,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Wraith Wrap</name>
 			<defindex>937</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ubranie</item_type_name>
+			<item_type_name>Kaptur</item_type_name>
 			<item_name>Kaptur krematora</item_name>
 			<item_description>Idealny, by zachować anonimowość, kradnąc pierścienie kurduplom.</item_description>
 			<proper_name>true</proper_name>
@@ -39183,7 +39213,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Coffin Kit</name>
 			<defindex>938</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Plecak</item_type_name>
+			<item_type_name>Trumna</item_type_name>
 			<item_name>Zestaw trumniarza</item_name>
 			<item_description>W odróżnieniu od innych pakietów przetrwania ten poręczny zestaw ostatniej pomocy słusznie przyjmuje, że sytuacja, w której liczy się przetrwanie jest tą, w której zginiesz. Wystarczy pociągnąć za linkę, by nadmuchać tę miniaturową trumnę do standardowych rozmiarów, a potem natychmiastowo w niej umrzeć.</item_description>
 			<proper_name>true</proper_name>
@@ -39565,7 +39595,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Siberian Sophisticate</name>
 			<defindex>946</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Koszula</item_type_name>
+			<item_type_name>Garnitur</item_type_name>
 			<item_name>Syberyjskie wyrafinowanie</item_name>
 			<item_description>Koszula i krawat dają znać przeciwnikom, że jesteś biznesmenem z krwi i kości. Jednakże kamizelka bez rękawów mówi im, że jesteś biznesmenem z rodzaju tych, którym ze względu na umięśnione ramiona ciężko jest znaleźć pasującą marynarkę.</item_description>
 			<proper_name>true</proper_name>
@@ -41005,7 +41035,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>Der Wintermantel</name>
 			<defindex>978</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ubranie</item_type_name>
+			<item_type_name>Płaszcz</item_type_name>
 			<item_name>Der Wintermantel</item_name>
 			<item_description>Ten zestaw złożony z futrzanego płaszcza i swetra daje ci gwarancję firmy Mann Co. na to, że podczas tworzenia tego produktu wymarły przynajmniej trzy zagrożone gatunki. Uwaga: futro jest syntetyczne.</item_description>
 			<proper_name>false</proper_name>
@@ -41167,7 +41197,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Cold Killer</name>
 			<defindex>981</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Kaptur</item_type_name>
 			<item_name>Zimnokrwisty zabójca</item_name>
 			<item_description>Wtop się w zimowe cienie, pod warunkiem, że są one białe z domieszką czerwieni, brązu i khaki.</item_description>
 			<proper_name>true</proper_name>
@@ -41448,7 +41478,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>The Mutton Mann</name>
 			<defindex>986</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Włosy</item_type_name>
+			<item_type_name>Zarost</item_type_name>
 			<item_name>Faworyty prawdziwego gentlemanna</item_name>
 			<item_description>Poczuj się niczym wieszcz lub cesarz dzięki szczytowemu osiągnięciu dziewiętnastowiecznej sztuki golarskiej w postaci tych wyśmienitych, epatujących męskością bokobrodów.</item_description>
 			<proper_name>true</proper_name>
@@ -41797,7 +41827,7 @@ Podpalenie redukuje leczenie mediguna i odporności tarcz.</item_description>
 			<name>Antlers</name>
 			<defindex>993</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Przedmiot ozdobny</item_type_name>
+			<item_type_name>Poroże</item_type_name>
 			<item_name>Poroże</item_name>
 			<item_description>W te śnięta podaruj swoim przeciwnikom prezent w postaci chwili niepewności, sprawiając, że przystaną na chwilę, by pomyśleć: „Czy to mały, uroczy jelonek, czy...” KA-BUM! Trup.</item_description>
 			<proper_name>false</proper_name>
@@ -43176,7 +43206,7 @@ Okiełznaj piekielną moc Czarnego Pana (Yngwiego Malmsteena) i zmiażdż swoich
 			<name>The Pounding Father</name>
 			<defindex>1018</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Włosy</item_type_name>
 			<item_name>Ojciec zmiażdżyciel</item_name>
 			<item_description>Gruby nie umieć kłamać. Gruby być pierwszy prezydent Zjednoczonych Stanów. Miażdżenia małych beks.</item_description>
 			<proper_name>true</proper_name>
@@ -43802,7 +43832,7 @@ Okiełznaj piekielną moc Czarnego Pana (Yngwiego Malmsteena) i zmiażdż swoich
 			<name>The Necronomicrown</name>
 			<defindex>1031</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Korona</item_type_name>
 			<item_name>Nekronomikorona</item_name>
 			<item_description>Jak wszystkie identyczne bliźnięta, pochodzisz z torbieli na szyi twojego brata, która przeobraziła się w nikczemną głowę i w końcu odłączyła od niego jako idealna kopia. Teraz nie sposób was odróżnić! Ułatw więc wszystkim zadanie, zakładając to identyfikujące, demoniczne nakrycie głowy.</item_description>
 			<proper_name>true</proper_name>
@@ -44103,7 +44133,7 @@ nawet 23 innym graczom na serwerze!</item_description>
 			<name>The Breather Bag</name>
 			<defindex>1038</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Maska</item_type_name>
 			<item_name>Wdechowy worek</item_name>
 			<item_description>Odkąd wynaleziono worek na śmieci, ludzkość pragnęła włożyć go sobie na głowę. Do teraz zwykle równało się to natychmiastowemu uduszeniu. DO TERAZ! Plastikowy worek na głowie? Oddychanie? Dzięki geniuszom z ŁebskieWorki Sp. z o.o., nie musisz wybierać.</item_description>
 			<proper_name>true</proper_name>
@@ -44200,7 +44230,7 @@ nawet 23 innym graczom na serwerze!</item_description>
 			<name>The Bacteria Blocker</name>
 			<defindex>1040</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Nakrycie głowy</item_type_name>
+			<item_type_name>Kaptur</item_type_name>
 			<item_name>Bariera bakteryjna</item_name>
 			<item_description>Ludzka twarz to śmietnik matki natury. Na przeciętnej (twojej) twarzy znaleźć można wszystko od śliny (całowanie) przez smar (naprawianie silnika) i resztki częściowo przeżutej wołowiny (jedzenie) po truciznę (smakowanie jedzenia dla królów). Utrzymuj ją w nieznacznie mniej obleśnym stanie dzięki tej oto bakteryjnej barierze.</item_description>
 			<proper_name>true</proper_name>
@@ -45160,7 +45190,7 @@ Klasyczna edycja Kwartalnika Magika. Znaleziona na dnie szafy wciąż ma w sobie
 			<name>The War on Smissmas Battle Socks</name>
 			<defindex>1074</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ozdobne bomby</item_type_name>
+			<item_type_name>Skarpety</item_type_name>
 			<item_name>Bojowe skarpety anty-śniątecznej wojny</item_name>
 			<item_description>Otrzymano za wytworzenie odznaki świątecznej wyprzedaży Steam 2013.</item_description>
 			<proper_name>true</proper_name>
@@ -45212,7 +45242,7 @@ Klasyczna edycja Kwartalnika Magika. Znaleziona na dnie szafy wciąż ma w sobie
 			<name>The Sack Fulla Smissmas</name>
 			<defindex>1075</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Plecak</item_type_name>
+			<item_type_name>Skarpeta</item_type_name>
 			<item_name>Wór pełen Śniąt</item_name>
 			<item_description>Otrzymano za wytworzenie odznaki świątecznej wyprzedaży Steam 2013.</item_description>
 			<proper_name>true</proper_name>
@@ -46011,6 +46041,11 @@ Działka, które przestały być sterowane, będą wyłączone przez 3 sekundy.<
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
 				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 			</attributes>
 		</item>
 		<item>
@@ -46215,7 +46250,7 @@ Działka, które przestały być sterowane, będą wyłączone przez 3 sekundy.<
 			<name>The Criminal Cloak</name>
 			<defindex>1094</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Płaszcz</item_type_name>
+			<item_type_name>Kamizelka</item_type_name>
 			<item_name>Przestępcze ponczo</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -47826,6 +47861,11 @@ Wyższe poziomy zapewniają większą szansę znalezienia kaczek.</item_descript
 				</style>
 			</styles>
 			<attributes>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 				<attribute>
 					<name>display duck leaderboard</name>
 					<class>display_duck_leaderboard</class>

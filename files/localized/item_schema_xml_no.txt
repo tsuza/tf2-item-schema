@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -2865,7 +2865,7 @@
 			<name>Respectless Rubber Glove</name>
 			<defindex>102</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Glove</item_type_name>
 			<item_name>#TF_Pyro_Chicken_Hat</item_name>
 			<item_description>#TF_Pyro_Chicken_Hat_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -2913,7 +2913,7 @@
 			<name>Camera Beard</name>
 			<defindex>103</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_FacialHair</item_type_name>
+			<item_type_name>#TF_Weapon_Camera</item_type_name>
 			<item_name>#TF_Spy_Camera_Beard</item_name>
 			<item_description>#TF_Spy_Camera_Beard_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -2961,7 +2961,7 @@
 			<name>Otolaryngologist&apos;s Mirror</name>
 			<defindex>104</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_HeadMirror</item_type_name>
 			<item_name>#TF_Medic_Mirror_Hat</item_name>
 			<item_description>#TF_Medic_Mirror_Hat_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -4972,7 +4972,7 @@
 			<name>Engineer Welding Mask</name>
 			<defindex>148</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Mask</item_type_name>
+			<item_type_name>#TF_Wearable_Shield</item_type_name>
 			<item_name>#TF_EngineerWeldingMask</item_name>
 			<item_description>#TF_EngineerWeldingMask_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -5463,6 +5463,11 @@
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>#TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -5573,6 +5578,11 @@
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>#TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -6052,7 +6062,7 @@
 			<name>Scout Whoopee Cap</name>
 			<defindex>174</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Crown</item_type_name>
 			<item_name>#TF_ScoutWhoopee</item_name>
 			<item_description>#TF_ScoutWhoopee_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -6148,7 +6158,7 @@
 			<name>Medic Goggles</name>
 			<defindex>177</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Glasses</item_type_name>
+			<item_type_name>#TF_Wearable_Goggles</item_type_name>
 			<item_name>#TF_MedicGoggles</item_name>
 			<item_description>#TF_MedicGoggles_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -6195,7 +6205,7 @@
 			<name>Engineer Earmuffs</name>
 			<defindex>178</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Headphones</item_type_name>
 			<item_name>#TF_EngineerEarmuffs</item_name>
 			<item_description>#TF_EngineerEarmuffs_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -8937,7 +8947,7 @@
 			<name>Old Guadalajara</name>
 			<defindex>247</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Sombrero</item_type_name>
 			<item_name>#TF_PyroFiestaSombrero</item_name>
 			<item_description>#TF_PyroFiestaSombrero_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -9503,7 +9513,7 @@
 			<name>Polycount Pin</name>
 			<defindex>262</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Badge</item_type_name>
+			<item_type_name>#TF_Wearable_CommunityMedal</item_type_name>
 			<item_name>#TF_Polycount_Pin</item_name>
 			<item_description>#TF_Polycount_Pin_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -9816,7 +9826,7 @@
 			<name>Halloween Mask - Scout</name>
 			<defindex>268</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Mask</item_type_name>
 			<item_name>#TF_Halloween_Mask_Scout</item_name>
 			<item_description>#TF_Halloween_Mask_Scout_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -9858,7 +9868,7 @@
 			<name>Halloween Mask - Sniper</name>
 			<defindex>269</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Mask</item_type_name>
 			<item_name>#TF_Halloween_Mask_Sniper</item_name>
 			<item_description>#TF_Halloween_Mask_Sniper_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -9900,7 +9910,7 @@
 			<name>Halloween Mask - Soldier</name>
 			<defindex>270</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Mask</item_type_name>
 			<item_name>#TF_Halloween_Mask_Soldier</item_name>
 			<item_description>#TF_Halloween_Mask_Soldier_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -9942,7 +9952,7 @@
 			<name>Halloween Mask - Demoman</name>
 			<defindex>271</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Mask</item_type_name>
 			<item_name>#TF_Halloween_Mask_Demoman</item_name>
 			<item_description>#TF_Halloween_Mask_Demoman_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -9984,7 +9994,7 @@
 			<name>Halloween Mask - Medic</name>
 			<defindex>272</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Mask</item_type_name>
 			<item_name>#TF_Halloween_Mask_Medic</item_name>
 			<item_description>#TF_Halloween_Mask_Medic_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -10026,7 +10036,7 @@
 			<name>Halloween Mask - Heavy</name>
 			<defindex>273</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Mask</item_type_name>
 			<item_name>#TF_Halloween_Mask_Heavy</item_name>
 			<item_description>#TF_Halloween_Mask_Heavy_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -10068,7 +10078,7 @@
 			<name>Halloween Mask - Spy</name>
 			<defindex>274</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Mask</item_type_name>
 			<item_name>#TF_Halloween_Mask_Spy</item_name>
 			<item_description>#TF_Halloween_Mask_Spy_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -10110,7 +10120,7 @@
 			<name>Halloween Mask - Engineer</name>
 			<defindex>275</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Mask</item_type_name>
 			<item_name>#TF_Halloween_Mask_Engineer</item_name>
 			<item_description>#TF_Halloween_Mask_Engineer_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -10152,7 +10162,7 @@
 			<name>Halloween Mask - Pyro</name>
 			<defindex>276</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Mask</item_type_name>
 			<item_name>#TF_Halloween_Mask_Pyro</item_name>
 			<item_description>#TF_Halloween_Mask_Pyro_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -10194,7 +10204,7 @@
 			<name>Halloween Mask - Saxton Hale</name>
 			<defindex>277</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Mask</item_type_name>
 			<item_name>#TF_Halloween_Mask_SaxtonHale</item_name>
 			<item_description>#TF_Halloween_Mask_SaxtonHale_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -10751,7 +10761,7 @@
 			<name>Horrific Headsplitter</name>
 			<defindex>291</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Headache</item_type_name>
 			<item_name>#TF_Horrific_Headsplitter</item_name>
 			<item_description>#TF_Horrific_Headsplitter_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -10796,7 +10806,7 @@
 			<name>Poker Visor</name>
 			<defindex>292</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Visor</item_type_name>
 			<item_name>#TF_TTG_PokerVisor</item_name>
 			<item_description>#TF_TTG_PokerVisor_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -10866,6 +10876,11 @@
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>#TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -11091,7 +11106,7 @@
 			<name>Camera Helm</name>
 			<defindex>302</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Headgear</item_type_name>
+			<item_type_name>#TF_Weapon_Camera</item_type_name>
 			<item_name>#TF_CameraHelm</item_name>
 			<item_description>#TF_CameraHelm_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -11291,7 +11306,7 @@
 			<name>Scotch Bonnet</name>
 			<defindex>306</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Headgear</item_type_name>
+			<item_type_name>#TF_Wearable_Helmet</item_type_name>
 			<item_name>#TF_ScotchBonnet</item_name>
 			<item_description>#TF_ScotchBonnet_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -11929,7 +11944,7 @@
 			<name>Prancer&apos;s Pride</name>
 			<defindex>318</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Antlers</item_type_name>
 			<item_name>#TF_PrancersPride</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12739,7 +12754,7 @@
 			<name>KF Pyro Tie</name>
 			<defindex>336</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Tie</item_type_name>
 			<item_name>#TF_KF_Pyro_Tie</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12873,7 +12888,7 @@
 			<name>Exquisite Rack</name>
 			<defindex>339</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_CosmeticItem</item_type_name>
+			<item_type_name>#TF_Wearable_Antlers</item_type_name>
 			<item_name>#TF_ExquisiteRack</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13010,7 +13025,7 @@
 			<name>Prince Tavish&apos;s Crown</name>
 			<defindex>342</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Crown</item_type_name>
 			<item_name>#TF_TavishCrown</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -14657,7 +14672,7 @@
 			<name>Reggaelator</name>
 			<defindex>390</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Hair</item_type_name>
 			<item_name>#TF_Reggaelator</item_name>
 			<item_description>#TF_Reggaelator_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -15565,7 +15580,7 @@
 			<name>Benefactor&apos;s Kanmuri</name>
 			<defindex>409</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Crown</item_type_name>
 			<item_name>#TF_CharityHat_B</item_name>
 			<item_description>#TF_CharityHat_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -15611,7 +15626,7 @@
 			<name>Mangnanimous Monarch</name>
 			<defindex>410</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Crown</item_type_name>
 			<item_name>#TF_CharityHat_C</item_name>
 			<item_description>#TF_CharityHat_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -16802,7 +16817,7 @@
 			<name>Lord Cockswain&apos;s Pith Helmet</name>
 			<defindex>439</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Headgear</item_type_name>
+			<item_type_name>#TF_Wearable_Helmet</item_type_name>
 			<item_name>#TF_LordCockswainPith</item_name>
 			<item_description>#TF_LordCockswainPith_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -18101,7 +18116,7 @@
 			<name>Scout MtG Hat</name>
 			<defindex>468</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Glasses</item_type_name>
+			<item_type_name>#TF_Wearable_Goggles</item_type_name>
 			<item_name>#TF_ScoutMtGHat</item_name>
 			<item_description>#TF_ScoutMtGHat_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -20078,8 +20093,8 @@
 			<image_inventory>backpack/player/items/soldier/ro_helmet</image_inventory>
 			<min_ilevel>10</min_ilevel>
 			<max_ilevel>10</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.77decfd553bf7f92b6dee93659d74d05746bf50d.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.3cd35448abe2f1cd575ee4dcede76d2998a19fae.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.16819575fb33093467434cbf0df5a04c9775b59b.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.55d8ebcc2dd316618b5e4af0bec3a6b531b1bea3.png</image_url_large>
 			<drop_type>drop</drop_type>
 			<craft_class>hat</craft_class>
 			<craft_material_type>hat</craft_material_type>
@@ -20316,7 +20331,7 @@
 			<name>Belltower Spec Ops</name>
 			<defindex>521</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Balaclava</item_type_name>
 			<item_name>#TF_DEX_Helmet</item_name>
 			<item_description>#TF_DEX_Helmet_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -20801,7 +20816,7 @@
 			<name>Sniper&apos;s Snipin&apos; Glass</name>
 			<defindex>534</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Glasses</item_type_name>
 			<item_name>#TF_DotaSniper_Hat</item_name>
 			<item_description>#TF_DotaGamescom2011_Hat_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -21229,7 +21244,7 @@
 			<name>Hair of the Dog</name>
 			<defindex>543</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Hair</item_type_name>
 			<item_name>#TF_Hwn_DemoHat</item_name>
 			<item_description>#TF_Hwn_DemoHat_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -21282,7 +21297,7 @@
 			<name>Scottish Snarl</name>
 			<defindex>544</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Mask</item_type_name>
 			<item_name>#TF_Hwn_DemoMisc1</item_name>
 			<item_description>#TF_Hwn_DemoMisc1_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -21335,7 +21350,7 @@
 			<name>Pickled Paws</name>
 			<defindex>545</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Shoes</item_type_name>
 			<item_name>#TF_Hwn_DemoMisc2</item_name>
 			<item_description>#TF_Hwn_DemoMisc2_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -21441,7 +21456,7 @@
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Wrap</item_type_name>
 			<item_name>#TF_Hwn_ScoutMisc1</item_name>
 			<item_description>#TF_Hwn_ScoutMisc1_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -21494,7 +21509,7 @@
 			<name>Futankhamun</name>
 			<defindex>548</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Shoes</item_type_name>
 			<item_name>#TF_Hwn_ScoutMisc2</item_name>
 			<item_description>#TF_Hwn_ScoutMisc2_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -21547,7 +21562,7 @@
 			<name>Blazing Bull</name>
 			<defindex>549</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Horns</item_type_name>
 			<item_name>#TF_Hwn_PyroHat</item_name>
 			<item_description>#TF_Hwn_PyroHat_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -21600,7 +21615,7 @@
 			<name>Fallen Angel</name>
 			<defindex>550</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Wings</item_type_name>
 			<item_name>#TF_Hwn_PyroMisc1</item_name>
 			<item_description>#TF_Hwn_PyroMisc1_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -21706,7 +21721,7 @@
 			<name>Einstein</name>
 			<defindex>552</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Hair</item_type_name>
 			<item_name>#TF_Hwn_MedicHat</item_name>
 			<item_description>#TF_Hwn_MedicHat_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -21759,7 +21774,7 @@
 			<name>Dr. Gogglestache</name>
 			<defindex>553</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Goggles</item_type_name>
 			<item_name>#TF_Hwn_MedicMisc1</item_name>
 			<item_description>#TF_Hwn_MedicMisc1_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -21812,7 +21827,7 @@
 			<name>Emerald Jarate</name>
 			<defindex>554</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Backpack</item_type_name>
 			<item_name>#TF_Hwn_MedicMisc2</item_name>
 			<item_description>#TF_Hwn_MedicMisc2_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -21971,7 +21986,7 @@
 			<name>Shoestring Budget</name>
 			<defindex>557</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Shoes</item_type_name>
 			<item_name>#TF_Hwn_SoldierMisc2</item_name>
 			<item_description>#TF_Hwn_SoldierMisc2_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -22077,7 +22092,7 @@
 			<name>Griffin&apos;s Gog</name>
 			<defindex>559</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Goggles</item_type_name>
 			<item_name>#TF_Hwn_SpyMisc1</item_name>
 			<item_description>#TF_Hwn_SpyMisc1_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -22289,7 +22304,7 @@
 			<name>Steel-Toed Stompers</name>
 			<defindex>563</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Shoes</item_type_name>
 			<item_name>#TF_Hwn_HeavyMisc2</item_name>
 			<item_description>#TF_Hwn_HeavyMisc2_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -22395,7 +22410,7 @@
 			<name>Silver Bullets</name>
 			<defindex>565</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Bullets</item_type_name>
 			<item_name>#TF_Hwn_SniperMisc1</item_name>
 			<item_description>#TF_Hwn_SniperMisc1_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -22554,7 +22569,7 @@
 			<name>Frontier Flyboy</name>
 			<defindex>568</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Wings</item_type_name>
 			<item_name>#TF_Hwn_EngineerMisc1</item_name>
 			<item_description>#TF_Hwn_EngineerMisc1_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -22607,7 +22622,7 @@
 			<name>Legend of Bugfoot</name>
 			<defindex>569</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Shoes</item_type_name>
 			<item_name>#TF_Hwn_EngineerMisc2</item_name>
 			<item_description>#TF_Hwn_EngineerMisc2_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -23622,7 +23637,7 @@
 			<name>The Brainiac Hairpiece</name>
 			<defindex>590</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_FacialHair</item_type_name>
+			<item_type_name>#TF_Wearable_Hair</item_type_name>
 			<item_name>#TF_Brainiac</item_name>
 			<item_description>#TF_Brainiac_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -23682,7 +23697,7 @@
 			<name>The Brainiac Goggles</name>
 			<defindex>591</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Glasses</item_type_name>
+			<item_type_name>#TF_Wearable_Goggles</item_type_name>
 			<item_name>#TF_Brainiac_Goggles</item_name>
 			<item_description>#TF_Brainiac_Goggles_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -24866,7 +24881,7 @@
 			<name>The Hot Dogger</name>
 			<defindex>614</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Weapon_Pork_Product</item_type_name>
 			<item_name>#TF_ScoutHat1</item_name>
 			<item_description>#TF_ScoutHat1_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -25457,7 +25472,7 @@
 			<name>The Flamboyant Flamenco</name>
 			<defindex>627</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Sombrero</item_type_name>
 			<item_name>#TF_PyroHat3</item_name>
 			<item_description>#TF_PyroHat3_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -26033,7 +26048,7 @@
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Shirt</item_type_name>
+			<item_type_name>#TF_Wearable_BowTie</item_type_name>
 			<item_name>#TF_Bowtie</item_name>
 			<item_description>#TF_Bowtie_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -26283,7 +26298,7 @@
 			<name>The Head Warmer</name>
 			<defindex>644</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Hood</item_type_name>
 			<item_name>#TF_IncineratorsInsulator</item_name>
 			<item_description>#TF_IncineratorsInsulator_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -26428,6 +26443,11 @@
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -26765,7 +26785,7 @@
 			<name>The Bootie Time</name>
 			<defindex>653</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Apparel</item_type_name>
+			<item_type_name>#TF_Wearable_Boots</item_type_name>
 			<item_name>#TF_Scout_Elf_Boots</item_name>
 			<item_description>#TF_Scout_Elf_Boots_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -30791,7 +30811,7 @@
 			<name>The Toss-Proof Towel</name>
 			<defindex>757</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>TF_Wearable_Apparel</item_type_name>
+			<item_type_name>#TF_Wearable_Towel</item_type_name>
 			<item_name>#TF_HeavyBoxingTowel</item_name>
 			<item_description>#TF_HeavyBoxingTowel_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -30928,7 +30948,7 @@
 			<name>The Front Runner</name>
 			<defindex>760</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Headband</item_type_name>
 			<item_name>#TF_ScoutHeadband</item_name>
 			<item_description>#TF_ScoutHeadband_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -31642,6 +31662,11 @@
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>#TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -32106,7 +32131,7 @@
 			<name>The Business Casual</name>
 			<defindex>782</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Shirt</item_type_name>
+			<item_type_name>#TF_Wearable_Suit</item_type_name>
 			<item_name>#TF_SpyOpenJacket</item_name>
 			<item_description>#TF_SpyOpenJacket_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -32219,7 +32244,7 @@
 			<name>The Idea Tube</name>
 			<defindex>784</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Backpack</item_type_name>
+			<item_type_name>#TF_Wearable_Blueprints</item_type_name>
 			<item_name>#TF_EngineerBlueprintsBack</item_name>
 			<item_description>#TF_EngineerBlueprintsBack_desc</item_description>
 			<proper_name>true</proper_name>
@@ -32268,7 +32293,7 @@
 			<name>Robot Chicken Hat</name>
 			<defindex>785</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Augmentation</item_type_name>
 			<item_name>#TF_RobotChickenHat</item_name>
 			<item_description>#TF_RobotChickenHat_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -33841,7 +33866,7 @@
 			<name>The Russian Rocketeer</name>
 			<defindex>820</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Backpack</item_type_name>
+			<item_type_name>#TF_Wearable_FuelTank</item_type_name>
 			<item_name>#TF_Awes_Pyro</item_name>
 			<item_description>#TF_Awes_Pyro_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -33946,7 +33971,7 @@
 			<name>The Pocket Purrer</name>
 			<defindex>823</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Satchel</item_type_name>
+			<item_type_name>#TF_Wearable_PocketBuddy</item_type_name>
 			<item_name>#TF_EngineerPocketCat</item_name>
 			<item_description>#TF_EngineerPocketCat_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -34000,7 +34025,7 @@
 			<name>The Koala Compact</name>
 			<defindex>824</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Satchel</item_type_name>
+			<item_type_name>#TF_Wearable_PocketBuddy</item_type_name>
 			<item_name>#TF_SniperPocketKoala</item_name>
 			<item_description>#TF_SniperPocketKoala_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -34160,7 +34185,7 @@
 			<name>The Track Terrorizer</name>
 			<defindex>827</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Shirt</item_type_name>
+			<item_type_name>#TF_Wearable_Jacket</item_type_name>
 			<item_name>#TF_ScoutTrackJacket</item_name>
 			<item_description>#TF_ScoutTrackJacket_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -35055,7 +35080,7 @@
 			<name>The Tin Pot</name>
 			<defindex>844</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Helmet</item_type_name>
 			<item_name>#TF_Soldier_Robot_Helmet</item_name>
 			<item_description>#TF_Soldier_Robot_Helmet_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -35251,7 +35276,7 @@
 			<name>The Tin-1000</name>
 			<defindex>848</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Helmet</item_type_name>
 			<item_name>#TF_Engineer_Robot_Hat</item_name>
 			<item_description>#TF_Engineer_Robot_Hat_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -35478,7 +35503,7 @@
 			<name>Area 451</name>
 			<defindex>854</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Mask</item_type_name>
 			<item_name>#TF_XCOM_Pyro</item_name>
 			<item_description>#TF_XCOM_Pyro_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -35859,6 +35884,11 @@
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -36497,7 +36527,7 @@
 			<name>The Foppish Physician</name>
 			<defindex>878</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>TF_Wearable_Apparel</item_type_name>
+			<item_type_name>TF_Wearable_Uniform</item_type_name>
 			<item_name>#TF_TW_Medic_Coat</item_name>
 			<item_description>#TF_TW_Medic_Coat_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -36554,7 +36584,7 @@
 			<name>The Distinguished Rogue</name>
 			<defindex>879</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>TF_Wearable_Apparel</item_type_name>
+			<item_type_name>TF_Wearable_Uniform</item_type_name>
 			<item_name>#TF_TW_Spy_Coat</item_name>
 			<item_description>#TF_TW_Spy_Coat_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -38213,7 +38243,7 @@
 			<name>The Scarecrow</name>
 			<defindex>919</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Costume</item_type_name>
 			<item_name>#TF_Scarecrow</item_name>
 			<item_description>#TF_Scarecrow_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -38305,7 +38335,7 @@
 			<name>The Executioner</name>
 			<defindex>921</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Hood</item_type_name>
 			<item_name>#TF_Executioner</item_name>
 			<item_description>#TF_Executioner_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -38557,7 +38587,7 @@
 			<name>The Zipperface</name>
 			<defindex>926</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Wound</item_type_name>
 			<item_name>#TF_Zipperface</item_name>
 			<item_description>#TF_Zipperface_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -38802,7 +38832,7 @@
 			<name>The Grand Duchess Fairy Wings</name>
 			<defindex>931</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Wings</item_type_name>
 			<item_name>#TF_GrandDuchessFairyWings</item_name>
 			<item_description>#TF_GrandDuchessFairyWings_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -38852,7 +38882,7 @@
 			<name>The Grand Duchess Tiara</name>
 			<defindex>932</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Crown</item_type_name>
 			<item_name>#TF_GrandDuchessTiara</item_name>
 			<item_description>#TF_GrandDuchessTiara_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -39096,7 +39126,7 @@
 			<name>The Wraith Wrap</name>
 			<defindex>937</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Apparel</item_type_name>
+			<item_type_name>#TF_Wearable_Hood</item_type_name>
 			<item_name>#TF_WraithWrap</item_name>
 			<item_description>#TF_WraithWrap_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -39143,7 +39173,7 @@
 			<name>The Coffin Kit</name>
 			<defindex>938</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Backpack</item_type_name>
+			<item_type_name>#TF_Wearable_Coffin</item_type_name>
 			<item_name>#TF_CoffinKit</item_name>
 			<item_description>#TF_CoffinKit_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -39525,7 +39555,7 @@
 			<name>The Siberian Sophisticate</name>
 			<defindex>946</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Shirt</item_type_name>
+			<item_type_name>#TF_Wearable_Suit</item_type_name>
 			<item_name>#TF_HM_Shirt</item_name>
 			<item_description>#TF_HM_Shirt_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -40963,7 +40993,7 @@
 			<name>Der Wintermantel</name>
 			<defindex>978</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>TF_Wearable_Apparel</item_type_name>
+			<item_type_name>TF_Wearable_Coat</item_type_name>
 			<item_name>#TF_DerWintermantel</item_name>
 			<item_description>#TF_DerWintermantel_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -41125,7 +41155,7 @@
 			<name>The Cold Killer</name>
 			<defindex>981</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Hood</item_type_name>
 			<item_name>#TF_TheColdKiller</item_name>
 			<item_description>#TF_TheColdKiller_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -41406,7 +41436,7 @@
 			<name>The Mutton Mann</name>
 			<defindex>986</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hair</item_type_name>
+			<item_type_name>#TF_Wearable_FacialHair</item_type_name>
 			<item_name>#TF_TheMuttonMann</item_name>
 			<item_description>#TF_TheMuttonMann_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -41755,7 +41785,7 @@
 			<name>Antlers</name>
 			<defindex>993</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_CosmeticItem</item_type_name>
+			<item_type_name>#TF_Wearable_Antlers</item_type_name>
 			<item_name>#TF_Antlers</item_name>
 			<item_description>#TF_Antlers_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -43129,7 +43159,7 @@
 			<name>The Pounding Father</name>
 			<defindex>1018</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Hair</item_type_name>
 			<item_name>#TF_PoundingFather</item_name>
 			<item_description>#TF_PoundingFather_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -43755,7 +43785,7 @@
 			<name>The Necronomicrown</name>
 			<defindex>1031</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Crown</item_type_name>
 			<item_name>#TF_Necronomicrown</item_name>
 			<item_description>#TF_Necronomicrown_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -44055,7 +44085,7 @@
 			<name>The Breather Bag</name>
 			<defindex>1038</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Mask</item_type_name>
 			<item_name>#TF_BreatherBag</item_name>
 			<item_description>#TF_BreatherBag_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -44152,7 +44182,7 @@
 			<name>The Bacteria Blocker</name>
 			<defindex>1040</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Hood</item_type_name>
 			<item_name>#TF_BacteriaBlocker</item_name>
 			<item_description>#TF_BacteriaBlocker_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -45115,7 +45145,7 @@
 			<name>The War on Smissmas Battle Socks</name>
 			<defindex>1074</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Bombs</item_type_name>
+			<item_type_name>#TF_Wearable_Socks</item_type_name>
 			<item_name>#TF_Winter2013_BattleSocks</item_name>
 			<item_description>#TF_Winter2013_BattleSocks_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -45167,7 +45197,7 @@
 			<name>The Sack Fulla Smissmas</name>
 			<defindex>1075</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Backpack</item_type_name>
+			<item_type_name>#TF_Wearable_Stocking</item_type_name>
 			<item_name>#TF_Winter2013_SmissmasSack</item_name>
 			<item_description>#TF_Winter2013_SmissmasSack_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -45961,6 +45991,11 @@
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
 				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 			</attributes>
 		</item>
 		<item>
@@ -46167,7 +46202,7 @@
 			<name>The Criminal Cloak</name>
 			<defindex>1094</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Cape</item_type_name>
+			<item_type_name>#TF_Wearable_Cloak</item_type_name>
 			<item_name>#TF_CriminalCloak</item_name>
 			<item_description>#TF_CriminalCloak_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -47774,6 +47809,11 @@
 				</style>
 			</styles>
 			<attributes>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 				<attribute>
 					<name>display duck leaderboard</name>
 					<class>display_duck_leaderboard</class>

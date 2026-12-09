@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<qualities>
 		<Normal>0</Normal>
 		<rarity1>1</rarity1>
@@ -11706,6 +11706,83 @@ Matar a objetivos en llamas da un subidón de velocidad.</description_string>
 			<name>Alma chillona</name>
 		</particle>
 		<particle>
+			<system>unusual_celestialdial_teamcolor_red</system>
+			<id>429</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Celestial Aegis</name>
+		</particle>
+		<particle>
+			<system>unusual_celestialdial_teamcolor_blue</system>
+			<id>430</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Celestial Aegis</name>
+		</particle>
+		<particle>
+			<system>unusual_celestialdial_purple_parent</system>
+			<id>431</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Celestial Dial</name>
+		</particle>
+		<particle>
+			<system>unusual_celestialdial_green_parent</system>
+			<id>432</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Celestial Gyre</name>
+		</particle>
+		<particle>
+			<system>unusual_companygift_teamcolor_red</system>
+			<id>433</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Company Gift</name>
+		</particle>
+		<particle>
+			<system>unusual_companygift_teamcolor_blue</system>
+			<id>434</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Company Gift</name>
+		</particle>
+		<particle>
+			<system>unusual_fimbulwinter_teamcolor_red</system>
+			<id>435</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Fimbulwinter</name>
+		</particle>
+		<particle>
+			<system>unusual_fimbulwinter_teamcolor_blue</system>
+			<id>436</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Fimbulwinter</name>
+		</particle>
+		<particle>
+			<system>unusual_gildedsnowflakes_teamcolor_red</system>
+			<id>437</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Gilded Snowflakes</name>
+		</particle>
+		<particle>
+			<system>unusual_gildedsnowflakes_teamcolor_blue</system>
+			<id>438</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Gilded Snowflakes</name>
+		</particle>
+		<particle>
+			<system>unusual_gildedsnowflakes_parent_white</system>
+			<id>439</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Blessed Snowflakes</name>
+		</particle>
+		<particle>
 			<system>weapon_unusual_hot</system>
 			<id>701</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
@@ -13220,6 +13297,72 @@ Matar a objetivos en llamas da un subidón de velocidad.</description_string>
 			<id>3242</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
 			<name>Radioactivo</name>
+		</particle>
+		<particle>
+			<system>utaunt_spiralcool_green_parent</system>
+			<id>3243</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Hexed Helix</name>
+		</particle>
+		<particle>
+			<system>utaunt_spiralcool_orange_parent</system>
+			<id>3244</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Twisting Trance</name>
+		</particle>
+		<particle>
+			<system>utaunt_spiralcool_purple_parent</system>
+			<id>3245</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Wicked Whirl</name>
+		</particle>
+		<particle>
+			<system>utaunt_frost_whirlwind6_teamcolor_red</system>
+			<id>3246</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Rivalry Surge</name>
+		</particle>
+		<particle>
+			<system>utaunt_frost_whirlwind6_teamcolor_blue</system>
+			<id>3247</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Rivalry Surge</name>
+		</particle>
+		<particle>
+			<system>utaunt_frost_whirlwind6_aurora_parent</system>
+			<id>3248</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Boreal Maelstrom</name>
+		</particle>
+		<particle>
+			<system>utaunt_ornamental_orb_parent</system>
+			<id>3249</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Ornamental Orb</name>
+		</particle>
+		<particle>
+			<system>utaunt_winterwisp_teamcolor_red</system>
+			<id>3250</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Splendent Snow Festival</name>
+		</particle>
+		<particle>
+			<system>utaunt_winterwisp_teamcolor_blue</system>
+			<id>3251</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Splendent Snow Festival</name>
+		</particle>
+		<particle>
+			<system>utaunt_winterwisp_purple_parent</system>
+			<id>3252</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Alluring Snow Festival</name>
+		</particle>
+		<particle>
+			<system>utaunt_winterwisp_green_parent</system>
+			<id>3253</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Mystic Snow Festival</name>
 		</particle>
 		<particle>
 			<system>killstreak_eyeglow_4_teamcolor_red</system>

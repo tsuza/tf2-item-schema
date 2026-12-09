@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -2866,7 +2866,7 @@ Plus că încălzește supa.</item_description>
 			<name>Respectless Rubber Glove</name>
 			<defindex>102</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Mănușă</item_type_name>
 			<item_name>Respectless Rubber Glove</item_name>
 			<item_description>Nu mai contează câți oameni te respectă atunci când sunt în flăcări.</item_description>
 			<proper_name>false</proper_name>
@@ -2914,7 +2914,7 @@ Plus că încălzește supa.</item_description>
 			<name>Camera Beard</name>
 			<defindex>103</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Păr facial</item_type_name>
+			<item_type_name>Cameră</item_type_name>
 			<item_name>Camera Beard</item_name>
 			<item_description>Nu te deranjează dacă citesc acest document strict secret cu barba, nu-i așa?</item_description>
 			<proper_name>false</proper_name>
@@ -2962,7 +2962,7 @@ Plus că încălzește supa.</item_description>
 			<name>Otolaryngologist&apos;s Mirror</name>
 			<defindex>104</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Oglindă frontală</item_type_name>
 			<item_name>Otolaryngologist&apos;s Mirror</item_name>
 			<item_description>Nici noi nu îl putem pronunța.</item_description>
 			<proper_name>false</proper_name>
@@ -4986,7 +4986,7 @@ Sentry-urile sunt dezactivate timp de 3 secunde după ce dezechipezi Wranglerul.
 			<name>Engineer Welding Mask</name>
 			<defindex>148</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Mască</item_type_name>
+			<item_type_name>Scut</item_type_name>
 			<item_name>Hotrod</item_name>
 			<item_description>Bate-ți joc de soare cu dungi de flăcări, când razele UV sunt reflectate inofensiv departe de globul tău ocular.</item_description>
 			<proper_name>false</proper_name>
@@ -5480,6 +5480,11 @@ Alt-fire: Împarte o ciocolată cu un prieten (Kit de viață mic)</item_descrip
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -5590,6 +5595,11 @@ Alt-fire: Împarte o ciocolată cu un prieten (Kit de viață mic)</item_descrip
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -6071,7 +6081,7 @@ Această batjocură necesită un partener. Apasă tasta pentru batjocură pentru
 			<name>Scout Whoopee Cap</name>
 			<defindex>174</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Coroană</item_type_name>
 			<item_name>Whoopee Cap</item_name>
 			<item_description>Trebuie să fii un tont ca să nu realizezi că această șapcă este apogeul modei pentru tineretul rafinat.</item_description>
 			<proper_name>false</proper_name>
@@ -6167,7 +6177,7 @@ Această batjocură necesită un partener. Apasă tasta pentru batjocură pentru
 			<name>Medic Goggles</name>
 			<defindex>177</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ochelari</item_type_name>
+			<item_type_name>Ochelari de protecție</item_type_name>
 			<item_name>Ze Goggles</item_name>
 			<item_description>Nimic</item_description>
 			<proper_name>false</proper_name>
@@ -6214,7 +6224,7 @@ Această batjocură necesită un partener. Apasă tasta pentru batjocură pentru
 			<name>Engineer Earmuffs</name>
 			<defindex>178</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Căști</item_type_name>
 			<item_name>Safe&apos;n&apos;Sound</item_name>
 			<item_description>Devine greu să încerci să calculezi torsiunea externă totală a rotației corpului prin momentul de impuls vectorial când sunetul de împușcături și moarte din jurul tău te distrage. Construiește o mașinărie mai bună și mai sigură cu Căștile de Protecție!</item_description>
 			<proper_name>false</proper_name>
@@ -8975,7 +8985,7 @@ Marește nivelul ei câștigând dueluri!</item_description>
 			<name>Old Guadalajara</name>
 			<defindex>247</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Sombrero</item_type_name>
 			<item_name>Old Guadalajara</item_name>
 			<item_description>Această pălărie adaugă condimente fiecărei ocazii.</item_description>
 			<proper_name>false</proper_name>
@@ -9541,7 +9551,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Polycount Pin</name>
 			<defindex>262</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Insignă</item_type_name>
+			<item_type_name>Medalie comunitară</item_type_name>
 			<item_name>Polycount Pin</item_name>
 			<item_description>Dată participanților la concursul Polycount.</item_description>
 			<proper_name>false</proper_name>
@@ -9854,7 +9864,7 @@ cele care locuiesc în interiorul lui Eyelander.	</item_description>
 			<name>Halloween Mask - Scout</name>
 			<defindex>268</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Mască</item_type_name>
 			<item_name>Scout Mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9895,7 +9905,7 @@ cele care locuiesc în interiorul lui Eyelander.	</item_description>
 			<name>Halloween Mask - Sniper</name>
 			<defindex>269</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Mască</item_type_name>
 			<item_name>Sniper Mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9936,7 +9946,7 @@ cele care locuiesc în interiorul lui Eyelander.	</item_description>
 			<name>Halloween Mask - Soldier</name>
 			<defindex>270</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Mască</item_type_name>
 			<item_name>Soldier Mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9977,7 +9987,7 @@ cele care locuiesc în interiorul lui Eyelander.	</item_description>
 			<name>Halloween Mask - Demoman</name>
 			<defindex>271</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Mască</item_type_name>
 			<item_name>Demoman Mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10018,7 +10028,7 @@ cele care locuiesc în interiorul lui Eyelander.	</item_description>
 			<name>Halloween Mask - Medic</name>
 			<defindex>272</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Mască</item_type_name>
 			<item_name>Medic Mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10059,7 +10069,7 @@ cele care locuiesc în interiorul lui Eyelander.	</item_description>
 			<name>Halloween Mask - Heavy</name>
 			<defindex>273</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Mască</item_type_name>
 			<item_name>Heavy Mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10100,7 +10110,7 @@ cele care locuiesc în interiorul lui Eyelander.	</item_description>
 			<name>Halloween Mask - Spy</name>
 			<defindex>274</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Mască</item_type_name>
 			<item_name>Spy Mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10141,7 +10151,7 @@ cele care locuiesc în interiorul lui Eyelander.	</item_description>
 			<name>Halloween Mask - Engineer</name>
 			<defindex>275</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Mască</item_type_name>
 			<item_name>Engineer Mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10182,7 +10192,7 @@ cele care locuiesc în interiorul lui Eyelander.	</item_description>
 			<name>Halloween Mask - Pyro</name>
 			<defindex>276</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Mască</item_type_name>
 			<item_name>Pyro Mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10223,7 +10233,7 @@ cele care locuiesc în interiorul lui Eyelander.	</item_description>
 			<name>Halloween Mask - Saxton Hale</name>
 			<defindex>277</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Mască</item_type_name>
 			<item_name>Saxton Hale Mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10778,7 +10788,7 @@ cele care locuiesc în interiorul lui Eyelander.	</item_description>
 			<name>Horrific Headsplitter</name>
 			<defindex>291</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Durere de cap</item_type_name>
 			<item_name>Horrific Headsplitter</item_name>
 			<item_description>Când se poartă o asemenea pălărie cel mai bine e să ai o minte deschisă.</item_description>
 			<proper_name>false</proper_name>
@@ -10823,7 +10833,7 @@ cele care locuiesc în interiorul lui Eyelander.	</item_description>
 			<name>Poker Visor</name>
 			<defindex>292</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Vizieră</item_type_name>
 			<item_name>Dealer&apos;s Visor</item_name>
 			<item_description>Să nu încerci s-o păcălești pe Sașa.</item_description>
 			<proper_name>false</proper_name>
@@ -10893,6 +10903,11 @@ cele care locuiesc în interiorul lui Eyelander.	</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -11117,7 +11132,7 @@ cele care locuiesc în interiorul lui Eyelander.	</item_description>
 			<name>Camera Helm</name>
 			<defindex>302</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Echipament pentru cap</item_type_name>
+			<item_type_name>Cameră</item_type_name>
 			<item_name>Frontline Field Recorder</item_name>
 			<item_description>Eu sunt scenaristul, directorul, și starul.</item_description>
 			<proper_name>false</proper_name>
@@ -11318,7 +11333,7 @@ Această armă se reîncarcă automat cand nu este activă.</item_description>
 			<name>Scotch Bonnet</name>
 			<defindex>306</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Echipament pentru cap</item_type_name>
+			<item_type_name>Cască</item_type_name>
 			<item_name>Scotch Bonnet</item_name>
 			<item_description>Nu-i lăsa pe imbecili să te lase și fără ochiul cel bun!</item_description>
 			<proper_name>false</proper_name>
@@ -11962,7 +11977,7 @@ Cine are nevoie de pâine?</item_description>
 			<name>Prancer&apos;s Pride</name>
 			<defindex>318</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Coarne</item_type_name>
 			<item_name>Prancer&apos;s Pride</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12771,7 +12786,7 @@ Cine are nevoie de pâine?</item_description>
 			<name>KF Pyro Tie</name>
 			<defindex>336</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Cravată</item_type_name>
 			<item_name>Stockbroker&apos;s Scarf</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12905,7 +12920,7 @@ Cine are nevoie de pâine?</item_description>
 			<name>Exquisite Rack</name>
 			<defindex>339</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesoriu</item_type_name>
+			<item_type_name>Coarne</item_type_name>
 			<item_name>Exquisite Rack</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13042,7 +13057,7 @@ Cine are nevoie de pâine?</item_description>
 			<name>Prince Tavish&apos;s Crown</name>
 			<defindex>342</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Coroană</item_type_name>
 			<item_name>Prince Tavish&apos;s Crown</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -14707,7 +14722,7 @@ celălalt pe orice altceva.</item_description>
 			<name>Reggaelator</name>
 			<defindex>390</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Păr</item_type_name>
 			<item_name>Reggaelator</item_name>
 			<item_description>Fiecare lucru mic o sa fie bine.</item_description>
 			<proper_name>false</proper_name>
@@ -15616,7 +15631,7 @@ Obține o lovitură critică de meleu după impactul cu un inamic de la distanț
 			<name>Benefactor&apos;s Kanmuri</name>
 			<defindex>409</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Coroană</item_type_name>
 			<item_name>Benefactor&apos;s Kanmuri</item_name>
 			<item_description>Sprijinim ajutorul către victimele dezastrului din Japonia</item_description>
 			<proper_name>false</proper_name>
@@ -15662,7 +15677,7 @@ Obține o lovitură critică de meleu după impactul cu un inamic de la distanț
 			<name>Mangnanimous Monarch</name>
 			<defindex>410</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Coroană</item_type_name>
 			<item_name>Magnanimous Monarch</item_name>
 			<item_description>Sprijinim ajutorul către victimele dezastrului din Japonia</item_description>
 			<proper_name>false</proper_name>
@@ -16858,7 +16873,7 @@ Echipează acest obiect într-un slot de batjocură. Activează batjocura pentru
 			<name>Lord Cockswain&apos;s Pith Helmet</name>
 			<defindex>439</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Echipament pentru cap</item_type_name>
+			<item_type_name>Cască</item_type_name>
 			<item_name>Lord Cockswain&apos;s Pith Helmet</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -18152,7 +18167,7 @@ Râzi împreună cu toată lumea, cu excepția tipului pe care tocmai l-ai împu
 			<name>Scout MtG Hat</name>
 			<defindex>468</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ochelari</item_type_name>
+			<item_type_name>Ochelari de protecție</item_type_name>
 			<item_name>Planeswalker Goggles</item_name>
 			<item_description>Nu îți mai intră muște în ochi când străbați harta.</item_description>
 			<proper_name>true</proper_name>
@@ -20128,8 +20143,8 @@ AH, DUMNEZEULE, E FIXATĂ DE CAPUL LUI!</item_description>
 			<image_inventory>backpack/player/items/soldier/ro_helmet</image_inventory>
 			<min_ilevel>10</min_ilevel>
 			<max_ilevel>10</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.77decfd553bf7f92b6dee93659d74d05746bf50d.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.3cd35448abe2f1cd575ee4dcede76d2998a19fae.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.16819575fb33093467434cbf0df5a04c9775b59b.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.55d8ebcc2dd316618b5e4af0bec3a6b531b1bea3.png</image_url_large>
 			<drop_type>drop</drop_type>
 			<craft_class>hat</craft_class>
 			<craft_material_type>hat</craft_material_type>
@@ -20366,7 +20381,7 @@ AH, DUMNEZEULE, E FIXATĂ DE CAPUL LUI!</item_description>
 			<name>Belltower Spec Ops</name>
 			<defindex>521</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Cagulă</item_type_name>
 			<item_name>Nanobalaclava</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -20844,7 +20859,7 @@ Gamescom 2011</item_description>
 			<name>Sniper&apos;s Snipin&apos; Glass</name>
 			<defindex>534</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Ochelari</item_type_name>
 			<item_name>Sniper&apos;s Snipin&apos; Glass</item_name>
 			<item_description>Campionatul Internațional DOTA 2
 Gamescom 2011</item_description>
@@ -21272,7 +21287,7 @@ Gamescom 2011</item_description>
 			<name>Hair of the Dog</name>
 			<defindex>543</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Păr</item_type_name>
 			<item_name>Hair of the Dog</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21324,7 +21339,7 @@ Gamescom 2011</item_description>
 			<name>Scottish Snarl</name>
 			<defindex>544</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Mască</item_type_name>
 			<item_name>Scottish Snarl</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21376,7 +21391,7 @@ Gamescom 2011</item_description>
 			<name>Pickled Paws</name>
 			<defindex>545</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Încălțăminte</item_type_name>
 			<item_name>Pickled Paws</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21480,7 +21495,7 @@ Gamescom 2011</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Șal</item_type_name>
 			<item_name>B-Ankh!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21532,7 +21547,7 @@ Gamescom 2011</item_description>
 			<name>Futankhamun</name>
 			<defindex>548</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Încălțăminte</item_type_name>
 			<item_name>Futankhamun</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21584,7 +21599,7 @@ Gamescom 2011</item_description>
 			<name>Blazing Bull</name>
 			<defindex>549</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Coarne</item_type_name>
 			<item_name>Blazing Bull</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21636,7 +21651,7 @@ Gamescom 2011</item_description>
 			<name>Fallen Angel</name>
 			<defindex>550</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Aripi</item_type_name>
 			<item_name>Fallen Angel</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21740,7 +21755,7 @@ Gamescom 2011</item_description>
 			<name>Einstein</name>
 			<defindex>552</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Păr</item_type_name>
 			<item_name>Einstein</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21792,7 +21807,7 @@ Gamescom 2011</item_description>
 			<name>Dr. Gogglestache</name>
 			<defindex>553</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Ochelari de protecție</item_type_name>
 			<item_name>Dr. Gogglestache</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21844,7 +21859,7 @@ Gamescom 2011</item_description>
 			<name>Emerald Jarate</name>
 			<defindex>554</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Rucsac</item_type_name>
 			<item_name>Emerald Jarate</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22000,7 +22015,7 @@ Gamescom 2011</item_description>
 			<name>Shoestring Budget</name>
 			<defindex>557</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Încălțăminte</item_type_name>
 			<item_name>Shoestring Budget</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22104,7 +22119,7 @@ Gamescom 2011</item_description>
 			<name>Griffin&apos;s Gog</name>
 			<defindex>559</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Ochelari de protecție</item_type_name>
 			<item_name>Griffin&apos;s Gog</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22312,7 +22327,7 @@ Gamescom 2011</item_description>
 			<name>Steel-Toed Stompers</name>
 			<defindex>563</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Încălțăminte</item_type_name>
 			<item_name>Steel-Toed Stompers</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22416,7 +22431,7 @@ Gamescom 2011</item_description>
 			<name>Silver Bullets</name>
 			<defindex>565</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Gloanțe decorative</item_type_name>
 			<item_name>Silver Bullets</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22572,7 +22587,7 @@ Gamescom 2011</item_description>
 			<name>Frontier Flyboy</name>
 			<defindex>568</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Aripi</item_type_name>
 			<item_name>Frontier Flyboy</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22624,7 +22639,7 @@ Gamescom 2011</item_description>
 			<name>Legend of Bugfoot</name>
 			<defindex>569</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Încălțăminte</item_type_name>
 			<item_name>Legend of Bugfoot</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -23636,7 +23651,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Hairpiece</name>
 			<defindex>590</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Păr facial</item_type_name>
+			<item_type_name>Păr</item_type_name>
 			<item_name>Brainiac Hairpiece</item_name>
 			<item_description>Fiind o decorațiune pentru păr ce îmbunătățește matematica care se încumetă să potențeze simțurile oricărui suflet, fie el un gentleman al timpului liber ce merită un asemenea lucru, sau un detestabil muncitor al pământului căruia o bătaie nu i-ar fi nejustificată.</item_description>
 			<proper_name>true</proper_name>
@@ -23696,7 +23711,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Goggles</name>
 			<defindex>591</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ochelari</item_type_name>
+			<item_type_name>Ochelari de protecție</item_type_name>
 			<item_name>Brainiac Goggles</item_name>
 			<item_description>Sunt ochelari de tragere eliberați pe rețetă care caută să apere ochiul de reflexia de pe propria țeavă a armei corectând în același timp și Diplopia, Strabismul, ”Vederea Nervoasă”, Prezbitismul Prematur și alte varietăți de defecte structurale.</item_description>
 			<proper_name>true</proper_name>
@@ -24884,7 +24899,7 @@ Conține o mostră gratuită din gama noastră din această toamnă și poate fi
 			<name>The Hot Dogger</name>
 			<defindex>614</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Pork Product</item_type_name>
 			<item_name>Hot Dogger</item_name>
 			<item_description>A fost o explozie teribilă la fabrica de hot dog! Asta poți să le spui oamenilor, și ei o să te creadă deoarece o să arăți ca un expert în hod dog.</item_description>
 			<proper_name>true</proper_name>
@@ -25481,7 +25496,7 @@ Texturi modificate pot fi aplicate pe acest obiect.</item_description>
 			<name>The Flamboyant Flamenco</name>
 			<defindex>627</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Sombrero</item_type_name>
 			<item_name>Flamboyant Flamenco</item_name>
 			<item_description>Ajută-ți inamicii să celebreze Ziua Morților purtând această pălărie și apoi omorându-i.</item_description>
 			<proper_name>true</proper_name>
@@ -26057,7 +26072,7 @@ Texturi modificate pot fi aplicate pe acest obiect.</item_description>
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bluză</item_type_name>
+			<item_type_name>Bow Tie</item_type_name>
 			<item_name>Dr. Whoa</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -26305,7 +26320,7 @@ Texturi modificate pot fi aplicate pe acest obiect.</item_description>
 			<name>The Head Warmer</name>
 			<defindex>644</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Glugă</item_type_name>
 			<item_name>Head Warmer</item_name>
 			<item_description>Acest izolator al incineratorului îți menține perfect capul la 105 grade Fahrenheit în timp ce atenuează halucinațiile induse de purtarea unei pălării ce îți coace încetișor creierul.</item_description>
 			<proper_name>true</proper_name>
@@ -26450,6 +26465,11 @@ Texturi modificate pot fi aplicate pe acest obiect.</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -26787,7 +26807,7 @@ Texturi modificate pot fi aplicate pe acest obiect.</item_description>
 			<name>The Bootie Time</name>
 			<defindex>653</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Haine</item_type_name>
+			<item_type_name>Cizme</item_type_name>
 			<item_name>Bootie Time</item_name>
 			<item_description>Încântătorule! Dansatorule! Splendidule! ȘIRETULE! Trageți sania lui Moș Crăciun singuri, bărbați mici și sexy ce sunteți.</item_description>
 			<proper_name>true</proper_name>
@@ -30811,7 +30831,7 @@ Capete o să cadă.</item_description>
 			<name>The Toss-Proof Towel</name>
 			<defindex>757</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Haine</item_type_name>
+			<item_type_name>Prosop</item_type_name>
 			<item_name>Toss-Proof Towel</item_name>
 			<item_description>Asigură-te că niciodată nu arunci în prosop, nici măcar din greșeală, păstrându-l frumos și aproape, de unde nu poate cădea și se preda că un laș când tu nu te uiți.</item_description>
 			<proper_name>true</proper_name>
@@ -30948,7 +30968,7 @@ Capete o să cadă.</item_description>
 			<name>The Front Runner</name>
 			<defindex>760</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Bentiță</item_type_name>
 			<item_name>Front Runner</item_name>
 			<item_description>Această banderolă comemorativă este un tribut minunat adus eroilor – și nu folosim acest cuvânt într-un mod superficial - care își trăiesc viața ca flăcările lumânărilor în bătaia vântului.</item_description>
 			<proper_name>true</proper_name>
@@ -31660,6 +31680,11 @@ Capete o să cadă.</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -32124,7 +32149,7 @@ Capete o să cadă.</item_description>
 			<name>The Business Casual</name>
 			<defindex>782</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bluză</item_type_name>
+			<item_type_name>Costum</item_type_name>
 			<item_name>Business Casual</item_name>
 			<item_description>Transmite eleganță din față și chiar mai multă eleganță din spate. Acum: verifică lateralele. Întradevăr. Eleganța se regăsește și aici. Acoperă esența eleganței cu acest sacou fără nasturi.</item_description>
 			<proper_name>true</proper_name>
@@ -32237,7 +32262,7 @@ Capete o să cadă.</item_description>
 			<name>The Idea Tube</name>
 			<defindex>784</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Rucsac</item_type_name>
+			<item_type_name>Planuri</item_type_name>
 			<item_name>Idea Tube</item_name>
 			<item_description>Acest frumos cilindru din piele reprezintă o îmbunătățire a jurnalului în orice aspect. Ai gânduri secrete? Scrie-le, fă-le ghem și bagă-le în tub. Este atât de ușor să găsești un gând. Trebuie doar să golești tubul și iată-le. Ești la o dezghemuire distanță de a ți-l aminti.</item_description>
 			<proper_name>true</proper_name>
@@ -32286,7 +32311,7 @@ Capete o să cadă.</item_description>
 			<name>Robot Chicken Hat</name>
 			<defindex>785</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Augmentare accesoriu</item_type_name>
 			<item_name>Robot Chicken Hat</item_name>
 			<item_description>De ce a traversat găina strada CU ADEVĂRAT? Să fie lovită de o mașină, furată de savanți nebuni, și transformată într-o căciulă terifiantă de cyborg pe care să o poți purta. Așadar data viitoare când auzi pe cineva spunându-ți o glumă, trimite-l pe fațarnicul glumeț drept înainte, pentru că tu ai DOVEZILE.</item_description>
 			<proper_name>false</proper_name>
@@ -33861,7 +33886,7 @@ Foc alternativ: Eliberează o explozie de aer care împinge inamici, proiectile 
 			<name>The Russian Rocketeer</name>
 			<defindex>820</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Rucsac</item_type_name>
+			<item_type_name>Rezervor de combustibil</item_type_name>
 			<item_name>Russian Rocketeer</item_name>
 			<item_description>Fiind ultimul răcnet în materie de propulsare în spațiu a primatelor, acest jet pack a fost testat exclusiv de maimuțe! Trebuie să insistăm în a preciza cât de puțini oameni au testat acest produs!</item_description>
 			<proper_name>true</proper_name>
@@ -33966,7 +33991,7 @@ Foc alternativ: Eliberează o explozie de aer care împinge inamici, proiectile 
 			<name>The Pocket Purrer</name>
 			<defindex>823</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ghiozdan</item_type_name>
+			<item_type_name>Însoțitor de buzunar</item_type_name>
 			<item_name>Pocket Purrer</item_name>
 			<item_description>Fapt puțin cunoscut : pisicile sunt niște ingineri fantastici. Întreabă despre asta data viitoare când te întâlnești cu una. În cazul în care nu vorbești felină, &quot;miau&quot; înseamnă că &quot;grindă în consolă este deformată deasupra grinzii tip g.&quot; Proabil va spune asta de multe ori.</item_description>
 			<proper_name>true</proper_name>
@@ -34020,7 +34045,7 @@ Foc alternativ: Eliberează o explozie de aer care împinge inamici, proiectile 
 			<name>The Koala Compact</name>
 			<defindex>824</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ghiozdan</item_type_name>
+			<item_type_name>Însoțitor de buzunar</item_type_name>
 			<item_name>Koala Compact</item_name>
 			<item_description>Privește cum inamicii tremură de frică în fața acestui micuț koala! Aude-i cum țipă numai la privirea acestei înfricoșătoare pălărioare! Simte-i agitându-se la cât de neobișnuit de mic este!
 Atenție: Este posibil ca nici tu însuți să nu poți face față terorii!</item_description>
@@ -34181,7 +34206,7 @@ Atenție: Este posibil ca nici tu însuți să nu poți face față terorii!</it
 			<name>The Track Terrorizer</name>
 			<defindex>827</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bluză</item_type_name>
+			<item_type_name>Jachetă</item_type_name>
 			<item_name>Track Terrorizer</item_name>
 			<item_description>Pentru o perioadă scurtă de timp în liceu, Scout s-a alăturat echipei de atletici într-una din numeroasele sale încercări de a agăța fete. A fost dat afară după trei zile, după ce toată lumea a realizat că are 23 de ani și că nici nu era înscris la școală.</item_description>
 			<proper_name>true</proper_name>
@@ -35076,7 +35101,7 @@ Atenție: Este posibil ca nici tu însuți să nu poți face față terorii!</it
 			<name>The Tin Pot</name>
 			<defindex>844</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Cască</item_type_name>
 			<item_name>Tin Pot</item_name>
 			<item_description>Partea frumoasă la această cască este că oprește gloanțele (nu le oprește)! Uite-te la ea – este făcută din metal al roboților! Gloanțele nu pot trece prin metalul roboților (acestea cu siguranță pot)! Cu siguranță nu există posibilitatea de a fi rănit cât timp porți această pălărie (desigur că poți).</item_description>
 			<proper_name>true</proper_name>
@@ -35272,7 +35297,7 @@ Atenție: Este posibil ca nici tu însuți să nu poți face față terorii!</it
 			<name>The Tin-1000</name>
 			<defindex>848</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Cască</item_type_name>
 			<item_name>Tin-1000</item_name>
 			<item_description>Te deranjează lume în timp ce încerci să mncești? Pune-ți pe cap Tin-1000, holbează-te la ei fără să clipești cu ochii tăi de robot roșii, lipsiți de suflet și privește cum se fac nevăzuți plini de teroare. Este o metodă excelentă de a mai restrânge cercul tău de prieteni – rapid!</item_description>
 			<proper_name>true</proper_name>
@@ -35499,7 +35524,7 @@ Atenție: Este posibil ca nici tu însuți să nu poți face față terorii!</it
 			<name>Area 451</name>
 			<defindex>854</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Mască</item_type_name>
 			<item_name>Area 451</item_name>
 			<item_description>Dacă extratereștri ar invada vreodată Badlands și și-ar folosi puterile speciale pentru a face ca toate capetele noastre să arate ca și capete extraterestre, aceasta este reprezentarea științific corectă a cum va arăta Pyro. Am încercat să facem reprezentări similare și cu restul claselor din echipa TF, dar am terminat doar una cu Heavy și de atunci nu ne-am mai oprit din vomitat și plâns pentru a le termina și pe celălalte.</item_description>
 			<proper_name>false</proper_name>
@@ -35880,6 +35905,11 @@ Atenție: Este posibil ca nici tu însuți să nu poți face față terorii!</it
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -36518,7 +36548,7 @@ Atenție: Este posibil ca nici tu însuți să nu poți face față terorii!</it
 			<name>The Foppish Physician</name>
 			<defindex>878</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Haine</item_type_name>
+			<item_type_name>Uniformă</item_type_name>
 			<item_name>Foppish Physician</item_name>
 			<item_description>Chiar dacă faci o trepanație unui craniu pentru a elibera stafiile bolii sau atașezi destule lipitori pe un pacient încât acesta va leșina din cauza pierderii de sânge înainte să apuci să elimini vreun membru ce arată ciudat, această cămașă gulerată și acest palton bine pus la punct vor asigura pacienții că au ajuns la locul potrivit pentru tratamentul lor teribil de nebun din secolul 18.</item_description>
 			<proper_name>true</proper_name>
@@ -36575,7 +36605,7 @@ Atenție: Este posibil ca nici tu însuți să nu poți face față terorii!</it
 			<name>The Distinguished Rogue</name>
 			<defindex>879</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Haine</item_type_name>
+			<item_type_name>Uniformă</item_type_name>
 			<item_name>Distinguished Rogue</item_name>
 			<item_description>Această haină depune atât de mult efort pentru a te face să arăți ca un bărbat sofisticat al spionajului, încât nu va trebui să porți nimic altceva. Vezi cum se întorc toate acele capete data următoare când te duci la o gală extravagantă complet nud, exceptând această haină. Atâta gelozie. Dar de omul acela ce sună a poliție? Oare este și EL gelos? Da, chiar este.</item_description>
 			<proper_name>true</proper_name>
@@ -38238,7 +38268,7 @@ Foc alternativ: Eliberează o explozie de aer care împinge inamici, proiectile 
 			<name>The Scarecrow</name>
 			<defindex>919</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Piesă de costum</item_type_name>
 			<item_name>Scarecrow</item_name>
 			<item_description>Ai nevoie de o sperietoare de ciori dar nu ai lemne sau paie? De ce să nu îl capturezi pe Spy, să-i coși gura, să-i pui nasturi în loc de ochi și apoi să-l pui pe un câmp cu porumb? Probabil că nu se va supăra. Tuturor le place porumbul.</item_description>
 			<proper_name>true</proper_name>
@@ -38330,7 +38360,7 @@ Foc alternativ: Eliberează o explozie de aer care împinge inamici, proiectile 
 			<name>The Executioner</name>
 			<defindex>921</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Glugă</item_type_name>
 			<item_name>Executioner</item_name>
 			<item_description>Să fii călău e mai mult decât uciderea oamenilor. Câteodată trebuie să-i torturezi mai întâi. Sfat: Pentru a face lucrurile mai interesante, de ce să nu torturezi pe cineva până țipă cuvântul secret? (Indiciu: cuvântul secret este &quot;Libertate&quot;.)</item_description>
 			<proper_name>true</proper_name>
@@ -38582,7 +38612,7 @@ Foc alternativ: Eliberează o explozie de aer care împinge inamici, proiectile 
 			<name>The Zipperface</name>
 			<defindex>926</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Rană</item_type_name>
 			<item_name>Zipperface</item_name>
 			<item_description>&quot;Tati, cum arată craniul tău?&quot; &quot;Cred că nu vom afla vreodată, din cauza mutrei mele tâmpe.&quot; Poc-trap! Moacă pocită! Niciodată nu vei mai pica prost în fața 
 copiilor tăi!</item_description>
@@ -38828,7 +38858,7 @@ copiilor tăi!</item_description>
 			<name>The Grand Duchess Fairy Wings</name>
 			<defindex>931</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Aripi</item_type_name>
 			<item_name>Grand Duchess Fairy Wings</item_name>
 			<item_description>Sărbătorește viața Marii Ducese Anastasia Nikolaevna cu acest costum istoric melancolic. Bucură-te de această replică a aripilor de zână pe care le purta, în timp ce guverna Rusia din vârful tronului ei din bomboane, înalt de 100 de picioare.</item_description>
 			<proper_name>true</proper_name>
@@ -38878,7 +38908,7 @@ copiilor tăi!</item_description>
 			<name>The Grand Duchess Tiara</name>
 			<defindex>932</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Piesă de costum</item_type_name>
+			<item_type_name>Coroană</item_type_name>
 			<item_name>Grand Duchess Tiara</item_name>
 			<item_description>Sărbătorește viața Marii Ducese Anastasia Nikolaevna cu acest costum istoric melancolic. Bucură-te de această replică a diademei pe care o purta, în timp ce guverna Rusia din vârful tronului ei din bomboane, înalt de 100 de picioare.</item_description>
 			<proper_name>true</proper_name>
@@ -39122,7 +39152,7 @@ copiilor tăi!</item_description>
 			<name>The Wraith Wrap</name>
 			<defindex>937</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Haine</item_type_name>
+			<item_type_name>Glugă</item_type_name>
 			<item_name>Wraith Wrap</item_name>
 			<item_description>Accesoriul perfect pentru păstrarea anonimatului în timp ce furi inele de la pitici.</item_description>
 			<proper_name>true</proper_name>
@@ -39169,7 +39199,7 @@ copiilor tăi!</item_description>
 			<name>The Coffin Kit</name>
 			<defindex>938</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Rucsac</item_type_name>
+			<item_type_name>Coșciug</item_type_name>
 			<item_name>Coffin Kit</item_name>
 			<item_description>Spre deosebire de alte seturi de supraviețuire, acest pachet util de ultim-ajutor presupune cu siguranță că atunci când vei fi într-o situație de supraviețuire, vei muri. Doar trage de sfoară pentru a umfla coșciugul în miniatură într-una de mărime standard pentru hoituri în care poți muri direct în ea.</item_description>
 			<proper_name>true</proper_name>
@@ -39551,7 +39581,7 @@ copiilor tăi!</item_description>
 			<name>The Siberian Sophisticate</name>
 			<defindex>946</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bluză</item_type_name>
+			<item_type_name>Costum</item_type_name>
 			<item_name>Siberian Sophisticate</item_name>
 			<item_description>Cămașa și cravata le dau de înțeles inamicilor că ești serios. Dar vesta cu mâneci scurte le spune că ești genul de om de afaceri care nu poate găsi un sacou de costum care să îți acopere armele imense.</item_description>
 			<proper_name>true</proper_name>
@@ -40991,7 +41021,7 @@ Foc alternativ: Eliberează o explozie de aer care împinge inamici, proiectile 
 			<name>Der Wintermantel</name>
 			<defindex>978</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Haine</item_type_name>
+			<item_type_name>Haină</item_type_name>
 			<item_name>Der Wintermantel</item_name>
 			<item_description>Această combinație de haină de blană și pulover vine cu garanția Mann Co. - și anume că, la fel ca toate produsele noastre, cel puțin trei specii pe cale de dispariție s-au evaporat în timpul realizării acestui produs. Notă: blana este sintetică.</item_description>
 			<proper_name>false</proper_name>
@@ -41153,7 +41183,7 @@ Foc alternativ: Eliberează o explozie de aer care împinge inamici, proiectile 
 			<name>The Cold Killer</name>
 			<defindex>981</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Glugă</item_type_name>
 			<item_name>Cold Killer</item_name>
 			<item_description>Topește-te în umbrele iernatice folosind Cold Killer, în cazul în care umbrele sunt un amestec de alb, roșu, maro și kaki.</item_description>
 			<proper_name>true</proper_name>
@@ -41434,7 +41464,7 @@ Foc alternativ: Eliberează o explozie de aer care împinge inamici, proiectile 
 			<name>The Mutton Mann</name>
 			<defindex>986</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Păr</item_type_name>
+			<item_type_name>Păr facial</item_type_name>
 			<item_name>Mutton Mann</item_name>
 			<item_description>Bucură-te de moda de ultimă oră a secolului nouăsprezece în domeniul perciunilor, cu acești perciuni deosebiți ce îți îmbrățișează fața. Nu e nicio lână în ei domnișoarelor, doar multă bărbăție.</item_description>
 			<proper_name>true</proper_name>
@@ -41783,7 +41813,7 @@ Foc alternativ: Eliberează o explozie de aer care împinge inamici, proiectile 
 			<name>Antlers</name>
 			<defindex>993</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesoriu</item_type_name>
+			<item_type_name>Coarne</item_type_name>
 			<item_name>Antlers</item_name>
 			<item_description>Oferă adversarilor tăi darul ezitării acestui sezon de sărbătoare când aceștia se opresc să gândească, &quot;Este acela un cerbișor drăgut, sau-&quot; POC! Mort.</item_description>
 			<proper_name>false</proper_name>
@@ -43160,7 +43190,7 @@ Stâpânește puterea profană a Celui Întunecat (Yngwie Malmsteen) și zdrobe�
 			<name>The Pounding Father</name>
 			<defindex>1018</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Păr</item_type_name>
 			<item_name>Pounding Father</item_name>
 			<item_description>Heavy nu poate minți. Heavy este primul Președinte Al Statelor Unite. Al nimicitorilor de copii mici și plângăcioși.</item_description>
 			<proper_name>true</proper_name>
@@ -43786,7 +43816,7 @@ Stâpânește puterea profană a Celui Întunecat (Yngwie Malmsteen) și zdrobe�
 			<name>The Necronomicrown</name>
 			<defindex>1031</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Coroană</item_type_name>
 			<item_name>Necronomicrown</item_name>
 			<item_description>Ca toți gemenii identici, te-ai născut dintr-un chist din gâtul fratelui tău, ai crescut într-un cap malefic, și în cele din urmă ai căzut de pe geamănul tău în corpul tău identic. Acum nu vă mai puteți deosebi! Elimină ghicitul cu această pălărie cranială de identifiere.</item_description>
 			<proper_name>true</proper_name>
@@ -44087,7 +44117,7 @@ on până la alte 23 persoane aflate pe server!</item_description>
 			<name>The Breather Bag</name>
 			<defindex>1038</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Mască</item_type_name>
 			<item_name>Breather Bag</item_name>
 			<item_description>De la invenția sacului de gunoi, umanitatea a tânjit să și-l pună pe cap. Până acum, aceasta însemna sufocare imediată. PÂNĂ ACUM! Sac de plastic pe capul tău? Să mai poți și respira? Datorită geniilor de la FaceBagHole Co., nu mai trebuie să alegi.</item_description>
 			<proper_name>true</proper_name>
@@ -44184,7 +44214,7 @@ on până la alte 23 persoane aflate pe server!</item_description>
 			<name>The Bacteria Blocker</name>
 			<defindex>1040</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pălărie</item_type_name>
+			<item_type_name>Glugă</item_type_name>
 			<item_name>Bacteria Blocker</item_name>
 			<item_description>Fața umană este coșul de gunoi al naturii. Totul de la salivă (săruturi) la unsoare (reparația motorului) la grămezi de carne parțial mușcată (mâncatul) la otravă (gustatul mâncării pentru regi) pot fi găsite pe fața (ta) obișnuită. Păstreaz-o mai puțin murdară cu Bacteria Blocker</item_description>
 			<proper_name>true</proper_name>
@@ -45147,7 +45177,7 @@ Echipeaz-o pentru a putea colecta și folosi vrăji.</item_description>
 			<name>The War on Smissmas Battle Socks</name>
 			<defindex>1074</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bombe decorative</item_type_name>
+			<item_type_name>Ciorapi</item_type_name>
 			<item_name>War on Smissmas Battle Socks</item_name>
 			<item_description>Oferit în urma fabricării insignei Oferta Steam de Sărbători 2013.</item_description>
 			<proper_name>true</proper_name>
@@ -45199,7 +45229,7 @@ Echipeaz-o pentru a putea colecta și folosi vrăji.</item_description>
 			<name>The Sack Fulla Smissmas</name>
 			<defindex>1075</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Rucsac</item_type_name>
+			<item_type_name>Ciorap de Crăciun</item_type_name>
 			<item_name>Sack Fulla Smissmas</item_name>
 			<item_description>Oferit în urma fabricării insignei Oferta Steam de Sărbători 2013.</item_description>
 			<proper_name>true</proper_name>
@@ -45998,6 +46028,11 @@ Sentry-urile sunt dezactivate timp de 3 secunde după ce dezechipezi Wranglerul.
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
 				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 			</attributes>
 		</item>
 		<item>
@@ -46202,7 +46237,7 @@ Sentry-urile sunt dezactivate timp de 3 secunde după ce dezechipezi Wranglerul.
 			<name>The Criminal Cloak</name>
 			<defindex>1094</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pelerină</item_type_name>
+			<item_type_name>Camuflaj</item_type_name>
 			<item_name>Criminal Cloak</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -47822,6 +47857,11 @@ Nivelurile mai mari sporesc primirea de rățuști.</item_description>
 				</style>
 			</styles>
 			<attributes>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 				<attribute>
 					<name>display duck leaderboard</name>
 					<class>display_duck_leaderboard</class>

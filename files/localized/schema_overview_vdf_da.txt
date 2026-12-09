@@ -1,7 +1,7 @@
 "result"
 {
 	"status"	"1"
-	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt"
+	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt"
 	"qualities"
 	{
 		"Normal"	"0"
@@ -13163,13 +13163,101 @@ Dræbende slag på brændende spillere giver en hastighedsforøgelse."
 		}
 		"411"
 		{
+			"system"	"unusual_celestialdial_teamcolor_red"
+			"id"	"429"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Celestial Aegis"
+		}
+		"412"
+		{
+			"system"	"unusual_celestialdial_teamcolor_blue"
+			"id"	"430"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Celestial Aegis"
+		}
+		"413"
+		{
+			"system"	"unusual_celestialdial_purple_parent"
+			"id"	"431"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Celestial Dial"
+		}
+		"414"
+		{
+			"system"	"unusual_celestialdial_green_parent"
+			"id"	"432"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Celestial Gyre"
+		}
+		"415"
+		{
+			"system"	"unusual_companygift_teamcolor_red"
+			"id"	"433"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Company Gift"
+		}
+		"416"
+		{
+			"system"	"unusual_companygift_teamcolor_blue"
+			"id"	"434"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Company Gift"
+		}
+		"417"
+		{
+			"system"	"unusual_fimbulwinter_teamcolor_red"
+			"id"	"435"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Fimbulwinter"
+		}
+		"418"
+		{
+			"system"	"unusual_fimbulwinter_teamcolor_blue"
+			"id"	"436"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Fimbulwinter"
+		}
+		"419"
+		{
+			"system"	"unusual_gildedsnowflakes_teamcolor_red"
+			"id"	"437"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Gilded Snowflakes"
+		}
+		"420"
+		{
+			"system"	"unusual_gildedsnowflakes_teamcolor_blue"
+			"id"	"438"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Gilded Snowflakes"
+		}
+		"421"
+		{
+			"system"	"unusual_gildedsnowflakes_parent_white"
+			"id"	"439"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Blessed Snowflakes"
+		}
+		"422"
+		{
 			"system"	"weapon_unusual_hot"
 			"id"	"701"
 			"attach_to_rootbone"	"0"
 			"attachment"	"unusual_0"
 			"name"	"Varm"
 		}
-		"412"
+		"423"
 		{
 			"system"	"weapon_unusual_isotope"
 			"id"	"702"
@@ -13177,7 +13265,7 @@ Dræbende slag på brændende spillere giver en hastighedsforøgelse."
 			"attachment"	"unusual_0"
 			"name"	"Isotop"
 		}
-		"413"
+		"424"
 		{
 			"system"	"weapon_unusual_cool"
 			"id"	"703"
@@ -13185,7 +13273,7 @@ Dræbende slag på brændende spillere giver en hastighedsforøgelse."
 			"attachment"	"unusual_0"
 			"name"	"Kølig"
 		}
-		"414"
+		"425"
 		{
 			"system"	"weapon_unusual_energyorb"
 			"id"	"704"
@@ -13193,1792 +13281,1869 @@ Dræbende slag på brændende spillere giver en hastighedsforøgelse."
 			"attachment"	"unusual_0"
 			"name"	"Energikugle"
 		}
-		"415"
+		"426"
 		{
 			"system"	"killstreak_eyeglow_1_teamcolor_red"
 			"id"	"2001"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2001"
 		}
-		"416"
+		"427"
 		{
 			"system"	"killstreak_t1_lvl1"
 			"id"	"2002"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2002"
 		}
-		"417"
+		"428"
 		{
 			"system"	"killstreak_t2_lvl1"
 			"id"	"2003"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2003"
 		}
-		"418"
+		"429"
 		{
 			"system"	"killstreak_t3_lvl1"
 			"id"	"2004"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2004"
 		}
-		"419"
+		"430"
 		{
 			"system"	"killstreak_t4_lvl1"
 			"id"	"2005"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2005"
 		}
-		"420"
+		"431"
 		{
 			"system"	"killstreak_t5_lvl1"
 			"id"	"2006"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2006"
 		}
-		"421"
+		"432"
 		{
 			"system"	"killstreak_t6_lvl1"
 			"id"	"2007"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2007"
 		}
-		"422"
+		"433"
 		{
 			"system"	"killstreak_t7_lvl1"
 			"id"	"2008"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2008"
 		}
-		"423"
+		"434"
 		{
 			"system"	"utaunt_firework_teamcolor_red"
 			"id"	"3001"
 			"attach_to_rootbone"	"0"
 			"name"	"Blændende Præstation"
 		}
-		"424"
+		"435"
 		{
 			"system"	"utaunt_firework_teamcolor_blue"
 			"id"	"3002"
 			"attach_to_rootbone"	"0"
 			"name"	"Blændende Præstation"
 		}
-		"425"
+		"436"
 		{
 			"system"	"utaunt_beams_yellow"
 			"id"	"3003"
 			"attach_to_rootbone"	"0"
 			"name"	"Hellig Gral"
 		}
-		"426"
+		"437"
 		{
 			"system"	"utaunt_disco_party"
 			"id"	"3004"
 			"attach_to_rootbone"	"0"
 			"name"	"'72"
 		}
-		"427"
+		"438"
 		{
 			"system"	"utaunt_hearts_glow_parent"
 			"id"	"3005"
 			"attach_to_rootbone"	"0"
 			"name"	"Fornøjelsens Springvand"
 		}
-		"428"
+		"439"
 		{
 			"system"	"utaunt_meteor_parent"
 			"id"	"3006"
 			"attach_to_rootbone"	"0"
 			"name"	"Skrigende Tiger"
 		}
-		"429"
+		"440"
 		{
 			"system"	"utaunt_cash_confetti"
 			"id"	"3007"
 			"attach_to_rootbone"	"0"
 			"name"	"Betalt Efter Evne"
 		}
-		"430"
+		"441"
 		{
 			"system"	"utaunt_tornado_parent_black"
 			"id"	"3008"
 			"attach_to_rootbone"	"0"
 			"name"	"Midnatshvirvelvind"
 		}
-		"431"
+		"442"
 		{
 			"system"	"utaunt_tornado_parent_white"
 			"id"	"3009"
 			"attach_to_rootbone"	"0"
 			"name"	"Sølvcyklon"
 		}
-		"432"
+		"443"
 		{
 			"system"	"utaunt_lightning_parent"
 			"id"	"3010"
 			"attach_to_rootbone"	"0"
 			"name"	"Meganedslag"
 		}
-		"433"
+		"444"
 		{
 			"system"	"utaunt_souls_green_parent"
 			"id"	"3011"
 			"attach_to_rootbone"	"0"
 			"name"	"Hjemsøgt Spøgelse"
 		}
-		"434"
+		"445"
 		{
 			"system"	"utaunt_souls_purple_parent"
 			"id"	"3012"
 			"attach_to_rootbone"	"0"
 			"name"	"Spøgelsesagtige Spøgelser"
 		}
-		"435"
+		"446"
 		{
 			"system"	"utaunt_hellpit_parent"
 			"id"	"3013"
 			"attach_to_rootbone"	"0"
 			"name"	"Helvedsild"
 		}
-		"436"
+		"447"
 		{
 			"system"	"utaunt_hellswirl"
 			"id"	"3014"
 			"attach_to_rootbone"	"0"
 			"name"	"Spektralsk Hvirvel"
 		}
-		"437"
+		"448"
 		{
 			"system"	"utaunt_headless"
 			"id"	"3015"
 			"attach_to_rootbone"	"0"
 			"name"	"Infernalske Flammer"
 		}
-		"438"
+		"449"
 		{
 			"system"	"utaunt_merasmus"
 			"id"	"3016"
 			"attach_to_rootbone"	"0"
 			"name"	"Infernalsk Røg"
 		}
-		"439"
+		"450"
 		{
 			"system"	"utaunt_bubbles_glow_green_parent"
 			"id"	"3017"
 			"attach_to_rootbone"	"0"
 			"name"	"Jalousiens Syrebobler"
 		}
-		"440"
+		"451"
 		{
 			"system"	"utaunt_bubbles_glow_orange_parent"
 			"id"	"3018"
 			"attach_to_rootbone"	"0"
 			"name"	"Attraktive Brandbobler"
 		}
-		"441"
+		"452"
 		{
 			"system"	"utaunt_bubbles_glow_purple_parent"
 			"id"	"3019"
 			"attach_to_rootbone"	"0"
 			"name"	"Fortrydelsens Giftbobler"
 		}
-		"442"
+		"453"
 		{
 			"system"	"utaunt_firework_dragon_parent"
 			"id"	"3020"
 			"attach_to_rootbone"	"0"
 			"name"	"Rumsterende Raketter"
 		}
-		"443"
+		"454"
 		{
 			"system"	"utaunt_smoke_moon_parent"
 			"id"	"3021"
 			"attach_to_rootbone"	"0"
 			"name"	"Uhyggelig Nat"
 		}
-		"444"
+		"455"
 		{
 			"system"	"utaunt_smoke_moon_green_parent"
 			"id"	"3022"
 			"attach_to_rootbone"	"0"
 			"name"	"Ildevarslende Nat"
 		}
-		"445"
+		"456"
 		{
 			"system"	"utaunt_arcane_purple_parent"
 			"id"	"3023"
 			"attach_to_rootbone"	"0"
 			"name"	"Forhekset"
 		}
-		"446"
+		"457"
 		{
 			"system"	"utaunt_arcane_green_parent"
 			"id"	"3024"
 			"attach_to_rootbone"	"0"
 			"name"	"Forbandet"
 		}
-		"447"
+		"458"
 		{
 			"system"	"utaunt_arcane_yellow_parent"
 			"id"	"3025"
 			"attach_to_rootbone"	"0"
 			"name"	"Fortryllet"
 		}
-		"448"
+		"459"
 		{
 			"system"	"utaunt_electric_mist_parent"
 			"id"	"3026"
 			"attach_to_rootbone"	"0"
 			"name"	"Statisk Tåge"
 		}
-		"449"
+		"460"
 		{
 			"system"	"utaunt_electricity_cloud_parent_WP"
 			"id"	"3027"
 			"attach_to_rootbone"	"0"
 			"name"	"Nervepirrende Nedslag"
 		}
-		"450"
+		"461"
 		{
 			"system"	"utaunt_electricity_cloud_parent_WB"
 			"id"	"3028"
 			"attach_to_rootbone"	"0"
 			"name"	"Traumatisk Torden"
 		}
-		"451"
+		"462"
 		{
 			"system"	"utaunt_electricity_cloud_parent_WY"
 			"id"	"3029"
 			"attach_to_rootbone"	"0"
 			"name"	"Jarate-chok"
 		}
-		"452"
+		"463"
 		{
 			"system"	"utaunt_portalswirl_purple_parent"
 			"id"	"3030"
 			"attach_to_rootbone"	"0"
 			"name"	"Underverdens Tomhed"
 		}
-		"453"
+		"464"
 		{
 			"system"	"utaunt_present_parent"
 			"id"	"3031"
 			"attach_to_rootbone"	"0"
 			"name"	"Godhjertet Godter"
 		}
-		"454"
+		"465"
 		{
 			"system"	"utaunt_snowring_icy_parent"
 			"id"	"3032"
 			"attach_to_rootbone"	"0"
 			"name"	"Vinterslør"
 		}
-		"455"
+		"466"
 		{
 			"system"	"utaunt_snowring_space_parent"
 			"id"	"3033"
 			"attach_to_rootbone"	"0"
 			"name"	"Arktisk Polarlys"
 		}
-		"456"
+		"467"
 		{
 			"system"	"utaunt_spirit_winter_parent"
 			"id"	"3034"
 			"attach_to_rootbone"	"0"
 			"name"	"Vinterånd"
 		}
-		"457"
+		"468"
 		{
 			"system"	"utaunt_spirit_festive_parent"
 			"id"	"3035"
 			"attach_to_rootbone"	"0"
 			"name"	"Festlig Ånd"
 		}
-		"458"
+		"469"
 		{
 			"system"	"utaunt_spirit_magical_parent"
 			"id"	"3036"
 			"attach_to_rootbone"	"0"
 			"name"	"Magisk Ånd"
 		}
-		"459"
+		"470"
 		{
 			"system"	"utaunt_astralbodies_greenorange_parent"
 			"id"	"3037"
 			"attach_to_rootbone"	"0"
 			"name"	"Spektral Eskorte"
 		}
-		"460"
+		"471"
 		{
 			"system"	"utaunt_astralbodies_tealpurple_parent"
 			"id"	"3038"
 			"attach_to_rootbone"	"0"
 			"name"	"Levende Stjernebilleder"
 		}
-		"461"
+		"472"
 		{
 			"system"	"utaunt_astralbodies_teamcolor_red"
 			"id"	"3039"
 			"attach_to_rootbone"	"0"
 			"name"	"Almægtig Assistance"
 		}
-		"462"
+		"473"
 		{
 			"system"	"utaunt_astralbodies_teamcolor_blue"
 			"id"	"3040"
 			"attach_to_rootbone"	"0"
 			"name"	"Almægtig Assistance"
 		}
-		"463"
+		"474"
 		{
 			"system"	"utaunt_glowyplayer_green_parent"
 			"id"	"3041"
 			"attach_to_rootbone"	"0"
 			"name"	"Smaragdskær"
 		}
-		"464"
+		"475"
 		{
 			"system"	"utaunt_glowyplayer_orange_parent"
 			"id"	"3042"
 			"attach_to_rootbone"	"0"
 			"name"	"Pyroforisk Personlighed"
 		}
-		"465"
+		"476"
 		{
 			"system"	"utaunt_glowyplayer_purple_parent"
 			"id"	"3043"
 			"attach_to_rootbone"	"0"
 			"name"	"Tryllebundet Tiltrækning"
 		}
-		"466"
+		"477"
 		{
 			"system"	"utaunt_electricity_parent"
 			"id"	"3044"
 			"attach_to_rootbone"	"0"
 			"name"	"Statisk Chok"
 		}
-		"467"
+		"478"
 		{
 			"system"	"utaunt_electricity_purple_parent"
 			"id"	"3045"
 			"attach_to_rootbone"	"0"
 			"name"	"Giftchok"
 		}
-		"468"
+		"479"
 		{
 			"system"	"utaunt_spider_green_parent"
 			"id"	"3046"
 			"attach_to_rootbone"	"0"
 			"name"	"Giftige Gysere"
 		}
-		"469"
+		"480"
 		{
 			"system"	"utaunt_spider_orange_parent"
 			"id"	"3047"
 			"attach_to_rootbone"	"0"
 			"name"	"Sporadiske Spindlere"
 		}
-		"470"
+		"481"
 		{
 			"system"	"utaunt_spider_purple_parent"
 			"id"	"3048"
 			"attach_to_rootbone"	"0"
 			"name"	"Kravlende Krybere"
 		}
-		"471"
+		"482"
 		{
 			"system"	"utaunt_tf2smissmas_tree_parent"
 			"id"	"3049"
 			"attach_to_rootbone"	"0"
 			"name"	"Stemningsfyldt Stjerne"
 		}
-		"472"
+		"483"
 		{
 			"system"	"utaunt_tf2smissmas_tree_parent_w"
 			"id"	"3050"
 			"attach_to_rootbone"	"0"
 			"name"	"Stivfrossen Stjerne"
 		}
-		"473"
+		"484"
 		{
 			"system"	"utaunt_spirits_blue_parent"
 			"id"	"3051"
 			"attach_to_rootbone"	"0"
 			"name"	"Apoteose"
 		}
-		"474"
+		"485"
 		{
 			"system"	"utaunt_spirits_purple_parent"
 			"id"	"3052"
 			"attach_to_rootbone"	"0"
 			"name"	"Himmelfart"
 		}
-		"475"
+		"486"
 		{
 			"system"	"utaunt_balloonicorn_reindeer_teamcolor_red"
 			"id"	"3053"
 			"attach_to_rootbone"	"0"
 			"name"	"Julemannens Rensdyr"
 		}
-		"476"
+		"487"
 		{
 			"system"	"utaunt_balloonicorn_reindeer_teamcolor_blue"
 			"id"	"3054"
 			"attach_to_rootbone"	"0"
 			"name"	"Julemannens Rensdyr"
 		}
-		"477"
+		"488"
 		{
 			"system"	"utaunt_twinkling_rgb_parent"
 			"id"	"3055"
 			"attach_to_rootbone"	"0"
 			"name"	"Glimtende Lys"
 		}
-		"478"
+		"489"
 		{
 			"system"	"utaunt_twinkling_goldsilver_parent"
 			"id"	"3056"
 			"attach_to_rootbone"	"0"
 			"name"	"Flimrende Lys"
 		}
-		"479"
+		"490"
 		{
 			"system"	"utaunt_chain_green_parent"
 			"id"	"3059"
 			"attach_to_rootbone"	"0"
 			"name"	"Hinsides Lænkning"
 		}
-		"480"
+		"491"
 		{
 			"system"	"utaunt_chain_purple_parent"
 			"id"	"3060"
 			"attach_to_rootbone"	"0"
 			"name"	"Forbandet Forbindelse"
 		}
-		"481"
+		"492"
 		{
 			"system"	"utaunt_tarotcard_teamcolor_red"
 			"id"	"3061"
 			"attach_to_rootbone"	"0"
 			"name"	"Cavalier de Carte"
 		}
-		"482"
+		"493"
 		{
 			"system"	"utaunt_tarotcard_teamcolor_blue"
 			"id"	"3062"
 			"attach_to_rootbone"	"0"
 			"name"	"Æterisk Kabale"
 		}
-		"483"
+		"494"
 		{
 			"system"	"utaunt_tarotcard_orange_parent"
 			"id"	"3063"
 			"attach_to_rootbone"	"0"
 			"name"	"Djævelsk Kortblanding"
 		}
-		"484"
+		"495"
 		{
 			"system"	"utaunt_tarotcard_purple_parent"
 			"id"	"3064"
 			"attach_to_rootbone"	"0"
 			"name"	"Magisk Kortblander"
 		}
-		"485"
+		"496"
 		{
 			"system"	"utaunt_elebound_green_parent"
 			"id"	"3065"
 			"attach_to_rootbone"	"0"
 			"name"	"Pulserende Energi"
 		}
-		"486"
+		"497"
 		{
 			"system"	"utaunt_elebound_purple_parent"
 			"id"	"3066"
 			"attach_to_rootbone"	"0"
 			"name"	"Tordende Lynild"
 		}
-		"487"
+		"498"
 		{
 			"system"	"utaunt_elebound_yellow_parent"
 			"id"	"3067"
 			"attach_to_rootbone"	"0"
 			"name"	"Stiktosset Strømleder"
 		}
-		"488"
+		"499"
 		{
 			"system"	"utaunt_wispy_parent_g"
 			"id"	"3068"
 			"attach_to_rootbone"	"0"
 			"name"	"Gyselige Glorier"
 		}
-		"489"
+		"500"
 		{
 			"system"	"utaunt_wispy_parent_p"
 			"id"	"3069"
 			"attach_to_rootbone"	"0"
 			"name"	"Nederdrægtige Nymfer"
 		}
-		"490"
+		"501"
 		{
 			"system"	"utaunt_auroraglow_green_parent"
 			"id"	"3070"
 			"attach_to_rootbone"	"0"
 			"name"	"Aurora Borealis"
 		}
-		"491"
+		"502"
 		{
 			"system"	"utaunt_auroraglow_orange_parent"
 			"id"	"3071"
 			"attach_to_rootbone"	"0"
 			"name"	"Aurora Australis"
 		}
-		"492"
+		"503"
 		{
 			"system"	"utaunt_auroraglow_purple_parent"
 			"id"	"3072"
 			"attach_to_rootbone"	"0"
 			"name"	"Aurora Polaris"
 		}
-		"493"
+		"504"
 		{
 			"system"	"utaunt_snowswirl_purple_parent"
 			"id"	"3073"
 			"attach_to_rootbone"	"0"
 			"name"	"Ametystvinde"
 		}
-		"494"
+		"505"
 		{
 			"system"	"utaunt_snowswirl_yellow_parent"
 			"id"	"3074"
 			"attach_to_rootbone"	"0"
 			"name"	"Jule Kuling"
 		}
-		"495"
+		"506"
 		{
 			"system"	"utaunt_snowswirl_teamcolor_red"
 			"id"	"3075"
 			"attach_to_rootbone"	"0"
 			"name"	"Hvirvlende Smissmas-vind"
 		}
-		"496"
+		"507"
 		{
 			"system"	"utaunt_snowswirl_teamcolor_blue"
 			"id"	"3076"
 			"attach_to_rootbone"	"0"
 			"name"	"Hvirvlende Smissmas-vind"
 		}
-		"497"
+		"508"
 		{
 			"system"	"utaunt_treespiral_green_parent"
 			"id"	"3077"
 			"attach_to_rootbone"	"0"
 			"name"	"Farverigt Fyrretræ"
 		}
-		"498"
+		"509"
 		{
 			"system"	"utaunt_treespiral_purple_parent"
 			"id"	"3078"
 			"attach_to_rootbone"	"0"
 			"name"	"Prægtigt Pynt"
 		}
-		"499"
+		"510"
 		{
 			"system"	"utaunt_treespiral_teamcolor_red"
 			"id"	"3079"
 			"attach_to_rootbone"	"0"
 			"name"	"Grangivelig Glæde"
 		}
-		"500"
+		"511"
 		{
 			"system"	"utaunt_treespiral_teamcolor_blue"
 			"id"	"3080"
 			"attach_to_rootbone"	"0"
 			"name"	"Grangivelig Glæde"
 		}
-		"501"
+		"512"
 		{
 			"system"	"utaunt_gifts_teamcolor_red"
 			"id"	"3081"
 			"attach_to_rootbone"	"0"
 			"name"	"Festlig Feber"
 		}
-		"502"
+		"513"
 		{
 			"system"	"utaunt_gifts_teamcolor_blue"
 			"id"	"3082"
 			"attach_to_rootbone"	"0"
 			"name"	"Festlig Feber"
 		}
-		"503"
+		"514"
 		{
 			"system"	"utaunt_glitter_parent_gold"
 			"id"	"3083"
 			"attach_to_rootbone"	"0"
 			"name"	"Gylden Glimmer"
 		}
-		"504"
+		"515"
 		{
 			"system"	"utaunt_glitter_parent_silver"
 			"id"	"3084"
 			"attach_to_rootbone"	"0"
 			"name"	"Rimfrost"
 		}
-		"505"
+		"516"
 		{
 			"system"	"utaunt_glitter_teamcolor_red"
 			"id"	"3085"
 			"attach_to_rootbone"	"0"
 			"name"	"Imponerende Iskrystaller"
 		}
-		"506"
+		"517"
 		{
 			"system"	"utaunt_glitter_teamcolor_blue"
 			"id"	"3086"
 			"attach_to_rootbone"	"0"
 			"name"	"Imponerende Iskrystaller"
 		}
-		"507"
+		"518"
 		{
 			"system"	"utaunt_ice_parent"
 			"id"	"3087"
 			"attach_to_rootbone"	"0"
 			"name"	"Sublim Snestorm"
 		}
-		"508"
+		"519"
 		{
 			"system"	"utaunt_marigoldritual_teamcolor_red"
 			"id"	"3088"
 			"attach_to_rootbone"	"0"
 			"name"	"Fløjlsblomst Fiesta"
 		}
-		"509"
+		"520"
 		{
 			"system"	"utaunt_marigoldritual_teamcolor_blue"
 			"id"	"3089"
 			"attach_to_rootbone"	"0"
 			"name"	"Fløjlsblomst Fiesta"
 		}
-		"510"
+		"521"
 		{
 			"system"	"utaunt_poison_parent_green"
 			"id"	"3090"
 			"attach_to_rootbone"	"0"
 			"name"	"Jorden er Giftig"
 		}
-		"511"
+		"522"
 		{
 			"system"	"utaunt_poison_parent_orange"
 			"id"	"3091"
 			"attach_to_rootbone"	"0"
 			"name"	"Hjemsøgt Bryg"
 		}
-		"512"
+		"523"
 		{
 			"system"	"utaunt_poison_parent_purple"
 			"id"	"3092"
 			"attach_to_rootbone"	"0"
 			"name"	"Mystisk Mikstur"
 		}
-		"513"
+		"524"
 		{
 			"system"	"utaunt_runeprison_green_parent"
 			"id"	"3093"
 			"attach_to_rootbone"	"0"
 			"name"	"Overnaturlig Oversættelse"
 		}
-		"514"
+		"525"
 		{
 			"system"	"utaunt_runeprison_yellow_parent"
 			"id"	"3094"
 			"attach_to_rootbone"	"0"
 			"name"	"Aurelians Segl"
 		}
-		"515"
+		"526"
 		{
 			"system"	"utaunt_runeprison_teamcolor_red"
 			"id"	"3095"
 			"attach_to_rootbone"	"0"
 			"name"	"Runerække"
 		}
-		"516"
+		"527"
 		{
 			"system"	"utaunt_runeprison_teamcolor_blue"
 			"id"	"3096"
 			"attach_to_rootbone"	"0"
 			"name"	"Runerække"
 		}
-		"517"
+		"528"
 		{
 			"system"	"utaunt_prismatichaze_parent"
 			"id"	"3097"
 			"attach_to_rootbone"	"0"
 			"name"	"Prismatisk Dis"
 		}
-		"518"
+		"529"
 		{
 			"system"	"utaunt_risingsprit_teamcolor_red"
 			"id"	"3098"
 			"attach_to_rootbone"	"0"
 			"name"	"Stigende Sakramenter"
 		}
-		"519"
+		"530"
 		{
 			"system"	"utaunt_risingsprit_teamcolor_blue"
 			"id"	"3099"
 			"attach_to_rootbone"	"0"
 			"name"	"Stigende Sakramenter"
 		}
-		"520"
+		"531"
 		{
 			"system"	"utaunt_hands_teamcolor_red"
 			"id"	"3100"
 			"attach_to_rootbone"	"0"
 			"name"	"Blodigt Greb"
 		}
-		"521"
+		"532"
 		{
 			"system"	"utaunt_hands_teamcolor_blue"
 			"id"	"3101"
 			"attach_to_rootbone"	"0"
 			"name"	"Blodigt Greb"
 		}
-		"522"
+		"533"
 		{
 			"system"	"utaunt_hands_green_parent"
 			"id"	"3102"
 			"attach_to_rootbone"	"0"
 			"name"	"Giftigt Greb"
 		}
-		"523"
+		"534"
 		{
 			"system"	"utaunt_hands_orange_parent"
 			"id"	"3103"
 			"attach_to_rootbone"	"0"
 			"name"	"Gulsotgreb"
 		}
-		"524"
+		"535"
 		{
 			"system"	"utaunt_hands_purple_parent"
 			"id"	"3104"
 			"attach_to_rootbone"	"0"
 			"name"	"Gravens Greb"
 		}
-		"525"
+		"536"
 		{
 			"system"	"utaunt_storm_parent_g"
 			"id"	"3105"
 			"attach_to_rootbone"	"0"
 			"name"	"Ophobet Magi"
 		}
-		"526"
+		"537"
 		{
 			"system"	"utaunt_storm_parent_k"
 			"id"	"3106"
 			"attach_to_rootbone"	"0"
 			"name"	"Tordnende Raseri"
 		}
-		"527"
+		"538"
 		{
 			"system"	"utaunt_storm_parent_o"
 			"id"	"3107"
 			"attach_to_rootbone"	"0"
 			"name"	"Indebrændt Ildhu"
 		}
-		"528"
+		"539"
 		{
 			"system"	"utaunt_festivelights_teamcolor_red"
 			"id"	"3108"
 			"attach_to_rootbone"	"0"
 			"name"	"Strålende Juleglans"
 		}
-		"529"
+		"540"
 		{
 			"system"	"utaunt_festivelights_teamcolor_blue"
 			"id"	"3109"
 			"attach_to_rootbone"	"0"
 			"name"	"Strålende Juleglans"
 		}
-		"530"
+		"541"
 		{
 			"system"	"utaunt_glow_spirit_parent_cr"
 			"id"	"3110"
 			"attach_to_rootbone"	"0"
 			"name"	"Hvirvelende Vinterånder"
 		}
-		"531"
+		"542"
 		{
 			"system"	"utaunt_glow_spirit_parent_og"
 			"id"	"3111"
 			"attach_to_rootbone"	"0"
 			"name"	"Efterårsånder"
 		}
-		"532"
+		"543"
 		{
 			"system"	"utaunt_glow_spirit_parent_pp"
 			"id"	"3112"
 			"attach_to_rootbone"	"0"
 			"name"	"Midnatsånder"
 		}
-		"533"
+		"544"
 		{
 			"system"	"utaunt_snowflakesaura_parent"
 			"id"	"3113"
 			"attach_to_rootbone"	"0"
 			"name"	"Stedvis Snefygning"
 		}
-		"534"
+		"545"
 		{
 			"system"	"utaunt_sun_sand_rays_parent"
 			"id"	"3114"
 			"attach_to_rootbone"	"0"
 			"name"	"Faktor 500"
 		}
-		"535"
+		"546"
 		{
 			"system"	"utaunt_undersea_teamcolor_red"
 			"id"	"3115"
 			"attach_to_rootbone"	"0"
 			"name"	"Dybhavsrave"
 		}
-		"536"
+		"547"
 		{
 			"system"	"utaunt_undersea_teamcolor_blue"
 			"id"	"3116"
 			"attach_to_rootbone"	"0"
 			"name"	"Dybhavsrave"
 		}
-		"537"
+		"548"
 		{
 			"system"	"utaunt_lavalamp_green_parent"
 			"id"	"3117"
 			"attach_to_rootbone"	"0"
 			"name"	"Levende Lavalampe"
 		}
-		"538"
+		"549"
 		{
 			"system"	"utaunt_lavalamp_purple_parent"
 			"id"	"3118"
 			"attach_to_rootbone"	"0"
 			"name"	"Vildt Vokslys"
 		}
-		"539"
+		"550"
 		{
 			"system"	"utaunt_lavalamp_yellow_parent"
 			"id"	"3119"
 			"attach_to_rootbone"	"0"
 			"name"	"Lysende Lunser"
 		}
-		"540"
+		"551"
 		{
 			"system"	"utaunt_fish_parent"
 			"id"	"3120"
 			"attach_to_rootbone"	"0"
 			"name"	"Fodringstid"
 		}
-		"541"
+		"552"
 		{
 			"system"	"utaunt_rainbow_teamcolor_red"
 			"id"	"3121"
 			"attach_to_rootbone"	"0"
 			"name"	"Pastelfarvet Præg"
 		}
-		"542"
+		"553"
 		{
 			"system"	"utaunt_rainbow_teamcolor_blue"
 			"id"	"3122"
 			"attach_to_rootbone"	"0"
 			"name"	"Pastelfarvet Præg"
 		}
-		"543"
+		"554"
 		{
 			"system"	"utaunt_wild_meadows_parent"
 			"id"	"3123"
 			"attach_to_rootbone"	"0"
 			"name"	"Blomstereng"
 		}
-		"544"
+		"555"
 		{
 			"system"	"utaunt_krakenmouth_green_parent"
 			"id"	"3124"
 			"attach_to_rootbone"	"0"
 			"name"	"Dybhavets Fortæring"
 		}
-		"545"
+		"556"
 		{
 			"system"	"utaunt_krakenmouth_purple_parent"
 			"id"	"3125"
 			"attach_to_rootbone"	"0"
 			"name"	"Underverdenens Rædsel"
 		}
-		"546"
+		"557"
 		{
 			"system"	"utaunt_leaftaunt_parent"
 			"id"	"3126"
 			"attach_to_rootbone"	"0"
 			"name"	"Falmende Skov"
 		}
-		"547"
+		"558"
 		{
 			"system"	"utaunt_graveparty_parent"
 			"id"	"3127"
 			"attach_to_rootbone"	"0"
 			"name"	"Gravfest"
 		}
-		"548"
+		"559"
 		{
 			"system"	"utaunt_spellsplash_parent"
 			"id"	"3128"
 			"attach_to_rootbone"	"0"
 			"name"	"Eliksireksplosion"
 		}
-		"549"
+		"560"
 		{
 			"system"	"utaunt_cremation_purple_parent"
 			"id"	"3129"
 			"attach_to_rootbone"	"0"
 			"name"	"Hjemsøgt Kremering"
 		}
-		"550"
+		"561"
 		{
 			"system"	"utaunt_cremation_black_parent"
 			"id"	"3130"
 			"attach_to_rootbone"	"0"
 			"name"	"Kremering"
 		}
-		"551"
+		"562"
 		{
 			"system"	"utaunt_snowfall_parent"
 			"id"	"3131"
 			"attach_to_rootbone"	"0"
 			"name"	"Snefald"
 		}
-		"552"
+		"563"
 		{
 			"system"	"utaunt_constellations_teamcolor_red"
 			"id"	"3132"
 			"attach_to_rootbone"	"0"
 			"name"	"Galaktisk Forbindelse"
 		}
-		"553"
+		"564"
 		{
 			"system"	"utaunt_constellations_teamcolor_blue"
 			"id"	"3133"
 			"attach_to_rootbone"	"0"
 			"name"	"Galaktisk Forbindelse"
 		}
-		"554"
+		"565"
 		{
 			"system"	"utaunt_constellations_purple_parent"
 			"id"	"3134"
 			"attach_to_rootbone"	"0"
 			"name"	"Sen Skumring"
 		}
-		"555"
+		"566"
 		{
 			"system"	"utaunt_constellations_pink_parent"
 			"id"	"3135"
 			"attach_to_rootbone"	"0"
 			"name"	"Særlig Skumring"
 		}
-		"556"
+		"567"
 		{
 			"system"	"utaunt_wispyworks_orangegreen_parent"
 			"id"	"3136"
 			"attach_to_rootbone"	"0"
 			"name"	"Uselvisk Fornemmelse"
 		}
-		"557"
+		"568"
 		{
 			"system"	"utaunt_wispyworks_purpleblue_parent"
 			"id"	"3137"
 			"attach_to_rootbone"	"0"
 			"name"	"Gnistgejst"
 		}
-		"558"
+		"569"
 		{
 			"system"	"utaunt_wispyworks_yellowpurple_parent"
 			"id"	"3138"
 			"attach_to_rootbone"	"0"
 			"name"	"Glamourøs Gejst"
 		}
-		"559"
+		"570"
 		{
 			"system"	"utaunt_innerblizzard_teamcolor_red"
 			"id"	"3139"
 			"attach_to_rootbone"	"0"
 			"name"	"Permafrosset Essens"
 		}
-		"560"
+		"571"
 		{
 			"system"	"utaunt_innerblizzard_teamcolor_blue"
 			"id"	"3140"
 			"attach_to_rootbone"	"0"
 			"name"	"Permafrosset Essens"
 		}
-		"561"
+		"572"
 		{
 			"system"	"utaunt_innerblizzard_purple_parent"
 			"id"	"3141"
 			"attach_to_rootbone"	"0"
 			"name"	"Arktisk Afkøling"
 		}
-		"562"
+		"573"
 		{
 			"system"	"utaunt_spotlight_parent"
 			"id"	"3142"
 			"attach_to_rootbone"	"0"
 			"name"	"Sejrsgejst"
 		}
-		"563"
+		"574"
 		{
 			"system"	"utaunt_pedalfly_teamcolor_red"
 			"id"	"3143"
 			"attach_to_rootbone"	"0"
 			"name"	"Kaotiske Kronblade"
 		}
-		"564"
+		"575"
 		{
 			"system"	"utaunt_pedalfly_teamcolor_blue"
 			"id"	"3144"
 			"attach_to_rootbone"	"0"
 			"name"	"Kaotiske Kronblade"
 		}
-		"565"
+		"576"
 		{
 			"system"	"utaunt_dragonfly_teamcolor_red"
 			"id"	"3145"
 			"attach_to_rootbone"	"0"
 			"name"	"Guldsmedens Kram"
 		}
-		"566"
+		"577"
 		{
 			"system"	"utaunt_dragonfly_teamcolor_blue"
 			"id"	"3146"
 			"attach_to_rootbone"	"0"
 			"name"	"Guldsmedens Kram"
 		}
-		"567"
+		"578"
 		{
 			"system"	"utaunt_dragonfly_green_parent"
 			"id"	"3147"
 			"attach_to_rootbone"	"0"
 			"name"	"Guldsmedens Natur"
 		}
-		"568"
+		"579"
 		{
 			"system"	"utaunt_dragonfly_purple_parent"
 			"id"	"3148"
 			"attach_to_rootbone"	"0"
 			"name"	"Guldsmedens Skær"
 		}
-		"569"
+		"580"
 		{
 			"system"	"utaunt_demigodery_teamcolor_red"
 			"id"	"3149"
 			"attach_to_rootbone"	"0"
 			"name"	"Lynstegt"
 		}
-		"570"
+		"581"
 		{
 			"system"	"utaunt_demigodery_teamcolor_blue"
 			"id"	"3150"
 			"attach_to_rootbone"	"0"
 			"name"	"Lynstegt"
 		}
-		"571"
+		"582"
 		{
 			"system"	"utaunt_signalflares_teamcolor_red"
 			"id"	"3151"
 			"attach_to_rootbone"	"0"
 			"name"	"Nødsignal"
 		}
-		"572"
+		"583"
 		{
 			"system"	"utaunt_signalflares_teamcolor_blue"
 			"id"	"3152"
 			"attach_to_rootbone"	"0"
 			"name"	"Nødsignal"
 		}
-		"573"
+		"584"
 		{
 			"system"	"utaunt_signalflares_green_parent"
 			"id"	"3153"
 			"attach_to_rootbone"	"0"
 			"name"	"Cariocas Kald"
 		}
-		"574"
+		"585"
 		{
 			"system"	"utaunt_celebrationtime_teamcolor_red"
 			"id"	"3154"
 			"attach_to_rootbone"	"0"
 			"name"	"Fin Fiesta"
 		}
-		"575"
+		"586"
 		{
 			"system"	"utaunt_celebrationtime_teamcolor_blue"
 			"id"	"3155"
 			"attach_to_rootbone"	"0"
 			"name"	"Fin Fiesta"
 		}
-		"576"
+		"587"
 		{
 			"system"	"utaunt_celebrationtime_yellow_parent"
 			"id"	"3156"
 			"attach_to_rootbone"	"0"
 			"name"	"Jubilæumsjubel"
 		}
-		"577"
+		"588"
 		{
 			"system"	"utaunt_god_lava_teamcolor_red"
 			"id"	"3157"
 			"attach_to_rootbone"	"0"
 			"name"	"Jordskælvende"
 		}
-		"578"
+		"589"
 		{
 			"system"	"utaunt_god_lava_teamcolor_blue"
 			"id"	"3158"
 			"attach_to_rootbone"	"0"
 			"name"	"Jordskælvende"
 		}
-		"579"
+		"590"
 		{
 			"system"	"utaunt_god_gold_parent"
 			"id"	"3159"
 			"attach_to_rootbone"	"0"
 			"name"	"Gudelignende"
 		}
-		"580"
+		"591"
 		{
 			"system"	"utaunt_aestheticlogo_teamcolor_red"
 			"id"	"3160"
 			"attach_to_rootbone"	"0"
 			"name"	"Hæderlig Holdning"
 		}
-		"581"
+		"592"
 		{
 			"system"	"utaunt_aestheticlogo_teamcolor_blue"
 			"id"	"3161"
 			"attach_to_rootbone"	"0"
 			"name"	"Hæderlig Holdning"
 		}
-		"582"
+		"593"
 		{
 			"system"	"utaunt_aestheticlogo_orange_parent"
 			"id"	"3162"
 			"attach_to_rootbone"	"0"
 			"name"	"Mindesmærke"
 		}
-		"583"
+		"594"
 		{
 			"system"	"utaunt_desert_wind_parent"
 			"id"	"3163"
 			"attach_to_rootbone"	"0"
 			"name"	"Ørkenvind"
 		}
-		"584"
+		"595"
 		{
 			"system"	"utaunt_desert_monsoon_parent"
 			"id"	"3164"
 			"attach_to_rootbone"	"0"
 			"name"	"Monsunsæson"
 		}
-		"585"
+		"596"
 		{
 			"system"	"utaunt_treasure_teamcolor_red"
 			"id"	"3165"
 			"attach_to_rootbone"	"0"
 			"name"	"Rundhåndet Rigdom"
 		}
-		"586"
+		"597"
 		{
 			"system"	"utaunt_treasure_teamcolor_blue"
 			"id"	"3166"
 			"attach_to_rootbone"	"0"
 			"name"	"Rundhåndet Rigdom"
 		}
-		"587"
+		"598"
 		{
 			"system"	"utaunt_hearttreasure_parent"
 			"id"	"3167"
 			"attach_to_rootbone"	"0"
 			"name"	"Uselvisk Elsker"
 		}
-		"588"
+		"599"
 		{
 			"system"	"utaunt_wiggletube_teamcolor_red"
 			"id"	"3168"
 			"attach_to_rootbone"	"0"
 			"name"	"Amatorisk"
 		}
-		"589"
+		"600"
 		{
 			"system"	"utaunt_wiggletube_teamcolor_blue"
 			"id"	"3169"
 			"attach_to_rootbone"	"0"
 			"name"	"Amatorisk"
 		}
-		"590"
+		"601"
 		{
 			"system"	"utaunt_wiggletube_coffee_parent"
 			"id"	"3170"
 			"attach_to_rootbone"	"0"
 			"name"	"Elektrum"
 		}
-		"591"
+		"602"
 		{
 			"system"	"utaunt_flowerrain_teamcolor_red"
 			"id"	"3171"
 			"attach_to_rootbone"	"0"
 			"name"	"Kirseoverbærende"
 		}
-		"592"
+		"603"
 		{
 			"system"	"utaunt_flowerrain_teamcolor_blue"
 			"id"	"3172"
 			"attach_to_rootbone"	"0"
 			"name"	"Kirseoverbærende"
 		}
-		"593"
+		"604"
 		{
 			"system"	"utaunt_flowerrain_purple_parent"
 			"id"	"3173"
 			"attach_to_rootbone"	"0"
 			"name"	"Voldelige Violer"
 		}
-		"594"
+		"605"
 		{
 			"system"	"utaunt_poweraura_teamcolor_red"
 			"id"	"3174"
 			"attach_to_rootbone"	"0"
 			"name"	"Strømspænding"
 		}
-		"595"
+		"606"
 		{
 			"system"	"utaunt_poweraura_teamcolor_blue"
 			"id"	"3175"
 			"attach_to_rootbone"	"0"
 			"name"	"Strømspænding"
 		}
-		"596"
+		"607"
 		{
 			"system"	"utaunt_poweraura_green_parent"
 			"id"	"3176"
 			"attach_to_rootbone"	"0"
 			"name"	"Jævnspænding"
 		}
-		"597"
+		"608"
 		{
 			"system"	"utaunt_poweraura_purple_parent"
 			"id"	"3177"
 			"attach_to_rootbone"	"0"
 			"name"	"Vekselspænding"
 		}
-		"598"
+		"609"
 		{
 			"system"	"utaunt_poweraura_yellow_parent"
 			"id"	"3178"
 			"attach_to_rootbone"	"0"
 			"name"	"Forstærkende Aura"
 		}
-		"599"
+		"610"
 		{
 			"system"	"utaunt_mysticfusion_parent"
 			"id"	"3179"
 			"attach_to_rootbone"	"0"
 			"name"	"Mystisk Fusion"
 		}
-		"600"
+		"611"
 		{
 			"system"	"utaunt_confetti_gy_parent"
 			"id"	"3180"
 			"attach_to_rootbone"	"0"
 			"name"	"Irriterende Konfetti"
 		}
-		"601"
+		"612"
 		{
 			"system"	"utaunt_confetti_pp_parent"
 			"id"	"3181"
 			"attach_to_rootbone"	"0"
 			"name"	"Kærlig Konfetti"
 		}
-		"602"
+		"613"
 		{
 			"system"	"utaunt_confetti_yp_parent"
 			"id"	"3182"
 			"attach_to_rootbone"	"0"
 			"name"	"Konfettifest"
 		}
-		"603"
+		"614"
 		{
 			"system"	"utaunt_heavyrain_parent"
 			"id"	"3183"
 			"attach_to_rootbone"	"0"
 			"name"	"Stormvejr"
 		}
-		"604"
+		"615"
 		{
 			"system"	"utaunt_field_parent"
 			"id"	"3184"
 			"attach_to_rootbone"	"0"
 			"name"	"Græskarudhulet"
 		}
-		"605"
+		"616"
 		{
 			"system"	"utaunt_whitesmissmas_parent"
 			"id"	"3185"
 			"attach_to_rootbone"	"0"
 			"name"	"Kuldeskærpet"
 		}
-		"606"
+		"617"
 		{
 			"system"	"utaunt_busysnow_teamcolor_red"
 			"id"	"3186"
 			"attach_to_rootbone"	"0"
 			"name"	"Holdbart Snedække"
 		}
-		"607"
+		"618"
 		{
 			"system"	"utaunt_busysnow_teamcolor_blue"
 			"id"	"3187"
 			"attach_to_rootbone"	"0"
 			"name"	"Holdbart Snedække"
 		}
-		"608"
+		"619"
 		{
 			"system"	"utaunt_busysnow_parent_p"
 			"id"	"3188"
 			"attach_to_rootbone"	"0"
 			"name"	"Snedigt Snedække"
 		}
-		"609"
+		"620"
 		{
 			"system"	"utaunt_busysnow_parent_g"
 			"id"	"3189"
 			"attach_to_rootbone"	"0"
 			"name"	"Særpræget Snedække"
 		}
-		"610"
+		"621"
 		{
 			"system"	"utaunt_roses_teamcolor_red"
 			"id"	"3190"
 			"attach_to_rootbone"	"0"
 			"name"	"Prisvindende"
 		}
-		"611"
+		"622"
 		{
 			"system"	"utaunt_roses_teamcolor_blue"
 			"id"	"3191"
 			"attach_to_rootbone"	"0"
 			"name"	"Prisvindende"
 		}
-		"612"
+		"623"
 		{
 			"system"	"utaunt_roses_gold_parent"
 			"id"	"3192"
 			"attach_to_rootbone"	"0"
 			"name"	"Teatertriumf"
 		}
-		"613"
+		"624"
 		{
 			"system"	"utaunt_tangledlights_parent"
 			"id"	"3193"
 			"attach_to_rootbone"	"0"
 			"name"	"Lede Lys"
 		}
-		"614"
+		"625"
 		{
 			"system"	"utaunt_seamine_teamcolor_red"
 			"id"	"3194"
 			"attach_to_rootbone"	"0"
 			"name"	"Farlige Farvande"
 		}
-		"615"
+		"626"
 		{
 			"system"	"utaunt_seamine_teamcolor_blue"
 			"id"	"3195"
 			"attach_to_rootbone"	"0"
 			"name"	"Farlige Farvande"
 		}
-		"616"
+		"627"
 		{
 			"system"	"utaunt_iconicoutline_teamcolor_red"
 			"id"	"3196"
 			"attach_to_rootbone"	"0"
 			"name"	"Ikonisk Omrids"
 		}
-		"617"
+		"628"
 		{
 			"system"	"utaunt_iconicoutline_teamcolor_blue"
 			"id"	"3197"
 			"attach_to_rootbone"	"0"
 			"name"	"Ikonisk Omrids"
 		}
-		"618"
+		"629"
 		{
 			"system"	"utaunt_iconicoutline_pink_parent"
 			"id"	"3198"
 			"attach_to_rootbone"	"0"
 			"name"	"Snedig Skikkelse"
 		}
-		"619"
+		"630"
 		{
 			"system"	"utaunt_oceanreef_parent"
 			"id"	"3199"
 			"attach_to_rootbone"	"0"
 			"name"	"Frodig Havbund"
 		}
-		"620"
+		"631"
 		{
 			"system"	"utaunt_signalinterference_parent"
 			"id"	"3200"
 			"attach_to_rootbone"	"0"
 			"name"	"Flimmer"
 		}
-		"621"
+		"632"
 		{
 			"system"	"utaunt_waterwave_parent"
 			"id"	"3201"
 			"attach_to_rootbone"	"0"
 			"name"	"Hedebølge"
 		}
-		"622"
+		"633"
 		{
 			"system"	"utaunt_sharkfin2_parent"
 			"id"	"3202"
 			"attach_to_rootbone"	"0"
 			"name"	"Hajangreb"
 		}
-		"623"
+		"634"
 		{
 			"system"	"utaunt_phantasam_green_parent"
 			"id"	"3203"
 			"attach_to_rootbone"	"0"
 			"name"	"Gasudslip"
 		}
-		"624"
+		"635"
 		{
 			"system"	"utaunt_phantasam_grey_parent"
 			"id"	"3204"
 			"attach_to_rootbone"	"0"
 			"name"	"Dødelig Dis"
 		}
-		"625"
+		"636"
 		{
 			"system"	"utaunt_phantasam_purple_parent"
 			"id"	"3205"
 			"attach_to_rootbone"	"0"
 			"name"	"Skrækkelig Sigtbarhed"
 		}
-		"626"
+		"637"
 		{
 			"system"	"utaunt_multicurse_teamcolor_red"
 			"id"	"3206"
 			"attach_to_rootbone"	"0"
 			"name"	"Ildfast Form"
 		}
-		"627"
+		"638"
 		{
 			"system"	"utaunt_multicurse_teamcolor_blue"
 			"id"	"3207"
 			"attach_to_rootbone"	"0"
 			"name"	"Ildfast Form"
 		}
-		"628"
+		"639"
 		{
 			"system"	"utaunt_voidcrawlers_parent"
 			"id"	"3208"
 			"attach_to_rootbone"	"0"
 			"name"	"Tomrumstrolde"
 		}
-		"629"
+		"640"
 		{
 			"system"	"utaunt_tarpit_dinos_parent"
 			"id"	"3209"
 			"attach_to_rootbone"	"0"
 			"name"	"Fossilt Fodslam"
 		}
-		"630"
+		"641"
 		{
 			"system"	"utaunt_tarpit_people_parent"
 			"id"	"3210"
 			"attach_to_rootbone"	"0"
 			"name"	"Olieret Underlag"
 		}
-		"631"
+		"642"
 		{
 			"system"	"utaunt_morbed_teamcolor_red"
 			"id"	"3211"
 			"attach_to_rootbone"	"0"
 			"name"	"Modbydeligt Bæst"
 		}
-		"632"
+		"643"
 		{
 			"system"	"utaunt_morbed_teamcolor_blue"
 			"id"	"3212"
 			"attach_to_rootbone"	"0"
 			"name"	"Modbydeligt Bæst"
 		}
-		"633"
+		"644"
 		{
 			"system"	"utaunt_2fort_teamc_teamcolor_red"
 			"id"	"3213"
 			"attach_to_rootbone"	"0"
 			"name"	"Rystekugle"
 		}
-		"634"
+		"645"
 		{
 			"system"	"utaunt_2fort_teamc_teamcolor_blue"
 			"id"	"3214"
 			"attach_to_rootbone"	"0"
 			"name"	"Rystekugle"
 		}
-		"635"
+		"646"
 		{
 			"system"	"utaunt_burningdesire_green_parent"
 			"id"	"3215"
 			"attach_to_rootbone"	"0"
 			"name"	"Sviende Sensation"
 		}
-		"636"
+		"647"
 		{
 			"system"	"utaunt_burningdesire_orange_parent"
 			"id"	"3216"
 			"attach_to_rootbone"	"0"
 			"name"	"Skoldende Sensation"
 		}
-		"637"
+		"648"
 		{
 			"system"	"utaunt_spacecoated_2colored_parent_pb"
 			"id"	"3217"
 			"attach_to_rootbone"	"0"
 			"name"	"Galaktisk Glimmer"
 		}
-		"638"
+		"649"
 		{
 			"system"	"utaunt_spacecoated_2colored_parent_pg"
 			"id"	"3218"
 			"attach_to_rootbone"	"0"
 			"name"	"Galaktisk Sky"
 		}
-		"639"
+		"650"
 		{
 			"system"	"utaunt_aurora25_teamcolor_red"
 			"id"	"3219"
 			"attach_to_rootbone"	"0"
 			"name"	"Auroras Aura"
 		}
-		"640"
+		"651"
 		{
 			"system"	"utaunt_aurora25_teamcolor_blue"
 			"id"	"3220"
 			"attach_to_rootbone"	"0"
 			"name"	"Auroras Aura"
 		}
-		"641"
+		"652"
 		{
 			"system"	"utaunt_aurora25_parent_purple"
 			"id"	"3221"
 			"attach_to_rootbone"	"0"
 			"name"	"Nordlige Nætter"
 		}
-		"642"
+		"653"
 		{
 			"system"	"utaunt_chillingmist_parent"
 			"id"	"3222"
 			"attach_to_rootbone"	"0"
 			"name"	"Klæbrig Kulde"
 		}
-		"643"
+		"654"
 		{
 			"system"	"utaunt_80smalfunction_parent"
 			"id"	"3223"
 			"attach_to_rootbone"	"0"
 			"name"	"Højspændingsfejl"
 		}
-		"644"
+		"655"
 		{
 			"system"	"utaunt_wheatfield_parent"
 			"id"	"3224"
 			"attach_to_rootbone"	"0"
 			"name"	"Mejet Mark"
 		}
-		"645"
+		"656"
 		{
 			"system"	"utaunt_luminousdrift_teamcolor_red"
 			"id"	"3225"
 			"attach_to_rootbone"	"0"
 			"name"	"Glødende Grundlag"
 		}
-		"646"
+		"657"
 		{
 			"system"	"utaunt_luminousdrift_teamcolor_blue"
 			"id"	"3226"
 			"attach_to_rootbone"	"0"
 			"name"	"Glødende Grundlag"
 		}
-		"647"
+		"658"
 		{
 			"system"	"utaunt_luminousdrift_purple_parent"
 			"id"	"3227"
 			"attach_to_rootbone"	"0"
 			"name"	"Funklende Fundament"
 		}
-		"648"
+		"659"
 		{
 			"system"	"utaunt_dualspotlights_parent"
 			"id"	"3228"
 			"attach_to_rootbone"	"0"
 			"name"	"Rampelys"
 		}
-		"649"
+		"660"
 		{
 			"system"	"utaunt_underwater_parent"
 			"id"	"3229"
 			"attach_to_rootbone"	"0"
 			"name"	"Ferskvandsfordybet"
 		}
-		"650"
+		"661"
 		{
 			"system"	"utaunt_electropulse_teamc_teamcolor_red"
 			"id"	"3230"
 			"attach_to_rootbone"	"0"
 			"name"	"Elektrisk Impuls"
 		}
-		"651"
+		"662"
 		{
 			"system"	"utaunt_electropulse_teamc_teamcolor_blue"
 			"id"	"3231"
 			"attach_to_rootbone"	"0"
 			"name"	"Elektrisk Impuls"
 		}
-		"652"
+		"663"
 		{
 			"system"	"utaunt_waste_purple_parent"
 			"id"	"3232"
 			"attach_to_rootbone"	"0"
 			"name"	"Urslam"
 		}
-		"653"
+		"664"
 		{
 			"system"	"utaunt_waste_green_parent"
 			"id"	"3233"
 			"attach_to_rootbone"	"0"
 			"name"	"Geigergas"
 		}
-		"654"
+		"665"
 		{
 			"system"	"utaunt_waste_yellow_parent"
 			"id"	"3234"
 			"attach_to_rootbone"	"0"
 			"name"	"Svovlsyre"
 		}
-		"655"
+		"666"
 		{
 			"system"	"utaunt_shroud_parent"
 			"id"	"3235"
 			"attach_to_rootbone"	"0"
 			"name"	"Mørkeslør"
 		}
-		"656"
+		"667"
 		{
 			"system"	"utaunt_spiral_teamcolor_red"
 			"id"	"3236"
 			"attach_to_rootbone"	"0"
 			"name"	"Gradientstorm"
 		}
-		"657"
+		"668"
 		{
 			"system"	"utaunt_spiral_teamcolor_blue"
 			"id"	"3237"
 			"attach_to_rootbone"	"0"
 			"name"	"Gradientstorm"
 		}
-		"658"
+		"669"
 		{
 			"system"	"utaunt_spiral_parent_purple"
 			"id"	"3238"
 			"attach_to_rootbone"	"0"
 			"name"	"Ametyststorm"
 		}
-		"659"
+		"670"
 		{
 			"system"	"utaunt_radioactive_teamcolor_red"
 			"id"	"3239"
 			"attach_to_rootbone"	"0"
 			"name"	"Gammastråler"
 		}
-		"660"
+		"671"
 		{
 			"system"	"utaunt_radioactive_teamcolor_blue"
 			"id"	"3240"
 			"attach_to_rootbone"	"0"
 			"name"	"Gammastråler"
 		}
-		"661"
+		"672"
 		{
 			"system"	"utaunt_radioactive_purple_parent"
 			"id"	"3241"
 			"attach_to_rootbone"	"0"
 			"name"	"Nedsmeltning"
 		}
-		"662"
+		"673"
 		{
 			"system"	"utaunt_radioactive_green_parent"
 			"id"	"3242"
 			"attach_to_rootbone"	"0"
 			"name"	"Radioaktiv"
 		}
-		"663"
+		"674"
+		{
+			"system"	"utaunt_spiralcool_green_parent"
+			"id"	"3243"
+			"attach_to_rootbone"	"0"
+			"name"	"Hexed Helix"
+		}
+		"675"
+		{
+			"system"	"utaunt_spiralcool_orange_parent"
+			"id"	"3244"
+			"attach_to_rootbone"	"0"
+			"name"	"Twisting Trance"
+		}
+		"676"
+		{
+			"system"	"utaunt_spiralcool_purple_parent"
+			"id"	"3245"
+			"attach_to_rootbone"	"0"
+			"name"	"Wicked Whirl"
+		}
+		"677"
+		{
+			"system"	"utaunt_frost_whirlwind6_teamcolor_red"
+			"id"	"3246"
+			"attach_to_rootbone"	"0"
+			"name"	"Rivalry Surge"
+		}
+		"678"
+		{
+			"system"	"utaunt_frost_whirlwind6_teamcolor_blue"
+			"id"	"3247"
+			"attach_to_rootbone"	"0"
+			"name"	"Rivalry Surge"
+		}
+		"679"
+		{
+			"system"	"utaunt_frost_whirlwind6_aurora_parent"
+			"id"	"3248"
+			"attach_to_rootbone"	"0"
+			"name"	"Boreal Maelstrom"
+		}
+		"680"
+		{
+			"system"	"utaunt_ornamental_orb_parent"
+			"id"	"3249"
+			"attach_to_rootbone"	"0"
+			"name"	"Ornamental Orb"
+		}
+		"681"
+		{
+			"system"	"utaunt_winterwisp_teamcolor_red"
+			"id"	"3250"
+			"attach_to_rootbone"	"0"
+			"name"	"Splendent Snow Festival"
+		}
+		"682"
+		{
+			"system"	"utaunt_winterwisp_teamcolor_blue"
+			"id"	"3251"
+			"attach_to_rootbone"	"0"
+			"name"	"Splendent Snow Festival"
+		}
+		"683"
+		{
+			"system"	"utaunt_winterwisp_purple_parent"
+			"id"	"3252"
+			"attach_to_rootbone"	"0"
+			"name"	"Alluring Snow Festival"
+		}
+		"684"
+		{
+			"system"	"utaunt_winterwisp_green_parent"
+			"id"	"3253"
+			"attach_to_rootbone"	"0"
+			"name"	"Mystic Snow Festival"
+		}
+		"685"
 		{
 			"system"	"killstreak_eyeglow_4_teamcolor_red"
 			"id"	"22001"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle22001"
 		}
-		"664"
+		"686"
 		{
 			"system"	"killstreak_t1_lvl2"
 			"id"	"22002"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle22002"
 		}
-		"665"
+		"687"
 		{
 			"system"	"killstreak_t2_lvl2"
 			"id"	"22003"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle22003"
 		}
-		"666"
+		"688"
 		{
 			"system"	"killstreak_t3_lvl2"
 			"id"	"22004"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle22004"
 		}
-		"667"
+		"689"
 		{
 			"system"	"killstreak_t4_lvl2"
 			"id"	"22005"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle22005"
 		}
-		"668"
+		"690"
 		{
 			"system"	"killstreak_t5_lvl2"
 			"id"	"22006"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle22006"
 		}
-		"669"
+		"691"
 		{
 			"system"	"killstreak_t6_lvl2"
 			"id"	"22007"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle22007"
 		}
-		"670"
+		"692"
 		{
 			"system"	"killstreak_t7_lvl2"
 			"id"	"22008"

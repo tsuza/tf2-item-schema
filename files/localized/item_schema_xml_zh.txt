@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -2866,7 +2866,7 @@
 			<name>Respectless Rubber Glove</name>
 			<defindex>102</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>手套</item_type_name>
 			<item_name>邋遢的橡胶手套</item_name>
 			<item_description>当他们着火时，他们尊不尊重你就已经变得不重要了。</item_description>
 			<proper_name>false</proper_name>
@@ -2914,7 +2914,7 @@
 			<name>Camera Beard</name>
 			<defindex>103</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>胡子</item_type_name>
+			<item_type_name>摄影机</item_type_name>
 			<item_name>相机胡子</item_name>
 			<item_description>你不会介意我用这胡子来翻看这份绝密文件吧？</item_description>
 			<proper_name>false</proper_name>
@@ -2962,7 +2962,7 @@
 			<name>Otolaryngologist&apos;s Mirror</name>
 			<defindex>104</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>头戴反光镜</item_type_name>
 			<item_name>耳鼻喉科医师的诊疗镜</item_name>
 			<item_description>这单词我们也不会读。</item_description>
 			<proper_name>false</proper_name>
@@ -4987,7 +4987,7 @@
 			<name>Engineer Welding Mask</name>
 			<defindex>148</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>面具</item_type_name>
+			<item_type_name>防护盾</item_type_name>
 			<item_name>热浪</item_name>
 			<item_description>防止你的眼睛受到紫外线的伤害，同时以摆动的火焰图案来嘲笑那圆圆的太阳。</item_description>
 			<proper_name>false</proper_name>
@@ -5481,6 +5481,11 @@
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -5591,6 +5596,11 @@
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -6072,7 +6082,7 @@
 			<name>Scout Whoopee Cap</name>
 			<defindex>174</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>头冠</item_type_name>
 			<item_name>狂欢之冠</item_name>
 			<item_description>这顶帽子在眼光挑剔的年轻人间可是潮流顶配，你要是理解不了的话简直就是个呆子。</item_description>
 			<proper_name>false</proper_name>
@@ -6168,7 +6178,7 @@
 			<name>Medic Goggles</name>
 			<defindex>177</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>眼镜</item_type_name>
+			<item_type_name>Goggles</item_type_name>
 			<item_name>护目镜</item_name>
 			<item_description>这东西其实毫无作用</item_description>
 			<proper_name>false</proper_name>
@@ -6215,7 +6225,7 @@
 			<name>Engineer Earmuffs</name>
 			<defindex>178</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>耳机</item_type_name>
 			<item_name>安全耳套</item_name>
 			<item_description>想要在充满死亡的惨叫声和枪炮开火声的环境中用动量矩矢量来计算外界对一物体的旋转运动施加的总力是一件困难的事情。现在就到安全耳套为你营造的安静环境中来制造一部更好更安全的机器吧！</item_description>
 			<proper_name>false</proper_name>
@@ -8975,7 +8985,7 @@
 			<name>Old Guadalajara</name>
 			<defindex>247</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>宽边草帽</item_type_name>
 			<item_name>古老的瓜达拉哈拉草帽</item_name>
 			<item_description>这个帽子在任何场合都能增添趣味。</item_description>
 			<proper_name>false</proper_name>
@@ -9541,7 +9551,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Polycount Pin</name>
 			<defindex>262</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>徽章</item_type_name>
+			<item_type_name>社区勋章</item_type_name>
 			<item_name>Polycount 胸针</item_name>
 			<item_description>奖励给 Polycount 竞赛参赛者。</item_description>
 			<proper_name>false</proper_name>
@@ -9853,7 +9863,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Scout</name>
 			<defindex>268</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>面具</item_type_name>
 			<item_name>侦察兵面具</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9894,7 +9904,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Sniper</name>
 			<defindex>269</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>面具</item_type_name>
 			<item_name>狙击手面具</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9935,7 +9945,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Soldier</name>
 			<defindex>270</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>面具</item_type_name>
 			<item_name>士兵面具</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9976,7 +9986,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Demoman</name>
 			<defindex>271</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>面具</item_type_name>
 			<item_name>爆破手面具</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10017,7 +10027,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Medic</name>
 			<defindex>272</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>面具</item_type_name>
 			<item_name>医生面具</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10058,7 +10068,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Heavy</name>
 			<defindex>273</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>面具</item_type_name>
 			<item_name>机枪手面具</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10099,7 +10109,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Spy</name>
 			<defindex>274</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>面具</item_type_name>
 			<item_name>间谍面具</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10140,7 +10150,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Engineer</name>
 			<defindex>275</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>面具</item_type_name>
 			<item_name>工程师面具</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10181,7 +10191,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Pyro</name>
 			<defindex>276</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>面具</item_type_name>
 			<item_name>火焰兵面具</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10222,7 +10232,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Saxton Hale</name>
 			<defindex>277</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>面具</item_type_name>
 			<item_name>萨克斯顿.霍尔面具</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10777,7 +10787,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Horrific Headsplitter</name>
 			<defindex>291</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>头痛</item_type_name>
 			<item_name>可怕的劈头者</item_name>
 			<item_description>戴着这项头饰时最好保持开放的思想。</item_description>
 			<proper_name>false</proper_name>
@@ -10822,7 +10832,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Poker Visor</name>
 			<defindex>292</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>面罩</item_type_name>
 			<item_name>发牌员的遮阳帽</item_name>
 			<item_description>别想愚弄 Sasha。</item_description>
 			<proper_name>false</proper_name>
@@ -10892,6 +10902,11 @@ https://wiki.teamfortress.com/</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -11116,7 +11131,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Camera Helm</name>
 			<defindex>302</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>头饰</item_type_name>
+			<item_type_name>摄影机</item_type_name>
 			<item_name>前线战地摄影头盔</item_name>
 			<item_description>自编，自导，自演。</item_description>
 			<proper_name>false</proper_name>
@@ -11317,7 +11332,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Scotch Bonnet</name>
 			<defindex>306</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>头饰</item_type_name>
+			<item_type_name>头盔</item_type_name>
 			<item_name>破损的防暴头盔</item_name>
 			<item_description>别让那些蠢货夺走你那只好眼睛！</item_description>
 			<proper_name>false</proper_name>
@@ -11961,7 +11976,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Prancer&apos;s Pride</name>
 			<defindex>318</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>Antlers</item_type_name>
 			<item_name>驯鹿欢腾的角</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12770,7 +12785,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>KF Pyro Tie</name>
 			<defindex>336</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>Tie</item_type_name>
 			<item_name>证券经纪人的领带</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12904,7 +12919,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Exquisite Rack</name>
 			<defindex>339</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>装饰用物品</item_type_name>
+			<item_type_name>Antlers</item_type_name>
 			<item_name>精美的鹿角</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13041,7 +13056,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Prince Tavish&apos;s Crown</name>
 			<defindex>342</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>头冠</item_type_name>
 			<item_name>塔维什王子的皇冠</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -14706,7 +14721,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Reggaelator</name>
 			<defindex>390</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>头发</item_type_name>
 			<item_name>雷鬼发型</item_name>
 			<item_description>每件小事都会好起来的。</item_description>
 			<proper_name>false</proper_name>
@@ -15615,7 +15630,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Benefactor&apos;s Kanmuri</name>
 			<defindex>409</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>头冠</item_type_name>
 			<item_name>无偿捐赠者的头冠</item_name>
 			<item_description>支持了日本灾后救援工作</item_description>
 			<proper_name>false</proper_name>
@@ -15661,7 +15676,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Mangnanimous Monarch</name>
 			<defindex>410</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>头冠</item_type_name>
 			<item_name>解衣推食者的君主之冠</item_name>
 			<item_description>支持了日本灾后救援工作</item_description>
 			<proper_name>false</proper_name>
@@ -16857,7 +16872,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Lord Cockswain&apos;s Pith Helmet</name>
 			<defindex>439</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>头饰</item_type_name>
+			<item_type_name>头盔</item_type_name>
 			<item_name>考克斯文公爵的神气头盔</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -18151,7 +18166,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Scout MtG Hat</name>
 			<defindex>468</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>眼镜</item_type_name>
+			<item_type_name>Goggles</item_type_name>
 			<item_name>鹏洛客的风镜</item_name>
 			<item_description>不会再有虫子在你飞跃地图时跑到眼睛里去了。</item_description>
 			<proper_name>true</proper_name>
@@ -20127,8 +20142,8 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<image_inventory>backpack/player/items/soldier/ro_helmet</image_inventory>
 			<min_ilevel>10</min_ilevel>
 			<max_ilevel>10</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.77decfd553bf7f92b6dee93659d74d05746bf50d.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.3cd35448abe2f1cd575ee4dcede76d2998a19fae.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.16819575fb33093467434cbf0df5a04c9775b59b.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.55d8ebcc2dd316618b5e4af0bec3a6b531b1bea3.png</image_url_large>
 			<drop_type>drop</drop_type>
 			<craft_class>hat</craft_class>
 			<craft_material_type>hat</craft_material_type>
@@ -20365,7 +20380,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Belltower Spec Ops</name>
 			<defindex>521</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>巴拉克拉法帽</item_type_name>
 			<item_name>纳米科技面罩</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -20843,7 +20858,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Sniper&apos;s Snipin&apos; Glass</name>
 			<defindex>534</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>眼镜</item_type_name>
 			<item_name>狙击手的狙击眼镜</item_name>
 			<item_description>DOTA 2 国际锦标赛
 科隆国际游戏展 2011</item_description>
@@ -21271,7 +21286,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Hair of the Dog</name>
 			<defindex>543</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>头发</item_type_name>
 			<item_name>狼人的毛发</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21323,7 +21338,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Scottish Snarl</name>
 			<defindex>544</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>面具</item_type_name>
 			<item_name>苏格兰咆哮者面具</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21375,7 +21390,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Pickled Paws</name>
 			<defindex>545</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>鞋子</item_type_name>
 			<item_name>狼人的脚爪</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21479,7 +21494,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>披肩</item_type_name>
 			<item_name>木乃伊的生命护符</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21531,7 +21546,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Futankhamun</name>
 			<defindex>548</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>鞋子</item_type_name>
 			<item_name>足坦卡门</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21583,7 +21598,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Blazing Bull</name>
 			<defindex>549</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>角</item_type_name>
 			<item_name>炙热的牛角</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21635,7 +21650,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Fallen Angel</name>
 			<defindex>550</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>翅膀</item_type_name>
 			<item_name>堕天使之翼</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21739,7 +21754,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Einstein</name>
 			<defindex>552</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>头发</item_type_name>
 			<item_name>爱因斯坦的白发</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21791,7 +21806,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Dr. Gogglestache</name>
 			<defindex>553</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>Goggles</item_type_name>
 			<item_name>疯狂博士的胡子与护目镜</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21843,7 +21858,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Emerald Jarate</name>
 			<defindex>554</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>背包</item_type_name>
 			<item_name>翡翠绿瓶手道</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21999,7 +22014,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Shoestring Budget</name>
 			<defindex>557</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>鞋子</item_type_name>
 			<item_name>穷光蛋的纸盒鞋子</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22103,7 +22118,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Griffin&apos;s Gog</name>
 			<defindex>559</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>Goggles</item_type_name>
 			<item_name>隐形怪人的目镜</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22311,7 +22326,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Steel-Toed Stompers</name>
 			<defindex>563</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>鞋子</item_type_name>
 			<item_name>科学怪人的钢靴</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22415,7 +22430,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Silver Bullets</name>
 			<defindex>565</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>装饰性子弹</item_type_name>
 			<item_name>白银子弹</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22571,7 +22586,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Frontier Flyboy</name>
 			<defindex>568</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>翅膀</item_type_name>
 			<item_name>巨大的昆虫翅膀</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22623,7 +22638,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Legend of Bugfoot</name>
 			<defindex>569</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>鞋子</item_type_name>
 			<item_name>巨大的昆虫脚掌</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -23635,7 +23650,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Brainiac Hairpiece</name>
 			<defindex>590</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>胡子</item_type_name>
+			<item_type_name>头发</item_type_name>
 			<item_name>发明家的白发</item_name>
 			<item_description>作为一架能提高数学能力的头饰，它致力于提高任何人的感官能力——不论是值得拥有这件物品的有闲绅士，还是连暴打一顿也不嫌过分的恶农。</item_description>
 			<proper_name>true</proper_name>
@@ -23695,7 +23710,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Brainiac Goggles</name>
 			<defindex>591</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>眼镜</item_type_name>
+			<item_type_name>Goggles</item_type_name>
 			<item_name>发明家的护目镜</item_name>
 			<item_description>医用级别枪手护目镜，可缓解枪管反射的光线引起的眼部疲劳，同时可以矫正复视、斜视、“视觉紧张”、早发性老花及其他多种眼部结构缺陷。</item_description>
 			<proper_name>true</proper_name>
@@ -24883,7 +24898,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Hot Dogger</name>
 			<defindex>614</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>猪肉制品</item_type_name>
 			<item_name>热狗摊售货员帽子</item_name>
 			<item_description>热狗工厂发生了一次可怕的大爆炸！这就是你可以告诉人们的事情，而他们会相信你的，因为你看起来就像是一名对热狗深有研究的专家。</item_description>
 			<proper_name>true</proper_name>
@@ -25481,7 +25496,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Flamboyant Flamenco</name>
 			<defindex>627</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>宽边草帽</item_type_name>
 			<item_name>华丽的弗拉门戈帽</item_name>
 			<item_description>帮你的敌人去庆祝亡者节吧，只要戴上这顶帽子，然后把他们都宰了即可。</item_description>
 			<proper_name>true</proper_name>
@@ -26057,7 +26072,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>衬衫</item_type_name>
+			<item_type_name>Bow Tie</item_type_name>
 			<item_name>绅士的蝴蝶结</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -26305,7 +26320,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Head Warmer</name>
 			<defindex>644</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>兜帽</item_type_name>
 			<item_name>冬季雪绒帽</item_name>
 			<item_description>这顶如焚化炉绝热设备一般的帽子能让你头部的温度完美地保持在华氏105度，同时还能消除当你的脑袋被慢慢烤熟时所产生的幻觉。</item_description>
 			<proper_name>true</proper_name>
@@ -26450,6 +26465,11 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -26787,7 +26807,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Bootie Time</name>
 			<defindex>653</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>靴子</item_type_name>
 			<item_name>欢乐小精灵的鞋子</item_name>
 			<item_description>你气概非凡！你手舞足蹈！你欢乐无比！你古灵精怪！你就自个去拉圣诞老人的雪橇吧，你这性感的小家伙。</item_description>
 			<proper_name>true</proper_name>
@@ -30811,7 +30831,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Toss-Proof Towel</name>
 			<defindex>757</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>毛巾</item_type_name>
 			<item_name>扔不掉的毛巾</item_name>
 			<item_description>不准扔掉这个毛巾，不小心掉下来也不行。把它放在安全的地方，那样它就不会在你分神时，像懦夫一样逃跑投降。</item_description>
 			<proper_name>true</proper_name>
@@ -30948,7 +30968,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Front Runner</name>
 			<defindex>760</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>Headband</item_type_name>
 			<item_name>领跑者</item_name>
 			<item_description>这条具有纪念意义的防汗带用来向英雄们表达一个爱的敬意 – 而且我们一般不用“英雄”这个词来形容 – 那些像风中残烛一样生活的人们。</item_description>
 			<proper_name>true</proper_name>
@@ -31660,6 +31680,11 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -32124,7 +32149,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Business Casual</name>
 			<defindex>782</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>衬衫</item_type_name>
+			<item_type_name>Suit</item_type_name>
 			<item_name>商务休闲装</item_name>
 			<item_description>这件西装从正面看上去很休闲，从背面看上去更加休闲。现在：再看看两侧。对。还是一样的休闲。不论从哪儿看，这件敞着的西装都是休闲的。</item_description>
 			<proper_name>true</proper_name>
@@ -32237,7 +32262,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Idea Tube</name>
 			<defindex>784</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>背包</item_type_name>
+			<item_type_name>蓝图</item_type_name>
 			<item_name>思想管</item_name>
 			<item_description>这根帅气的皮革管能够以各种形式提高你绘制设计图的效率。你有一些秘密的想法吗？把它们写下来，揉成一团，再把它们塞进这根管子里。当你需要一个想法时，也是非常容易找到的。只需把管子内的东西都倒出来，它们就全在你眼前了。只差把它们展开，你就可以记起它们了。</item_description>
 			<proper_name>true</proper_name>
@@ -32286,7 +32311,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Robot Chicken Hat</name>
 			<defindex>785</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>装饰性身体改造</item_type_name>
 			<item_name>机器人鸡帽</item_name>
 			<item_description>为什么鸡会过马路呢？因为它被车撞死了，被一个疯狂的科学家偷走了，最后变成了一只可以让你戴在头上的半机器鸡。下一次，如果有人继续重复此类的玩笑的话，直截了当地纠正他们吧，因为你知道真相。</item_description>
 			<proper_name>false</proper_name>
@@ -33861,7 +33886,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Russian Rocketeer</name>
 			<defindex>820</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>背包</item_type_name>
+			<item_type_name>燃料罐</item_type_name>
 			<item_name>俄罗斯火箭人</item_name>
 			<item_description>这是由宇宙间灵长类动物开发的最先进的火箭助推器，并且通过了仅有大猩猩参与的测试。我们一再强调，它根本没有在人类身上测试过。</item_description>
 			<proper_name>true</proper_name>
@@ -33966,7 +33991,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Pocket Purrer</name>
 			<defindex>823</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>小包</item_type_name>
+			<item_type_name>口袋伙计</item_type_name>
 			<item_name>口袋猫猫</item_name>
 			<item_description>一般人我不告诉他：猫咪是超级厉害的工程师哦。下次看到小猫咪记得问问它哦！如果你不会说猫语的话，记住，“喵”的意思是“那根 G 型纵梁和横梁上的悬臂梁弯了”。 猫咪十有八九会这样告诉你哦。</item_description>
 			<proper_name>true</proper_name>
@@ -34020,7 +34045,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Koala Compact</name>
 			<defindex>824</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>小包</item_type_name>
+			<item_type_name>口袋伙计</item_type_name>
 			<item_name>口袋考拉</item_name>
 			<item_description>看着当你的敌人与这只口袋考拉目光相接时惧怕的脸孔吧！听听他们看到小小帽子时的惨叫吧！感受他们对此手足无措语无伦次的恐惧的气息吧！警告：你自己也可能无法承受这东西所带来的恐怖！</item_description>
 			<proper_name>true</proper_name>
@@ -34180,7 +34205,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Track Terrorizer</name>
 			<defindex>827</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>衬衫</item_type_name>
+			<item_type_name>夹克</item_type_name>
 			<item_name>跟踪狂</item_name>
 			<item_description>在高中的短暂时光中，侦察兵按计划加入了学校专门泡妞的社团。不过三天之后他就被踢出社团了，因为其他人发现他不但已经二十三岁，而且根本没有入过学。</item_description>
 			<proper_name>true</proper_name>
@@ -35075,7 +35100,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Tin Pot</name>
 			<defindex>844</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>头盔</item_type_name>
 			<item_name>锡兵钢盔</item_name>
 			<item_description>这顶钢盔最大的优点就是可以挡子弹（实际不能）！看 - 金属造，值得信赖！子弹是不能穿过金属的（真的吗？）。带着这顶钢盔你绝不吃亏（肯定会吃亏）！</item_description>
 			<proper_name>true</proper_name>
@@ -35271,7 +35296,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Tin-1000</name>
 			<defindex>848</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>头盔</item_type_name>
 			<item_name>瞪眼吓死你 1000</item_name>
 			<item_description>在工作的时候总是受到其他人的骚扰？那么你就需要这顶钢盔！用你那空洞、通红的机械眼睛死死地盯住他们，让他们落荒而逃！这是一种削减朋友数目的好方法！ - 立竿见影哦！</item_description>
 			<proper_name>true</proper_name>
@@ -35498,7 +35523,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Area 451</name>
 			<defindex>854</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>面具</item_type_name>
 			<item_name>451 区</item_name>
 			<item_description>如果外星人入侵 Badlands，并且用外星之力将我们的头变得跟外星人一样的话，火焰兵那奇葩的样子，就是外星人毒手科学而准确的体现。我们曾尝试帮其他队友制造仿制品，但当我们完成机枪手的之后，就没办法把剩下的完成了—— 因为大部分时间都花在痛哭和呕吐上了。</item_description>
 			<proper_name>false</proper_name>
@@ -35879,6 +35904,11 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -36517,7 +36547,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Foppish Physician</name>
 			<defindex>878</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>制服</item_type_name>
 			<item_name>浮华医士</item_name>
 			<item_description>不管你是要钻开头颅来驱赶“疾病的灵魂”，还是要用蚂蟥吸取足够的血，以便在患者休克的时候锯掉他们身上看起来“可疑”的肢体，这套华丽漂亮的衬衫都会让患者们确信，他们在准备接受18世纪的疯狂医术时，找对了地方。</item_description>
 			<proper_name>true</proper_name>
@@ -36574,7 +36604,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Distinguished Rogue</name>
 			<defindex>879</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>制服</item_type_name>
 			<item_name>高雅的恶棍</item_name>
 			<item_description>这件衣服可极大提升你的形象，让人一看便知你是间谍中的佼佼者，甚至别的衣服都没必要穿了。下次你就只穿这一件，在盛大晚宴上近乎裸体地盛装出席，尽情吸引人们的目光吧。看看他们多么羡慕嫉妒恨。那个报警的家伙是咋回事？他这是嫉妒了吗？那还用说么。</item_description>
 			<proper_name>true</proper_name>
@@ -38237,7 +38267,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Scarecrow</name>
 			<defindex>919</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>服装</item_type_name>
 			<item_name>稻草人</item_name>
 			<item_description>在没有稻草和木头的情况下想要一个稻草人？为什么不抓只间谍来呢？用针线缝出他的口，用纽扣作眼，把他置于玉米田中。他不会介意的。因为大家都爱玉米。</item_description>
 			<proper_name>true</proper_name>
@@ -38329,7 +38359,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Executioner</name>
 			<defindex>921</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>兜帽</item_type_name>
 			<item_name>蒙面刽子手</item_name>
 			<item_description>想成为一名合格的刽子手，仅仅会杀人是不够的。有时，你需要先折磨那些要死的人。小提示：如果想让行刑的过程更有趣一些，你需要折磨他们，直到他们喊出那个秘密的词。（那个词就是：“自由”）</item_description>
 			<proper_name>true</proper_name>
@@ -38581,7 +38611,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Zipperface</name>
 			<defindex>926</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>伤口</item_type_name>
 			<item_name>去骨拉链</item_name>
 			<item_description>“老爸，你的头骨长啥样啊？” “我想我们永远都不知道它长啥样了，多亏了我这张蠢脸。” [拉链拉开声] 隆重推出！去骨拉链！哪里难看拉哪里，孩子再也不用看到你的蠢样！</item_description>
 			<proper_name>true</proper_name>
@@ -38826,7 +38856,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Grand Duchess Fairy Wings</name>
 			<defindex>931</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>翅膀</item_type_name>
 			<item_name>大公夫人的小仙女翅膀</item_name>
 			<item_description>以这庄严的古装为大公夫人安娜斯塔西娅.尼古拉耶夫娜庆生。她曾戴着这双小仙女翅膀，站在一百英尺高的橡皮软糖宝座上统治沙俄，现在尽情享受它的复制品吧。</item_description>
 			<proper_name>true</proper_name>
@@ -38876,7 +38906,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Grand Duchess Tiara</name>
 			<defindex>932</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>头冠</item_type_name>
 			<item_name>大公夫人的宝冠</item_name>
 			<item_description>以这庄严的古装为大公夫人安娜斯塔西娅.尼古拉耶夫娜庆生。她曾戴着这顶宝冠，站在一百英尺高的橡皮软糖宝座上统治沙俄，现在尽情享受它的复制品吧。</item_description>
 			<proper_name>true</proper_name>
@@ -39120,7 +39150,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Wraith Wrap</name>
 			<defindex>937</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>兜帽</item_type_name>
 			<item_name>幽灵兜帽</item_name>
 			<item_description>从侏儒手中悄无声息地偷走指环的最佳作案工具。</item_description>
 			<proper_name>true</proper_name>
@@ -39167,7 +39197,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Coffin Kit</name>
 			<defindex>938</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>背包</item_type_name>
+			<item_type_name>棺材</item_type_name>
 			<item_name>求死背包</item_name>
 			<item_description>与其他求生用的背包不同，这个棺材造型的背包能在你拼命活下去却又只能死翘翘的时候给你提供最恰当的帮助。只要拉开上面的绳索，它就会自动变成一副标准大小的棺材，这样你就能死在里面了。</item_description>
 			<proper_name>true</proper_name>
@@ -39549,7 +39579,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Siberian Sophisticate</name>
 			<defindex>946</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>衬衫</item_type_name>
+			<item_type_name>Suit</item_type_name>
 			<item_name>世故的西伯利亚人</item_name>
 			<item_description>这种衬衫和领带使你的敌人一眼就能看出你是搞什么“生意”的。而无袖的夹克，能告诉他们，你没办法找到合适的衣服把那令人生畏的巨枪盖住。</item_description>
 			<proper_name>true</proper_name>
@@ -40989,7 +41019,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Der Wintermantel</name>
 			<defindex>978</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>外套</item_type_name>
 			<item_name>冬季大衣</item_name>
 			<item_description>曼恩公司保证：在制作这种毛皮衬里的外套的过程中，至少有三个濒危物种灭绝。注意：其实我们用的是人造毛。</item_description>
 			<proper_name>false</proper_name>
@@ -41151,7 +41181,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Cold Killer</name>
 			<defindex>981</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>兜帽</item_type_name>
 			<item_name>冷面死神</item_name>
 			<item_description>戴着它，你就会完美地融入冬季的阴影中——假设那影子是由白、红、棕、卡其色混合而成的。</item_description>
 			<proper_name>true</proper_name>
@@ -41432,7 +41462,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Mutton Mann</name>
 			<defindex>986</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>头发</item_type_name>
+			<item_type_name>胡子</item_type_name>
 			<item_name>曼恩式美鬓</item_name>
 			<item_description>享受这在十九世纪绝对前卫的，充满光泽的，以及长满两颊的时髦鬓角所带来的乐趣吧。女士们，这些“黑排骨”里可没长肉——有了它，小心被别那些成排的美男迷倒哦。</item_description>
 			<proper_name>true</proper_name>
@@ -41781,7 +41811,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Antlers</name>
 			<defindex>993</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>装饰用物品</item_type_name>
+			<item_type_name>Antlers</item_type_name>
 			<item_name>驯鹿鹿角</item_name>
 			<item_description>在圣诞节送给你的敌人这份让人犹豫的圣诞礼物，让他们停下来思考：“那是只可爱的小鹿呢，还是...” 砰！啊，死了。</item_description>
 			<proper_name>false</proper_name>
@@ -43158,7 +43188,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Pounding Father</name>
 			<defindex>1018</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>头发</item_type_name>
 			<item_name>开掴元勋</item_name>
 			<item_description>机枪手从不说谎。机枪手是合众国的第一任总统，砸扁小小孩合众国的第一任总统。</item_description>
 			<proper_name>true</proper_name>
@@ -43784,7 +43814,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Necronomicrown</name>
 			<defindex>1031</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>头冠</item_type_name>
 			<item_name>死灵头骨</item_name>
 			<item_description>和所有的同卵双胞胎一样，你原本是那孪生同胞脖颈上的一颗囊肿，成长为一个小魔头，最终脱离同胞的身体，就像是一个克隆人。以至于现在没人能分清你们谁是谁！那么，戴上这顶易识别的头盖骨，打消对方的疑虑吧。</item_description>
 			<proper_name>true</proper_name>
@@ -44085,7 +44115,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Breather Bag</name>
 			<defindex>1038</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>面具</item_type_name>
 			<item_name>呼吸头袋</item_name>
 			<item_description>自从食品袋发明以后，就总有人想把它套到头上。这样做通常会很快带来窒息。但是现在，塑料袋套在头上，还能呼吸自如！这要感谢 FaceBagHole 公司的发明，让这样做无可非议！</item_description>
 			<proper_name>true</proper_name>
@@ -44182,7 +44212,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Bacteria Blocker</name>
 			<defindex>1040</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>兜帽</item_type_name>
 			<item_name>细菌封锁罩</item_name>
 			<item_description>人类的脸简直是天然的垃圾场。从亲热时的唾液、修车时的油渍、咀嚼过的牛排再到给国王尝膳时试出来的毒，应有尽有。戴上这个细菌封锁罩，一切会变得更加干净。</item_description>
 			<proper_name>true</proper_name>
@@ -45145,7 +45175,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The War on Smissmas Battle Socks</name>
 			<defindex>1074</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>装饰用炸弹</item_type_name>
+			<item_type_name>袜子</item_type_name>
 			<item_name>圣诞之战毛绒袜</item_name>
 			<item_description>2013 Steam 节庆特卖徽章随赠品。</item_description>
 			<proper_name>true</proper_name>
@@ -45197,7 +45227,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Sack Fulla Smissmas</name>
 			<defindex>1075</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>背包</item_type_name>
+			<item_type_name>袜子</item_type_name>
 			<item_name>巨大礼物袜</item_name>
 			<item_description>2013 Steam 节庆特卖徽章随赠品。</item_description>
 			<proper_name>true</proper_name>
@@ -45997,6 +46027,11 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
 				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 			</attributes>
 		</item>
 		<item>
@@ -46201,7 +46236,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Criminal Cloak</name>
 			<defindex>1094</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>斗篷</item_type_name>
+			<item_type_name>Cloak</item_type_name>
 			<item_name>神偷披风</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -47821,6 +47856,11 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 				</style>
 			</styles>
 			<attributes>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 				<attribute>
 					<name>display duck leaderboard</name>
 					<class>display_duck_leaderboard</class>

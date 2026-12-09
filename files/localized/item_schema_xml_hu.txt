@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -2866,7 +2866,7 @@ Meg levest is melegít.</item_description>
 			<name>Respectless Rubber Glove</name>
 			<defindex>102</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>kesztyű</item_type_name>
 			<item_name>Gúnyos Gumikesztyű</item_name>
 			<item_description>Nem számít, mennyire tisztelnek téged, ha egyszer lángokban állnak.</item_description>
 			<proper_name>false</proper_name>
@@ -2914,7 +2914,7 @@ Meg levest is melegít.</item_description>
 			<name>Camera Beard</name>
 			<defindex>103</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>arcszőrzet</item_type_name>
+			<item_type_name>kamera</item_type_name>
 			<item_name>Fényképező-szakáll</item_name>
 			<item_description>Nem bánnád, ha megmutatnám ezt a szigorúan titkos dokumentumot a szakállamnak, ugye?</item_description>
 			<proper_name>false</proper_name>
@@ -2962,7 +2962,7 @@ Meg levest is melegít.</item_description>
 			<name>Otolaryngologist&apos;s Mirror</name>
 			<defindex>104</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>vizsgálótükör</item_type_name>
 			<item_name>Otolaringológus-tükör</item_name>
 			<item_description>Mi sem tudjuk kiejteni.</item_description>
 			<proper_name>false</proper_name>
@@ -4987,7 +4987,7 @@ Az idomítás megszüntetése után az őrtorony 3 másodpercre kikapcsol.</item
 			<name>Engineer Welding Mask</name>
 			<defindex>148</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>álarc</item_type_name>
+			<item_type_name>pajzs</item_type_name>
 			<item_name>Ívadó</item_name>
 			<item_description>Gúnyold a Napot lángnyelvekkel, miközben az UV sugarak ártalmatlanul pattognak el a szemgolyóidtól.</item_description>
 			<proper_name>false</proper_name>
@@ -5481,6 +5481,11 @@ Alternatív tűz: Csokoládé megosztása egy baráttal (Kis mentőláda)</item_
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -5591,6 +5596,11 @@ Alternatív tűz: Csokoládé megosztása egy baráttal (Kis mentőláda)</item_
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -6072,7 +6082,7 @@ Ez egy társas beszólás. Nyomd meg a beszólás billentyűt a váltáshoz.</it
 			<name>Scout Whoopee Cap</name>
 			<defindex>174</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>korona</item_type_name>
 			<item_name>Az Ihaj-csuhaj</item_name>
 			<item_description>Egy fafej vagy, ha nem ismered fel, hogy ez a sapka a kifinomult ifjúság divatjának csúcsa.</item_description>
 			<proper_name>false</proper_name>
@@ -6168,7 +6178,7 @@ Ez egy társas beszólás. Nyomd meg a beszólás billentyűt a váltáshoz.</it
 			<name>Medic Goggles</name>
 			<defindex>177</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>szemüveg</item_type_name>
+			<item_type_name>védőszemüveg</item_type_name>
 			<item_name>A Szellemző</item_name>
 			<item_description>Semmi</item_description>
 			<proper_name>false</proper_name>
@@ -6215,7 +6225,7 @@ Ez egy társas beszólás. Nyomd meg a beszólás billentyűt a váltáshoz.</it
 			<name>Engineer Earmuffs</name>
 			<defindex>178</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>fejhallgató</item_type_name>
 			<item_name>Ipari Fülvédő</item_name>
 			<item_description>Elég nehéz kiszámolni a teljes külső eredőjét a tehetetlenségi nyomatéknak egy test körforgó mozgása közben a pillanatnyi lendületvektor felhasználásával, mialatt a lőfegyverek és a halálsikolyok zavaró hangjait kell hallgatnod. Építs jobb és biztonságosabb gépeket az Ipari Fülvédő által nyújtott csendben!</item_description>
 			<proper_name>false</proper_name>
@@ -8976,7 +8986,7 @@ Növeld a szintjét párbajok megnyerésével!</item_description>
 			<name>Old Guadalajara</name>
 			<defindex>247</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>sombrero</item_type_name>
 			<item_name>Régi Guadalajara</item_name>
 			<item_description>Ez a sapka minden alkalmat megfűszerez.</item_description>
 			<proper_name>false</proper_name>
@@ -9542,7 +9552,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Polycount Pin</name>
 			<defindex>262</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelvény</item_type_name>
+			<item_type_name>közösségi kitüntetés</item_type_name>
 			<item_name>Polycount Kitűző</item_name>
 			<item_description>A Polycount Contest résztvevőinek jutalma.</item_description>
 			<proper_name>false</proper_name>
@@ -9856,7 +9866,7 @@ sötét lelkek átka ül rajta.</item_description>
 			<name>Halloween Mask - Scout</name>
 			<defindex>268</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>álarc</item_type_name>
 			<item_name>Felderítő-álarc</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9897,7 +9907,7 @@ sötét lelkek átka ül rajta.</item_description>
 			<name>Halloween Mask - Sniper</name>
 			<defindex>269</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>álarc</item_type_name>
 			<item_name>Mesterlövész-álarc</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9938,7 +9948,7 @@ sötét lelkek átka ül rajta.</item_description>
 			<name>Halloween Mask - Soldier</name>
 			<defindex>270</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>álarc</item_type_name>
 			<item_name>Katona-álarc</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9979,7 +9989,7 @@ sötét lelkek átka ül rajta.</item_description>
 			<name>Halloween Mask - Demoman</name>
 			<defindex>271</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>álarc</item_type_name>
 			<item_name>Robbantós-álarc</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10020,7 +10030,7 @@ sötét lelkek átka ül rajta.</item_description>
 			<name>Halloween Mask - Medic</name>
 			<defindex>272</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>álarc</item_type_name>
 			<item_name>Szanitéc-álarc</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10061,7 +10071,7 @@ sötét lelkek átka ül rajta.</item_description>
 			<name>Halloween Mask - Heavy</name>
 			<defindex>273</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>álarc</item_type_name>
 			<item_name>Gépágyús-álarc</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10102,7 +10112,7 @@ sötét lelkek átka ül rajta.</item_description>
 			<name>Halloween Mask - Spy</name>
 			<defindex>274</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>álarc</item_type_name>
 			<item_name>Kém-álarc</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10143,7 +10153,7 @@ sötét lelkek átka ül rajta.</item_description>
 			<name>Halloween Mask - Engineer</name>
 			<defindex>275</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>álarc</item_type_name>
 			<item_name>Mérnök-álarc</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10184,7 +10194,7 @@ sötét lelkek átka ül rajta.</item_description>
 			<name>Halloween Mask - Pyro</name>
 			<defindex>276</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>álarc</item_type_name>
 			<item_name>Piró-álarc</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10225,7 +10235,7 @@ sötét lelkek átka ül rajta.</item_description>
 			<name>Halloween Mask - Saxton Hale</name>
 			<defindex>277</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>álarc</item_type_name>
 			<item_name>Saxton Hale-álarc</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10780,7 +10790,7 @@ sötét lelkek átka ül rajta.</item_description>
 			<name>Horrific Headsplitter</name>
 			<defindex>291</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>fejfájás</item_type_name>
 			<item_name>Hallatlan Hasogatás</item_name>
 			<item_description>Ha egy ilyen fejfedőt viselsz, jobb ha nyitott elmével jársz.</item_description>
 			<proper_name>false</proper_name>
@@ -10825,7 +10835,7 @@ sötét lelkek átka ül rajta.</item_description>
 			<name>Poker Visor</name>
 			<defindex>292</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>arclemez</item_type_name>
 			<item_name>Az Osztó Szemellenzője</item_name>
 			<item_description>Ne próbálj blöffölni Szása ellen.</item_description>
 			<proper_name>false</proper_name>
@@ -10895,6 +10905,11 @@ sötét lelkek átka ül rajta.</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -11119,7 +11134,7 @@ sötét lelkek átka ül rajta.</item_description>
 			<name>Camera Helm</name>
 			<defindex>302</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>fejfedő</item_type_name>
+			<item_type_name>kamera</item_type_name>
 			<item_name>Frontvonali Filmfelvevő</item_name>
 			<item_description>Én vagyok az író, a rendező és a főszereplő.</item_description>
 			<proper_name>false</proper_name>
@@ -11320,7 +11335,7 @@ Ez a fegyver automatikusan újratölt, amikor nem aktív</item_description>
 			<name>Scotch Bonnet</name>
 			<defindex>306</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>fejfedő</item_type_name>
+			<item_type_name>sisak</item_type_name>
 			<item_name>Skót Sisak</item_name>
 			<item_description>Ne hagyd, hogy azok az együgyűek elintézzék a jó szemedet!</item_description>
 			<proper_name>false</proper_name>
@@ -11963,7 +11978,7 @@ Kinek kell kenyér?</item_description>
 			<name>Prancer&apos;s Pride</name>
 			<defindex>318</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>agancs</item_type_name>
 			<item_name>Pompás Büszkesége</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12772,7 +12787,7 @@ Kinek kell kenyér?</item_description>
 			<name>KF Pyro Tie</name>
 			<defindex>336</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>nyakkendő</item_type_name>
 			<item_name>A Tőzsdeügynök Nyakkendője</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12906,7 +12921,7 @@ Kinek kell kenyér?</item_description>
 			<name>Exquisite Rack</name>
 			<defindex>339</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>díszítő tárgy</item_type_name>
+			<item_type_name>agancs</item_type_name>
 			<item_name>Kitűnő Trófea</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13043,7 +13058,7 @@ Kinek kell kenyér?</item_description>
 			<name>Prince Tavish&apos;s Crown</name>
 			<defindex>342</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>korona</item_type_name>
 			<item_name>Tavish Herceg Koronája</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -14708,7 +14723,7 @@ a másikat meg minden máson.</item_description>
 			<name>Reggaelator</name>
 			<defindex>390</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>haj</item_type_name>
 			<item_name>Reggaeláló</item_name>
 			<item_description>Minden apróság rendben lesz.</item_description>
 			<proper_name>false</proper_name>
@@ -15617,7 +15632,7 @@ Kritikus közelharci sebzést nyersz, miután távolról belecsapódsz egy ellen
 			<name>Benefactor&apos;s Kanmuri</name>
 			<defindex>409</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>korona</item_type_name>
 			<item_name>Jótevő Kanmurija</item_name>
 			<item_description>A japán katasztrófa enyhítését támogatta</item_description>
 			<proper_name>false</proper_name>
@@ -15663,7 +15678,7 @@ Kritikus közelharci sebzést nyersz, miután távolról belecsapódsz egy ellen
 			<name>Mangnanimous Monarch</name>
 			<defindex>410</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>korona</item_type_name>
 			<item_name>Önzetlen Uralkodó</item_name>
 			<item_description>A japán katasztrófa enyhítését támogatta</item_description>
 			<proper_name>false</proper_name>
@@ -16859,7 +16874,7 @@ Vedd fel ezt a tárgyat egy beszólás-helyre. Aktiválva add áldozataid tudtá
 			<name>Lord Cockswain&apos;s Pith Helmet</name>
 			<defindex>439</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>fejfedő</item_type_name>
+			<item_type_name>sisak</item_type_name>
 			<item_name>Lord Cockswain Trópusi Sisakja</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -18153,7 +18168,7 @@ Oszd meg ezt a jóindulatú nevetést mindenkivel, kivéve azt az egy fickót, a
 			<name>Scout MtG Hat</name>
 			<defindex>468</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>szemüveg</item_type_name>
+			<item_type_name>védőszemüveg</item_type_name>
 			<item_name>A Planeswalker Szemüveg</item_name>
 			<item_description>Nem megy többé bogár a szemedbe, miközben átrohansz a pályán.</item_description>
 			<proper_name>true</proper_name>
@@ -20129,8 +20144,8 @@ a sebességed és az életerőd.</item_description>
 			<image_inventory>backpack/player/items/soldier/ro_helmet</image_inventory>
 			<min_ilevel>10</min_ilevel>
 			<max_ilevel>10</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.77decfd553bf7f92b6dee93659d74d05746bf50d.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.3cd35448abe2f1cd575ee4dcede76d2998a19fae.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.16819575fb33093467434cbf0df5a04c9775b59b.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.55d8ebcc2dd316618b5e4af0bec3a6b531b1bea3.png</image_url_large>
 			<drop_type>drop</drop_type>
 			<craft_class>hat</craft_class>
 			<craft_material_type>hat</craft_material_type>
@@ -20367,7 +20382,7 @@ a sebességed és az életerőd.</item_description>
 			<name>Belltower Spec Ops</name>
 			<defindex>521</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>símaszk</item_type_name>
 			<item_name>A Nanosímaszk</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -20845,7 +20860,7 @@ Gamescom 2011</item_description>
 			<name>Sniper&apos;s Snipin&apos; Glass</name>
 			<defindex>534</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>szemüveg</item_type_name>
 			<item_name>Sniper Mesterlövő Okulárja</item_name>
 			<item_description>DOTA 2 Nemzetközi Bajnokság
 Gamescom 2011</item_description>
@@ -21273,7 +21288,7 @@ Gamescom 2011</item_description>
 			<name>Hair of the Dog</name>
 			<defindex>543</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>haj</item_type_name>
 			<item_name>A Kutyaharapás Szőre</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21325,7 +21340,7 @@ Gamescom 2011</item_description>
 			<name>Scottish Snarl</name>
 			<defindex>544</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>álarc</item_type_name>
 			<item_name>A Skót Vicsor</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21377,7 +21392,7 @@ Gamescom 2011</item_description>
 			<name>Pickled Paws</name>
 			<defindex>545</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>cipők</item_type_name>
 			<item_name>A Mámoros Mancsok</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21481,7 +21496,7 @@ Gamescom 2011</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>poncsó</item_type_name>
 			<item_name>B-ankh!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21533,7 +21548,7 @@ Gamescom 2011</item_description>
 			<name>Futankhamun</name>
 			<defindex>548</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>cipők</item_type_name>
 			<item_name>A Futámhamon</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21585,7 +21600,7 @@ Gamescom 2011</item_description>
 			<name>Blazing Bull</name>
 			<defindex>549</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>szarvak</item_type_name>
 			<item_name>A Belevaló Bika</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21637,7 +21652,7 @@ Gamescom 2011</item_description>
 			<name>Fallen Angel</name>
 			<defindex>550</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>szárnyak</item_type_name>
 			<item_name>A Bukott Angyal</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21741,7 +21756,7 @@ Gamescom 2011</item_description>
 			<name>Einstein</name>
 			<defindex>552</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>haj</item_type_name>
 			<item_name>Az Einstein</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21793,7 +21808,7 @@ Gamescom 2011</item_description>
 			<name>Dr. Gogglestache</name>
 			<defindex>553</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>védőszemüveg</item_type_name>
 			<item_name>Dr. Bajuszem</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21845,7 +21860,7 @@ Gamescom 2011</item_description>
 			<name>Emerald Jarate</name>
 			<defindex>554</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>hátizsák</item_type_name>
 			<item_name>A Smaragd Vizelharc</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22001,7 +22016,7 @@ Gamescom 2011</item_description>
 			<name>Shoestring Budget</name>
 			<defindex>557</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>cipők</item_type_name>
 			<item_name>A Spórolós Surranó</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22105,7 +22120,7 @@ Gamescom 2011</item_description>
 			<name>Griffin&apos;s Gog</name>
 			<defindex>559</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>védőszemüveg</item_type_name>
 			<item_name>Griffin Gukkere</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22313,7 +22328,7 @@ Gamescom 2011</item_description>
 			<name>Steel-Toed Stompers</name>
 			<defindex>563</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>cipők</item_type_name>
 			<item_name>Az Acélorrú Agyon-taposók</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22417,7 +22432,7 @@ Gamescom 2011</item_description>
 			<name>Silver Bullets</name>
 			<defindex>565</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>díszítő töltények</item_type_name>
 			<item_name>Ezüstgolyók</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22573,7 +22588,7 @@ Gamescom 2011</item_description>
 			<name>Frontier Flyboy</name>
 			<defindex>568</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>szárnyak</item_type_name>
 			<item_name>A Telepes Légy</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22625,7 +22640,7 @@ Gamescom 2011</item_description>
 			<name>Legend of Bugfoot</name>
 			<defindex>569</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>cipők</item_type_name>
 			<item_name>A Légylábú Legendája</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -23637,7 +23652,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Hairpiece</name>
 			<defindex>590</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>arcszőrzet</item_type_name>
+			<item_type_name>haj</item_type_name>
 			<item_name>Az Agyas Haja</item_name>
 			<item_description>Matematika-fejlesztő hajviselet, mely az ember észbeli képességeinek javítására törekszik, legyen az egy kényelmes uraság, akinél elkél az ilyesmi, vagy a föld alávaló söpredéke, akinek kijárna egy alapos verés.</item_description>
 			<proper_name>true</proper_name>
@@ -23697,7 +23712,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Goggles</name>
 			<defindex>591</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>szemüveg</item_type_name>
+			<item_type_name>védőszemüveg</item_type_name>
 			<item_name>Az Agyas Szemüvege</item_name>
 			<item_description>Olyan receptre készített lövészszemüveg, melynek célja megvédeni a szemet a puskacsőről visszaverődő fénytől, valamint korrigálni a kettős látást, kancsalságot, &apos;ingerült látást&apos;, korai időskori látásgyengülést és egyéb látószervi elváltozásokat.</item_description>
 			<proper_name>true</proper_name>
@@ -24885,7 +24900,7 @@ Tartalmazza az őszi kínálatunk ingyenes ízelítőjét, és kinyitható a há
 			<name>The Hot Dogger</name>
 			<defindex>614</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>disznókészítmény</item_type_name>
 			<item_name>A Hot-Dogos</item_name>
 			<item_description>Szörnyű robbanás történt a hot-dog gyárban! Ezt mondhatod az embereknek, és ők hisznek majd neked, mert igazi hot-dog szakértőnek tűnsz majd.</item_description>
 			<proper_name>true</proper_name>
@@ -25483,7 +25498,7 @@ Egyéni matricák használhatóak ezen a tárgyon.</item_description>
 			<name>The Flamboyant Flamenco</name>
 			<defindex>627</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>sombrero</item_type_name>
 			<item_name>A Felvágós Flamenco</item_name>
 			<item_description>Segíts az ellenségeidnek megünnepelni a Halottak napját úgy, hogy ezt a sapkát viseled, és megölöd őket.</item_description>
 			<proper_name>true</proper_name>
@@ -26059,7 +26074,7 @@ Egyéni matricák használhatóak ezen a tárgyon.</item_description>
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>ing</item_type_name>
+			<item_type_name>Bow Tie</item_type_name>
 			<item_name>Dr. Hú</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -26307,7 +26322,7 @@ Egyéni matricák használhatóak ezen a tárgyon.</item_description>
 			<name>The Head Warmer</name>
 			<defindex>644</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>kapucni</item_type_name>
 			<item_name>A Fejmelengető</item_name>
 			<item_description>Ez a gyújtogatók fejszigetelője pontosan 40 fokos hőmérsékleten tartja a fejed, miközben tompítja a hallucinációkat, melyeket az agyadat lassan megfőző sapka okoz.</item_description>
 			<proper_name>true</proper_name>
@@ -26452,6 +26467,11 @@ Egyéni matricák használhatóak ezen a tárgyon.</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -26789,7 +26809,7 @@ Egyéni matricák használhatóak ezen a tárgyon.</item_description>
 			<name>The Bootie Time</name>
 			<defindex>653</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>ruházat</item_type_name>
+			<item_type_name>csizma</item_type_name>
 			<item_name>A Csilingelő Csizma</item_name>
 			<item_description>Te táltos! Te táncos! Te villám! Te POMPÁS! Húzd egyedül a Mikulás szánját, te csábos kis ember.</item_description>
 			<proper_name>true</proper_name>
@@ -30813,7 +30833,7 @@ Fejek fognak hullani.</item_description>
 			<name>The Toss-Proof Towel</name>
 			<defindex>757</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>ruházat</item_type_name>
+			<item_type_name>törölköző</item_type_name>
 			<item_name>Bedobás-Álló Törölköző</item_name>
 			<item_description>Gondoskodj róla, hogy sosem dobod be a törölközőt, még véletlenül sem, azzal, hogy a közeledben tartod, hogy ne futhasson el, és adhassa meg magát gyáván, mikor nem figyelsz.</item_description>
 			<proper_name>true</proper_name>
@@ -30950,7 +30970,7 @@ Fejek fognak hullani.</item_description>
 			<name>The Front Runner</name>
 			<defindex>760</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>fejpánt</item_type_name>
 			<item_name>A Befutó</item_name>
 			<item_description>Ez a fejpánt szeretetteljes megemlékezés azon hősökről - és most nem túlzunk - kik úgy élik életük, mint izzadt gyertyaláng a szélben.</item_description>
 			<proper_name>true</proper_name>
@@ -31662,6 +31682,11 @@ Fejek fognak hullani.</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -32126,7 +32151,7 @@ Fejek fognak hullani.</item_description>
 			<name>The Business Casual</name>
 			<defindex>782</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>ing</item_type_name>
+			<item_type_name>öltöny</item_type_name>
 			<item_name>A Laza Üzlet</item_name>
 			<item_description>Elől laza üzlet, hátul még több laza üzlet. Most nézd meg az oldalát. Igen. Ott is laza üzlet. Ezzel a kigombolt zakóval minden laza üzletet lefedhetsz.</item_description>
 			<proper_name>true</proper_name>
@@ -32239,7 +32264,7 @@ Fejek fognak hullani.</item_description>
 			<name>The Idea Tube</name>
 			<defindex>784</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>hátizsák</item_type_name>
+			<item_type_name>tervrajzok</item_type_name>
 			<item_name>Az Ötletcső</item_name>
 			<item_description>Ez a csinos bőrhenger minden tekintetben veri a naplót. Titkos gondolataid vannak? Írd le őket, gyűrd össze, majd tömd bele a csőbe. Megtalálni is könnyű egy gondolatot, ha kell. Egyszerűen csak ürítsd ki a csövet, és ott az összes. Csak egy kihajtogatásnyira vagy az emlékezéstől.</item_description>
 			<proper_name>true</proper_name>
@@ -32288,7 +32313,7 @@ Fejek fognak hullani.</item_description>
 			<name>Robot Chicken Hat</name>
 			<defindex>785</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>díszítő műtestrész</item_type_name>
 			<item_name>Robot Chicken Sapka</item_name>
 			<item_description>VALÓJÁBAN miért ment át a csirke az úton? Hogy elüsse egy autó, ellopja egy őrült tudós, majd rémisztő kiborggá alakítsa, amit a fejeden viselhetsz. Így legközelebb, amikor valaki ezt a viccet meséli, rakd helyre azt az önelégült viccmesélőt, mert te ismered a TÉNYEKET.</item_description>
 			<proper_name>false</proper_name>
@@ -33863,7 +33888,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Russian Rocketeer</name>
 			<defindex>820</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>hátizsák</item_type_name>
+			<item_type_name>üzemanyagtartály</item_type_name>
 			<item_name>A Ruszki Rakétás</item_name>
 			<item_description>Ezt a háti rakétát, mely az űrfőemlős-meghajtás legmodernebb vívmánya, kizárólag emberszabású majmokon tesztelték! Nem tudjuk eléggé kihangsúlyozni, milyen kevés emberes repülési próbát hajtottunk végre ezzel a termékkel!</item_description>
 			<proper_name>true</proper_name>
@@ -33968,7 +33993,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Pocket Purrer</name>
 			<defindex>823</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>oldaltáska</item_type_name>
+			<item_type_name>zsebhaver</item_type_name>
 			<item_name>A Zsebdoromboló</item_name>
 			<item_description>Kevéssé ismert tény: a macskák fantasztikus mérnökök. Nyugodtan kérdezz rá, mikor legközelebb találkozol eggyel. Ha esetleg nem beszélnél macskául, a „miaú” azt jelenti: „Az a konzolos tartó meg van hajolva a g-típusú födém-keresztgerendája fölött.” És valószínűleg jó sokszor el fogja mondani.</item_description>
 			<proper_name>true</proper_name>
@@ -34022,7 +34047,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Koala Compact</name>
 			<defindex>824</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>oldaltáska</item_type_name>
+			<item_type_name>zsebhaver</item_type_name>
 			<item_name>A Koalatartó</item_name>
 			<item_description>Figyeld, hogy reszketnek ellenségeid as félelemtől e pici koalától. Hallgasd sikolyaikat rettentő kis kalapja láttán. Érezd, micsoda félelembe kergeti őket, hogy milyen ármányosan apró. Vigyázat: lehet, te magad sem bírsz majd ekkora rettegéssel.</item_description>
 			<proper_name>true</proper_name>
@@ -34182,7 +34207,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Track Terrorizer</name>
 			<defindex>827</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>ing</item_type_name>
+			<item_type_name>kabát</item_type_name>
 			<item_name>A Pálya Ördöge</item_name>
 			<item_description>A középiskolában a Felderítő kis időre az atlétikacsapat tagja lett, hogy így próbáljon lányokat felcsípni. Azonban három nap után kirúgták a csapatból, amikor is mindenki rájött, hogy 23 éves, és nem is jár az iskolába.</item_description>
 			<proper_name>true</proper_name>
@@ -35077,7 +35102,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Tin Pot</name>
 			<defindex>844</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>sisak</item_type_name>
 			<item_name>A Bádogfazék</item_name>
 			<item_description>Az a remek ebben a sisakban, hogy megállítja a golyókat (dehogy állítja)! Nézd csak meg: robotfémből van! A golyók nem tudnak áthatolni a robotfémen (de mennyire, hogy át tudnak)! Tényleg semmi bántódásod nem eshet, míg ezt a sisakot viseled (de még mennyire, hogy eshet).</item_description>
 			<proper_name>true</proper_name>
@@ -35273,7 +35298,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Tin-1000</name>
 			<defindex>848</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>sisak</item_type_name>
 			<item_name>A Bádog-1000</item_name>
 			<item_description>Emberek zavarnak, miközben dolgozni próbálsz? Csak csatold fel a Bádog-1000-et, meredj rájuk rezzenéstelenül lélektelen, vörös robotszemeiddel, és figyeld, ahogy rettegve eloldalognak. Remek mód baráti köröd meggyérítésére, méghozzá gyorsan!</item_description>
 			<proper_name>true</proper_name>
@@ -35500,7 +35525,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>Area 451</name>
 			<defindex>854</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>álarc</item_type_name>
 			<item_name>451-es Körzet</item_name>
 			<item_description>Ha a földönkívüliek valaha is lerohannák a Sivárságot és speciális idegen hatalmukat használva mindenki fejét földönkívüli fejjé alakítanák, akkor, tudományosan pontos leképezési módszerünk alapján, a Piró feje így nézne ki. Próbáltunk hasonló modelleket készíteni a TF csapat többi tagjáról, de mikor a Gépágyúsé kész lett, nem bírtuk elég időre abbahagyni a sírást és hányást ahhoz, hogy megcsináljuk a többit.</item_description>
 			<proper_name>false</proper_name>
@@ -35881,6 +35906,11 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -36519,7 +36549,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Foppish Physician</name>
 			<defindex>878</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>ruházat</item_type_name>
+			<item_type_name>egyenruha</item_type_name>
 			<item_name>A Piperkőc Patikus</item_name>
 			<item_description>Akár épp koponyát lékelsz, hogy kiengedd a betegség-szellemeket, vagy annyi piócát aggatsz egy páciensre, hogy a vérveszteségtől elájuljon mielőtt levágnád valamelyik gyanúsan kinéző testrészét, ez a pöpec fodros ing és köpeny biztosítja majd pácienseid, hogy jó helyre jöttek a veszélyesen őrült 18. századi orvoslásukért.</item_description>
 			<proper_name>true</proper_name>
@@ -36576,7 +36606,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Distinguished Rogue</name>
 			<defindex>879</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>ruházat</item_type_name>
+			<item_type_name>egyenruha</item_type_name>
 			<item_name>Az Előkelő Gazfickó</item_name>
 			<item_description>Ez a kabát olyan nagy részt vállal abban, hogy kifinomult kémnek tüntessen fel, hogy semmi mást nem is kell viselned. Figyeld majd meg, hogyan fordulnak utánad a fejek, mikor legközelebb ellátogatsz egy flancos fogadásra teljesen meztelenül, leszámítva a kabátot. Olyan irigyek. Mi van azzal a fickóval aki a rendőrséget hívja? Vajon Ő irigy? Az bizony.</item_description>
 			<proper_name>true</proper_name>
@@ -38239,7 +38269,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Scarecrow</name>
 			<defindex>919</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>jelmezdarab</item_type_name>
 			<item_name>A Madárijesztő</item_name>
 			<item_description>Kellene egy madárijesztő, de kevés a fád és a szalmád? Miért nem fogod el a Kémet, varrod össze a száját, teszel gombokat a szeme helyére, és tűzöd ki a kukoricaföldedre? Valószínűleg nem bánja majd. A kukoricát mindenki szereti.</item_description>
 			<proper_name>true</proper_name>
@@ -38331,7 +38361,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Executioner</name>
 			<defindex>921</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>kapucni</item_type_name>
 			<item_name>A Hóhér</item_name>
 			<item_description>Hóhérnak lenni sokkal több, mint szimplán embereket ölni. Néha előtte meg is kínozhatod őket. Tipp: miért nem kínzol valakit addig, míg el nem kiáltja a titkos szót? (Segítség: a titkos szó a &quot;szabadság&quot;.)</item_description>
 			<proper_name>true</proper_name>
@@ -38583,7 +38613,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Zipperface</name>
 			<defindex>926</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>seb</item_type_name>
 			<item_name>A Cipzárarc</item_name>
 			<item_description>&quot;Apu, hogy néz ki a koponyád?&quot; - &quot;Hát szerintem ezt sosem tudjuk meg, köszönhetően a buta arcomnak.&quot; Csiribú-csiribá! Cipzárarc! Sose tűnj többé idiótának a gyerkőceid előtt!</item_description>
 			<proper_name>true</proper_name>
@@ -38828,7 +38858,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Grand Duchess Fairy Wings</name>
 			<defindex>931</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>szárnyak</item_type_name>
 			<item_name>A Nagyhercegnői Tündérszárnyak</item_name>
 			<item_description>Ünnepeld Anasztaszija Nyikolajevna nagyhercegnő életét ezzel a komor történelmi jelmezzel. Leld örömöd tündérszárnyainak másolatában, melyet akkor viselt, mikor Oroszországot ötven méter magas bonbon-trónjáról irányította.</item_description>
 			<proper_name>true</proper_name>
@@ -38878,7 +38908,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Grand Duchess Tiara</name>
 			<defindex>932</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>korona</item_type_name>
 			<item_name>A Nagyhercegnői Diadém</item_name>
 			<item_description>Ünnepeld Anasztaszija Nyikolajevna nagyhercegnő életét ezzel a komor történelmi jelmezzel. Leld örömöd diadémjének másolatában, melyet akkor viselt, mikor Oroszországot ötven méter magas bonbon-trónjáról irányította.</item_description>
 			<proper_name>true</proper_name>
@@ -39122,7 +39152,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Wraith Wrap</name>
 			<defindex>937</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>ruházat</item_type_name>
+			<item_type_name>kapucni</item_type_name>
 			<item_name>A Lidérccsuklya</item_name>
 			<item_description>A tökéletes kiegészítő névtelenséged fenntartásához, miközben törpéktől lopkodsz gyűrűket.</item_description>
 			<proper_name>true</proper_name>
@@ -39169,7 +39199,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Coffin Kit</name>
 			<defindex>938</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>hátizsák</item_type_name>
+			<item_type_name>koporsó</item_type_name>
 			<item_name>A Koporsó Készlet</item_name>
 			<item_description>Más túlélőcsomagokkal ellentétben, ez a hasznos utolsósegély-csomag joggal feltételezi, hogy amint túlélési helyzetbe kerülsz, meg is halsz. Csak húzd meg a zsinórt, hogy a minikoporsó felfújódjon szabványos hulla-méretűvé, melybe rögtön bele is halhatsz.</item_description>
 			<proper_name>true</proper_name>
@@ -39551,7 +39581,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Siberian Sophisticate</name>
 			<defindex>946</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>ing</item_type_name>
+			<item_type_name>öltöny</item_type_name>
 			<item_name>A Szofisztikált Szibériai</item_name>
 			<item_description>Az ing és nyakkendő tudatja ellenségeiddel, hogy mindened az üzlet. A rövid ujjú mellény viszont azt tudatja, hogy te az a fajta üzletember vagy, aki nem talál elég nagy zakót ahhoz, hogy elrejthesse alá hatalmas puskáit.</item_description>
 			<proper_name>true</proper_name>
@@ -40991,7 +41021,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>Der Wintermantel</name>
 			<defindex>978</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>ruházat</item_type_name>
+			<item_type_name>kabát</item_type_name>
 			<item_name>Der Wintermantel</item_name>
 			<item_description>A Mann Co. garantálja, hogy e prémes bélésű kabát/pulóver kombináció készítése során, mint minden más termékünknél, legalább három veszélyeztetett faj halt ki. Megjegyzés: a prém szintetikus.</item_description>
 			<proper_name>false</proper_name>
@@ -41153,7 +41183,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Cold Killer</name>
 			<defindex>981</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>kapucni</item_type_name>
 			<item_name>A Hidegre-tevő</item_name>
 			<item_description>Olvadj bele a téli árnyakba a Hidegre-tevővel, feltéve, hogy az árnyak a fehér, vörös barna és khaki keverékei.</item_description>
 			<proper_name>true</proper_name>
@@ -41434,7 +41464,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>The Mutton Mann</name>
 			<defindex>986</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>haj</item_type_name>
+			<item_type_name>arcszőrzet</item_type_name>
 			<item_name>A Bajos Barkó</item_name>
 			<item_description>Élvezd a tizenkilencedik századi pofaszakáll-divat csúcsát ezzel az arcodat pompásan keretező oldalszakállal. Hölgyeim, aggodalomra semmi ok; bár kívülről szőrös, de ez a fickó cseppet sem szőrös szívű.</item_description>
 			<proper_name>true</proper_name>
@@ -41783,7 +41813,7 @@ Alternatív tűz: léglöket kibocsátása, ami ellöki az ellenségeket és a l
 			<name>Antlers</name>
 			<defindex>993</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>díszítő tárgy</item_type_name>
+			<item_type_name>agancs</item_type_name>
 			<item_name>Agancsok</item_name>
 			<item_description>Idén karácsonykor lepd meg ellenfeleid a kétkedés ajándékával; mikor megállnak eltűnődni azon, hogy „Ez most egy édes kis őzike, vagy...?” BUMM! Meghalt.</item_description>
 			<proper_name>false</proper_name>
@@ -43160,7 +43190,7 @@ Vedd kezedbe a Sötét úr (Yngwie Malmsteen) szentségtelen hatalmát, és zúz
 			<name>The Pounding Father</name>
 			<defindex>1018</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>haj</item_type_name>
 			<item_name>A Kilapító Atya</item_name>
 			<item_description>Gépágyús nem tud hazudik. Gépágyús van első elnök Egyesült Államokban. Kisemberzúzó klub elnök.</item_description>
 			<proper_name>true</proper_name>
@@ -43786,7 +43816,7 @@ Vedd kezedbe a Sötét úr (Yngwie Malmsteen) szentségtelen hatalmát, és zúz
 			<name>The Necronomicrown</name>
 			<defindex>1031</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>korona</item_type_name>
 			<item_name>A Necronomikorona</item_name>
 			<item_description>Mint minden egypetéjű iker, te is a testvéred nyakában levő cisztából születtél, gonosz fejjé növekedtél, míg végül elő nem bújtál testvéredből saját, tökéletesen ugyanolyan testedben. És most nem tudjátok megkülönböztetni egymást! Vegyétek elejét a találgatásnak ezzel a megkülönböztető, démoni koponyasisakkal.</item_description>
 			<proper_name>true</proper_name>
@@ -44087,7 +44117,7 @@ legfeljebb 23 másik játékosnak a szerveren!</item_description>
 			<name>The Breather Bag</name>
 			<defindex>1038</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>álarc</item_type_name>
 			<item_name>A Szusszantó Szatyor</item_name>
 			<item_description>Mióta a szemeteszsákot feltalálták, az emberiség alig bírta megállni, hogy ne húzza azt a fejére. Mostanáig viszont ez a legtöbb esetben azonnali fulladáshoz vezetett. A kulcsszó: MOSTANÁIG! Műanyagzsák a fejen, vagy inkább lélegzés? Hála a Főzsák Kft. zsenijeinek, ezentúl már nem kell választanod a kettő közül!</item_description>
 			<proper_name>true</proper_name>
@@ -44184,7 +44214,7 @@ legfeljebb 23 másik játékosnak a szerveren!</item_description>
 			<name>The Bacteria Blocker</name>
 			<defindex>1040</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>kapucni</item_type_name>
 			<item_name>A Baktériumblokkoló</item_name>
 			<item_description>Az emberi arc a természet szemeteskukája. A nyáltól (csókolózás) kezdve a zsíron (motorjavítás) és a részben megrágott húscafatokon (evés) át a mérgekig (ételkóstolás királyoknak) minden megtalálható egy átlagos (a te) arcodon. Tartsd egy hajszálnyival kevésbé mocskosan a Baktériumblokkolóval.</item_description>
 			<proper_name>true</proper_name>
@@ -45147,7 +45177,7 @@ Szereld fel bűbájok felvételének és használatának lehetővé tételéhez.
 			<name>The War on Smissmas Battle Socks</name>
 			<defindex>1074</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>dekoratív bombák</item_type_name>
+			<item_type_name>zokni</item_type_name>
 			<item_name>A Bunyó Galácsonyig Csatazokni</item_name>
 			<item_description>A 2013-as Steam Ünnepi Vásár kitűző elkészítéséért járt.</item_description>
 			<proper_name>true</proper_name>
@@ -45199,7 +45229,7 @@ Szereld fel bűbájok felvételének és használatának lehetővé tételéhez.
 			<name>The Sack Fulla Smissmas</name>
 			<defindex>1075</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>hátizsák</item_type_name>
+			<item_type_name>zokni</item_type_name>
 			<item_name>A Galácsonyi Telizsák</item_name>
 			<item_description>A 2013-as Steam Ünnepi Vásár kitűző elkészítéséért járt.</item_description>
 			<proper_name>true</proper_name>
@@ -45998,6 +46028,11 @@ Az idomítás megszüntetése után az őrtorony 3 másodpercre kikapcsol.</item
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -47823,6 +47858,11 @@ Magasabb szinteken több kacsa esik.</item_description>
 				</style>
 			</styles>
 			<attributes>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 				<attribute>
 					<name>display duck leaderboard</name>
 					<class>display_duck_leaderboard</class>

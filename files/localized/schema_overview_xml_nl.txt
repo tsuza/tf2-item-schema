@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<qualities>
 		<Normal>0</Normal>
 		<rarity1>1</rarity1>
@@ -623,9 +623,9 @@ en krijg tijdelijke onzichtbaarheid, snelheid en schadeweerstand.</description_s
 			<name>set cloak is movement based</name>
 			<defindex>48</defindex>
 			<attribute_class>set_weapon_mode</attribute_class>
-			<description_string>Cloak Type: Motion Sensitive.
-Alt-Fire: Turn invisible.  Cannot attack while invisible.  Bumping in to enemies will make you slightly visible to enemies.
-Cloak drain rate based on movement speed.</description_string>
+			<description_string>Verhullingstype: Bewegingsgevoelig.
+Alt-vuur: Word onzichtbaar. Je kunt niet aanvallen terwijl je onzichtbaar bent. Als je tegen vijanden aan loopt, word je enigszins zichtbaar.
+Verhullingsmeter loopt leeg op basis van bewegingssnelheid.</description_string>
 			<description_format>value_is_additive</description_format>
 			<effect_type>neutral</effect_type>
 			<hidden>false</hidden>
@@ -9688,7 +9688,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>139</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Bijeenkomende Werkelijkheid</name>
+			<name>Defragmenterende Werkelijkheid</name>
 		</particle>
 		<particle>
 			<system>unusual_polygon_teamcolor_blue</system>
@@ -9702,14 +9702,14 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>141</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Uiteenvallende Werkelijkheid</name>
+			<name>Fragmenterende Werkelijkheid</name>
 		</particle>
 		<particle>
 			<system>unusual_polygon_amber</system>
 			<id>142</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Refragmenting Reality</name>
+			<name>Refragmenterende Werkelijkheid</name>
 		</particle>
 		<particle>
 			<system>unusual_snowfall_blue</system>
@@ -9821,7 +9821,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>158</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Plum Prankster</name>
+			<name>Paarse Plaaggeest</name>
 		</particle>
 		<particle>
 			<system>unusual_undead_mayor_balloonicorn</system>
@@ -9842,7 +9842,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>161</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Vexed Volcanics</name>
+			<name>Woedende Waterspuwer</name>
 		</particle>
 		<particle>
 			<system>unusual_candy_parent</system>
@@ -9870,7 +9870,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>165</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Lavender Landfall</name>
+			<name>Lavendellawine</name>
 		</particle>
 		<particle>
 			<system>unusual_froststorm_yellow_parent</system>
@@ -9905,14 +9905,14 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>170</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Blighted Snowstorm</name>
+			<name>Verwoestende Sneeuwstorm</name>
 		</particle>
 		<particle>
 			<system>unusual_icetornado_white_parent</system>
 			<id>171</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Pale Nimbus</name>
+			<name>Bleke Nimbus</name>
 		</particle>
 		<particle>
 			<system>unusual_genplasmos_parent</system>
@@ -9968,14 +9968,14 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>179</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Lucidation</name>
+			<name>Elucidatie</name>
 		</particle>
 		<particle>
 			<system>unusual_star_parent</system>
 			<id>180</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Stunning</name>
+			<name>Verbluffend</name>
 		</particle>
 		<particle>
 			<system>unusual_magic_stingers_orange_parent</system>
@@ -10052,7 +10052,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>191</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Severed Serration</name>
+			<name>Helse Hoorns</name>
 		</particle>
 		<particle>
 			<system>unusual_souls_shades_parent</system>
@@ -10220,7 +10220,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>215</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Flurry Rush</name>
+			<name>Stijgende Sneeuwbal</name>
 		</particle>
 		<particle>
 			<system>unusual_spire_firework_teamcolor_red</system>
@@ -10248,7 +10248,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>219</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Shining Stag</name>
+			<name>Gloeiend Gewei</name>
 		</particle>
 		<particle>
 			<system>unusual_antlers_purple_parent</system>
@@ -10311,21 +10311,21 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>228</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Sprinkled Delights</name>
+			<name>Verrukkelijk Strooisel</name>
 		</particle>
 		<particle>
 			<system>unusual_liquidmagic_green_parent</system>
 			<id>229</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Terrestrial Favor</name>
+			<name>Galactische Gunst</name>
 		</particle>
 		<particle>
 			<system>unusual_liquidmagic_ocean_parent</system>
 			<id>230</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Tropical Thrill</name>
+			<name>Tropische Traktatie</name>
 		</particle>
 		<particle>
 			<system>unusual_liquidmagic_pink_parent</system>
@@ -10388,28 +10388,28 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>239</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Flying Lights</name>
+			<name>Wensballonnen</name>
 		</particle>
 		<particle>
 			<system>unusual_lanterns_teamcolor_blue</system>
 			<id>240</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Flying Lights</name>
+			<name>Wensballonnen</name>
 		</particle>
 		<particle>
 			<system>unusual_lanterns_green_parent</system>
 			<id>241</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Limelight</name>
+			<name>Groene Wensballonnen</name>
 		</particle>
 		<particle>
 			<system>unusual_lanterns_yellow_parent</system>
 			<id>242</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Shining Star</name>
+			<name>Stralende Ster</name>
 		</particle>
 		<particle>
 			<system>unusual_coldcosmos_parent</system>
@@ -10423,7 +10423,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>244</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Refracting Fractals</name>
+			<name>Spectrale Fractalen</name>
 		</particle>
 		<particle>
 			<system>unusual_stardust_teamcolor_red</system>
@@ -10479,7 +10479,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>252</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Volcanic Eruption</name>
+			<name>Vulkaanuitbarsting</name>
 		</particle>
 		<particle>
 			<system>unusual_supernova_parent</system>
@@ -10563,7 +10563,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>264</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Cursed Forever!</name>
+			<name>Voor Altijd Vervloekt!</name>
 		</particle>
 		<particle>
 			<system>unusual_moths_parent</system>
@@ -10647,7 +10647,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>276</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Dazzling Constellations</name>
+			<name>Schitterende Sterrenbeelden</name>
 		</particle>
 		<particle>
 			<system>unusual_blood_snow_parent</system>
@@ -10738,7 +10738,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>289</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Treasure Trove</name>
+			<name>Jackpot</name>
 		</particle>
 		<particle>
 			<system>unusual_buble_parent</system>
@@ -10759,7 +10759,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>292</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Mountain Halo</name>
+			<name>Wolkenkrans</name>
 		</particle>
 		<particle>
 			<system>unusual_risingstar_green_parent</system>
@@ -10780,14 +10780,14 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>295</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Sapped</name>
+			<name>Gesaboteerd</name>
 		</particle>
 		<particle>
 			<system>unusual_sapper_teamcolor_blue</system>
 			<id>296</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Sapped</name>
+			<name>Gesaboteerd</name>
 		</particle>
 		<particle>
 			<system>unusual_devilish_teamcolor_red</system>
@@ -10843,7 +10843,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>304</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>The Bone Zone</name>
+			<name>Schrikwekkende Schedels</name>
 		</particle>
 		<particle>
 			<system>unusual_spiderweb_parent</system>
@@ -10864,35 +10864,35 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>307</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Otherworldly Weather</name>
+			<name>Bovennatuurlijk Weer</name>
 		</particle>
 		<particle>
 			<system>unusual_deepsmoke_parent_o</system>
 			<id>308</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Nightmarish Storm</name>
+			<name>Nachtmerriestorm</name>
 		</particle>
 		<particle>
 			<system>unusual_icearrow_teamcolor_red</system>
 			<id>309</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Icestruck</name>
+			<name>IJspijl</name>
 		</particle>
 		<particle>
 			<system>unusual_icearrow_teamcolor_blue</system>
 			<id>310</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Icestruck</name>
+			<name>IJspijl</name>
 		</particle>
 		<particle>
 			<system>unusual_goldarrow_parent</system>
 			<id>311</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Goldstruck</name>
+			<name>Gouden Pijl</name>
 		</particle>
 		<particle>
 			<system>unusual_aestheticsigns_teamcolor_red</system>
@@ -10913,7 +10913,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>314</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Radiant Legacy</name>
+			<name>Roemrijke Reputatie</name>
 		</particle>
 		<particle>
 			<system>unusual_frosty_flavours_teamcolor_red</system>
@@ -10934,7 +10934,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>317</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Mint Frost</name>
+			<name>Muntijs</name>
 		</particle>
 		<particle>
 			<system>unusual_northstar_teamcolor_red</system>
@@ -11144,7 +11144,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>348</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Psycho-Delic</name>
+			<name>Psycho-delisch</name>
 		</particle>
 		<particle>
 			<system>unusual_butterfly_parent</system>
@@ -11158,7 +11158,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>350</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Spectral Fire</name>
+			<name>Spookachtig Vuur</name>
 		</particle>
 		<particle>
 			<system>unusual_galactic_fire_parent</system>
@@ -11522,28 +11522,28 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>402</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Winter Whiteout</name>
+			<name>Zware Sneeuwval</name>
 		</particle>
 		<particle>
 			<system>unusual_growing_flake_parent_purple</system>
 			<id>403</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Midnight Frostfall</name>
+			<name>Nachtelijke Sneeuwval</name>
 		</particle>
 		<particle>
 			<system>unusual_growing_flake_parent_twilight</system>
 			<id>404</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Twilight Snowfall</name>
+			<name>Sneeuwval in de Schemering</name>
 		</particle>
 		<particle>
 			<system>unusual_cryogenic_parent</system>
 			<id>405</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Cryogenic</name>
+			<name>Cryogeen</name>
 		</particle>
 		<particle>
 			<system>coin_spin</system>
@@ -11654,35 +11654,35 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<id>421</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Fable Feathers</name>
+			<name>Fabelachtige Veertjes</name>
 		</particle>
 		<particle>
 			<system>unusual_fablefeathers_teamcolor_blue</system>
 			<id>422</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Fable Feathers</name>
+			<name>Fabelachtige Veertjes</name>
 		</particle>
 		<particle>
 			<system>unusual_fablefeathers_purple_parent</system>
 			<id>423</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Fable Quills</name>
+			<name>Fabelachtige Verenpracht</name>
 		</particle>
 		<particle>
 			<system>unusual_boiltoil_purple_parent</system>
 			<id>424</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Grudge n&apos; Drudge</name>
+			<name>Doodshoofden en Droefenis</name>
 		</particle>
 		<particle>
 			<system>unusual_boiltoil_green_parent</system>
 			<id>425</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Boil n&apos; Toil</name>
+			<name>Bellen en Beulen</name>
 		</particle>
 		<particle>
 			<system>unusual_scaredsouls_purple_parent</system>
@@ -11704,6 +11704,83 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
 			<name>Gepijnigde Ziel</name>
+		</particle>
+		<particle>
+			<system>unusual_celestialdial_teamcolor_red</system>
+			<id>429</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Celestial Aegis</name>
+		</particle>
+		<particle>
+			<system>unusual_celestialdial_teamcolor_blue</system>
+			<id>430</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Celestial Aegis</name>
+		</particle>
+		<particle>
+			<system>unusual_celestialdial_purple_parent</system>
+			<id>431</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Celestial Dial</name>
+		</particle>
+		<particle>
+			<system>unusual_celestialdial_green_parent</system>
+			<id>432</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Celestial Gyre</name>
+		</particle>
+		<particle>
+			<system>unusual_companygift_teamcolor_red</system>
+			<id>433</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Company Gift</name>
+		</particle>
+		<particle>
+			<system>unusual_companygift_teamcolor_blue</system>
+			<id>434</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Company Gift</name>
+		</particle>
+		<particle>
+			<system>unusual_fimbulwinter_teamcolor_red</system>
+			<id>435</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Fimbulwinter</name>
+		</particle>
+		<particle>
+			<system>unusual_fimbulwinter_teamcolor_blue</system>
+			<id>436</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Fimbulwinter</name>
+		</particle>
+		<particle>
+			<system>unusual_gildedsnowflakes_teamcolor_red</system>
+			<id>437</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Gilded Snowflakes</name>
+		</particle>
+		<particle>
+			<system>unusual_gildedsnowflakes_teamcolor_blue</system>
+			<id>438</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Gilded Snowflakes</name>
+		</particle>
+		<particle>
+			<system>unusual_gildedsnowflakes_parent_white</system>
+			<id>439</id>
+			<attach_to_rootbone>true</attach_to_rootbone>
+			<attachment>unusual</attachment>
+			<name>Blessed Snowflakes</name>
 		</particle>
 		<particle>
 			<system>weapon_unusual_hot</system>
@@ -11935,7 +12012,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_electric_mist_parent</system>
 			<id>3026</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Static Mist</name>
+			<name>Statische Nevel</name>
 		</particle>
 		<particle>
 			<system>utaunt_electricity_cloud_parent_WP</system>
@@ -12145,7 +12222,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_tarotcard_orange_parent</system>
 			<id>3063</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Hollow Flourish</name>
+			<name>Open Kaart</name>
 		</particle>
 		<particle>
 			<system>utaunt_tarotcard_purple_parent</system>
@@ -12169,7 +12246,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_elebound_yellow_parent</system>
 			<id>3067</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Galvanic Defiance</name>
+			<name>Stormachtige Stroomstoot</name>
 		</particle>
 		<particle>
 			<system>utaunt_wispy_parent_g</system>
@@ -12235,7 +12312,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_treespiral_purple_parent</system>
 			<id>3078</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Pristine Pine</name>
+			<name>Droomachtige Den</name>
 		</particle>
 		<particle>
 			<system>utaunt_treespiral_teamcolor_red</system>
@@ -12337,13 +12414,13 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_runeprison_teamcolor_red</system>
 			<id>3095</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Runic Imprisonment</name>
+			<name>Runengevangenis</name>
 		</particle>
 		<particle>
 			<system>utaunt_runeprison_teamcolor_blue</system>
 			<id>3096</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Runic Imprisonment</name>
+			<name>Runengevangenis</name>
 		</particle>
 		<particle>
 			<system>utaunt_prismatichaze_parent</system>
@@ -12403,7 +12480,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_storm_parent_k</system>
 			<id>3106</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Thunderous Rage</name>
+			<name>Donderende Woede</name>
 		</particle>
 		<particle>
 			<system>utaunt_storm_parent_o</system>
@@ -12427,19 +12504,19 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_glow_spirit_parent_cr</system>
 			<id>3110</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Twirling Spirits</name>
+			<name>Wervelende Geesten</name>
 		</particle>
 		<particle>
 			<system>utaunt_glow_spirit_parent_og</system>
 			<id>3111</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Squash n&apos; Twist</name>
+			<name>Kronkelende Kalebaslichten</name>
 		</particle>
 		<particle>
 			<system>utaunt_glow_spirit_parent_pp</system>
 			<id>3112</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Midnight Sparklers</name>
+			<name>Middernachtsterretjes</name>
 		</particle>
 		<particle>
 			<system>utaunt_snowflakesaura_parent</system>
@@ -12487,7 +12564,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_fish_parent</system>
 			<id>3120</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Floppin&apos; Frenzy</name>
+			<name>Vissenfestijn</name>
 		</particle>
 		<particle>
 			<system>utaunt_rainbow_teamcolor_red</system>
@@ -12511,7 +12588,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_krakenmouth_green_parent</system>
 			<id>3124</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Deep-Sea Devourer</name>
+			<name>Diepzeeverslinder</name>
 		</particle>
 		<particle>
 			<system>utaunt_krakenmouth_purple_parent</system>
@@ -12553,7 +12630,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_snowfall_parent</system>
 			<id>3131</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Snowfall</name>
+			<name>Sneeuwbui</name>
 		</particle>
 		<particle>
 			<system>utaunt_constellations_teamcolor_red</system>
@@ -12595,7 +12672,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_wispyworks_yellowpurple_parent</system>
 			<id>3138</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Glamorous Glance</name>
+			<name>Glamoureuze Glans</name>
 		</particle>
 		<particle>
 			<system>utaunt_innerblizzard_teamcolor_red</system>
@@ -12943,13 +13020,13 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_iconicoutline_teamcolor_red</system>
 			<id>3196</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Iconic Outline</name>
+			<name>Iconisch Contour</name>
 		</particle>
 		<particle>
 			<system>utaunt_iconicoutline_teamcolor_blue</system>
 			<id>3197</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Iconic Outline</name>
+			<name>Iconisch Contour</name>
 		</particle>
 		<particle>
 			<system>utaunt_iconicoutline_pink_parent</system>
@@ -12985,13 +13062,13 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_phantasam_green_parent</system>
 			<id>3203</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Hazardous Gas</name>
+			<name>Gevaarlijk Gas</name>
 		</particle>
 		<particle>
 			<system>utaunt_phantasam_grey_parent</system>
 			<id>3204</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Phantasmal Fog</name>
+			<name>Fantoommist</name>
 		</particle>
 		<particle>
 			<system>utaunt_phantasam_purple_parent</system>
@@ -13021,73 +13098,73 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_tarpit_dinos_parent</system>
 			<id>3209</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Fossil Fueled</name>
+			<name>Fossiele Brandstof</name>
 		</particle>
 		<particle>
 			<system>utaunt_tarpit_people_parent</system>
 			<id>3210</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Tar Pit</name>
+			<name>Teerput</name>
 		</particle>
 		<particle>
 			<system>utaunt_morbed_teamcolor_red</system>
 			<id>3211</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Morbidly Beast</name>
+			<name>Morbide Beest</name>
 		</particle>
 		<particle>
 			<system>utaunt_morbed_teamcolor_blue</system>
 			<id>3212</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Morbidly Beast</name>
+			<name>Morbide Beest</name>
 		</particle>
 		<particle>
 			<system>utaunt_2fort_teamc_teamcolor_red</system>
 			<id>3213</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Snow Dome</name>
+			<name>Sneeuwkoepel</name>
 		</particle>
 		<particle>
 			<system>utaunt_2fort_teamc_teamcolor_blue</system>
 			<id>3214</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Snow Dome</name>
+			<name>Sneeuwkoepel</name>
 		</particle>
 		<particle>
 			<system>utaunt_burningdesire_green_parent</system>
 			<id>3215</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Scorching Sensation</name>
+			<name>Verzengend Gevoel</name>
 		</particle>
 		<particle>
 			<system>utaunt_burningdesire_orange_parent</system>
 			<id>3216</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Burning Sensation</name>
+			<name>Brandend Gevoel</name>
 		</particle>
 		<particle>
 			<system>utaunt_spacecoated_2colored_parent_pb</system>
 			<id>3217</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Galactic Dust</name>
+			<name>Galactisch Stof</name>
 		</particle>
 		<particle>
 			<system>utaunt_spacecoated_2colored_parent_pg</system>
 			<id>3218</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Galactic Cloud</name>
+			<name>Galactische Wolk</name>
 		</particle>
 		<particle>
 			<system>utaunt_aurora25_teamcolor_red</system>
 			<id>3219</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Aurora Aura</name>
+			<name>Aurora-aura</name>
 		</particle>
 		<particle>
 			<system>utaunt_aurora25_teamcolor_blue</system>
 			<id>3220</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Aurora Aura</name>
+			<name>Aurora-aura</name>
 		</particle>
 		<particle>
 			<system>utaunt_aurora25_parent_purple</system>
@@ -13099,7 +13176,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_chillingmist_parent</system>
 			<id>3222</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Chilling Mist</name>
+			<name>IJzige Mist</name>
 		</particle>
 		<particle>
 			<system>utaunt_80smalfunction_parent</system>
@@ -13147,67 +13224,67 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_electropulse_teamc_teamcolor_red</system>
 			<id>3230</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Electric Impulse</name>
+			<name>Elektrische Impuls</name>
 		</particle>
 		<particle>
 			<system>utaunt_electropulse_teamc_teamcolor_blue</system>
 			<id>3231</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Electric Impulse</name>
+			<name>Elektrische Impuls</name>
 		</particle>
 		<particle>
 			<system>utaunt_waste_purple_parent</system>
 			<id>3232</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Primordial Ooze</name>
+			<name>Oerslijm</name>
 		</particle>
 		<particle>
 			<system>utaunt_waste_green_parent</system>
 			<id>3233</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Geiger Breaker</name>
+			<name>Geigergas</name>
 		</particle>
 		<particle>
 			<system>utaunt_waste_yellow_parent</system>
 			<id>3234</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Sulfuric Acid</name>
+			<name>Zwavelzuur</name>
 		</particle>
 		<particle>
 			<system>utaunt_shroud_parent</system>
 			<id>3235</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Shroud of Darkness</name>
+			<name>Sluier van Duisternis</name>
 		</particle>
 		<particle>
 			<system>utaunt_spiral_teamcolor_red</system>
 			<id>3236</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Gradient Gale</name>
+			<name>Kolk van Kleur</name>
 		</particle>
 		<particle>
 			<system>utaunt_spiral_teamcolor_blue</system>
 			<id>3237</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Gradient Gale</name>
+			<name>Kolk van Kleur</name>
 		</particle>
 		<particle>
 			<system>utaunt_spiral_parent_purple</system>
 			<id>3238</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Amethyst Gale</name>
+			<name>Kolk van Amethist</name>
 		</particle>
 		<particle>
 			<system>utaunt_radioactive_teamcolor_red</system>
 			<id>3239</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Gamma Rays</name>
+			<name>Gammastralen</name>
 		</particle>
 		<particle>
 			<system>utaunt_radioactive_teamcolor_blue</system>
 			<id>3240</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Gamma Rays</name>
+			<name>Gammastralen</name>
 		</particle>
 		<particle>
 			<system>utaunt_radioactive_purple_parent</system>
@@ -13219,7 +13296,73 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_radioactive_green_parent</system>
 			<id>3242</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Radioactive</name>
+			<name>Radioactief</name>
+		</particle>
+		<particle>
+			<system>utaunt_spiralcool_green_parent</system>
+			<id>3243</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Hexed Helix</name>
+		</particle>
+		<particle>
+			<system>utaunt_spiralcool_orange_parent</system>
+			<id>3244</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Twisting Trance</name>
+		</particle>
+		<particle>
+			<system>utaunt_spiralcool_purple_parent</system>
+			<id>3245</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Wicked Whirl</name>
+		</particle>
+		<particle>
+			<system>utaunt_frost_whirlwind6_teamcolor_red</system>
+			<id>3246</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Rivalry Surge</name>
+		</particle>
+		<particle>
+			<system>utaunt_frost_whirlwind6_teamcolor_blue</system>
+			<id>3247</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Rivalry Surge</name>
+		</particle>
+		<particle>
+			<system>utaunt_frost_whirlwind6_aurora_parent</system>
+			<id>3248</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Boreal Maelstrom</name>
+		</particle>
+		<particle>
+			<system>utaunt_ornamental_orb_parent</system>
+			<id>3249</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Ornamental Orb</name>
+		</particle>
+		<particle>
+			<system>utaunt_winterwisp_teamcolor_red</system>
+			<id>3250</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Splendent Snow Festival</name>
+		</particle>
+		<particle>
+			<system>utaunt_winterwisp_teamcolor_blue</system>
+			<id>3251</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Splendent Snow Festival</name>
+		</particle>
+		<particle>
+			<system>utaunt_winterwisp_purple_parent</system>
+			<id>3252</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Alluring Snow Festival</name>
+		</particle>
+		<particle>
+			<system>utaunt_winterwisp_green_parent</system>
+			<id>3253</id>
+			<attach_to_rootbone>false</attach_to_rootbone>
+			<name>Mystic Snow Festival</name>
 		</particle>
 		<particle>
 			<system>killstreak_eyeglow_4_teamcolor_red</system>

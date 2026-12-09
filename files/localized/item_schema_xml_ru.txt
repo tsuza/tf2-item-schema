@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -2868,7 +2868,7 @@
 			<name>Respectless Rubber Glove</name>
 			<defindex>102</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Перчатка</item_type_name>
 			<item_name>Наглая резиновая перчатка</item_name>
 			<item_description>Если люди горят, то вам уже все равно, как они к вам относятся.</item_description>
 			<proper_name>false</proper_name>
@@ -2916,7 +2916,7 @@
 			<name>Camera Beard</name>
 			<defindex>103</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Растительность на лице</item_type_name>
+			<item_type_name>Камера</item_type_name>
 			<item_name>Борода с камерой</item_name>
 			<item_description>Не возражаете, если я прочитаю этот совершенно секретный документ с помощью своей бороды?</item_description>
 			<proper_name>false</proper_name>
@@ -2964,7 +2964,7 @@
 			<name>Otolaryngologist&apos;s Mirror</name>
 			<defindex>104</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Лобный рефлектор</item_type_name>
 			<item_name>Зеркало отоларинголога</item_name>
 			<item_description>Мы тоже не можем правильно произнести это название.</item_description>
 			<proper_name>false</proper_name>
@@ -4992,7 +4992,7 @@
 			<name>Engineer Welding Mask</name>
 			<defindex>148</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Маска</item_type_name>
+			<item_type_name>Щит</item_type_name>
 			<item_name>Сварочная маска</item_name>
 			<item_description>Подражай солнцу своими языками пламени, в то время как его УФ-излучение безвредно отражается от твоих глаз.</item_description>
 			<proper_name>false</proper_name>
@@ -5487,6 +5487,11 @@
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -5599,6 +5604,11 @@
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -6080,7 +6090,7 @@
 			<name>Scout Whoopee Cap</name>
 			<defindex>174</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Корона</item_type_name>
 			<item_name>Молодёжная корона</item_name>
 			<item_description>Нужно быть совсем тупоголовым, чтобы не понимать, что это — последний писк молодёжной моды.</item_description>
 			<proper_name>false</proper_name>
@@ -6223,7 +6233,7 @@
 			<name>Engineer Earmuffs</name>
 			<defindex>178</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Наушники</item_type_name>
 			<item_name>Шумопоглощающие наушники</item_name>
 			<item_description>Очень трудно рассчитать сумму внешних крутящих моментов, приложенных к телу относительно его вращательного движения через вектор момента импульса, когда вас отвлекают автоматные очереди и крики умирающих людей. Воспользуйтесь нашими шумопоглощающими наушниками, и вас ничто не потревожит!</item_description>
 			<proper_name>false</proper_name>
@@ -8982,7 +8992,7 @@
 			<name>Old Guadalajara</name>
 			<defindex>247</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Сомбреро</item_type_name>
 			<item_name>Старая Гвадалахара</item_name>
 			<item_description>Эта шляпа добавит острых ощущений при любом удобном случае.</item_description>
 			<proper_name>false</proper_name>
@@ -9548,7 +9558,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Polycount Pin</name>
 			<defindex>262</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Значок</item_type_name>
+			<item_type_name>Медаль сообщества</item_type_name>
 			<item_name>Значок &quot;Polycount&quot;</item_name>
 			<item_description>Присуждается за участие в конкурсе от Polycount.</item_description>
 			<proper_name>false</proper_name>
@@ -9862,7 +9872,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Scout</name>
 			<defindex>268</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Маска</item_type_name>
 			<item_name>Маска разведчика</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9903,7 +9913,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Sniper</name>
 			<defindex>269</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Маска</item_type_name>
 			<item_name>Маска снайпера</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9944,7 +9954,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Soldier</name>
 			<defindex>270</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Маска</item_type_name>
 			<item_name>Маска солдата</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9985,7 +9995,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Demoman</name>
 			<defindex>271</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Маска</item_type_name>
 			<item_name>Маска подрывника</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10026,7 +10036,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Medic</name>
 			<defindex>272</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Маска</item_type_name>
 			<item_name>Маска медика</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10067,7 +10077,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Heavy</name>
 			<defindex>273</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Маска</item_type_name>
 			<item_name>Маска пулемётчика</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10108,7 +10118,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Spy</name>
 			<defindex>274</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Маска</item_type_name>
 			<item_name>Маска шпиона</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10149,7 +10159,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Engineer</name>
 			<defindex>275</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Маска</item_type_name>
 			<item_name>Маска инженера</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10190,7 +10200,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Pyro</name>
 			<defindex>276</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Маска</item_type_name>
 			<item_name>Маска поджигателя</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10231,7 +10241,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Saxton Hale</name>
 			<defindex>277</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Маска</item_type_name>
 			<item_name>Маска Сакстона Хейла</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10786,7 +10796,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Horrific Headsplitter</name>
 			<defindex>291</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Головная боль</item_type_name>
 			<item_name>Ужасающий топор мясника</item_name>
 			<item_description>При ношении подобной шляпы, лучше держать разум открытым.</item_description>
 			<proper_name>false</proper_name>
@@ -10831,7 +10841,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Poker Visor</name>
 			<defindex>292</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Лицевой щиток</item_type_name>
 			<item_name>Козырёк крупье</item_name>
 			<item_description>Не пытайся обмануть Сашу.</item_description>
 			<proper_name>false</proper_name>
@@ -10901,6 +10911,11 @@ https://wiki.teamfortress.com/</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -11126,7 +11141,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Camera Helm</name>
 			<defindex>302</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Камера</item_type_name>
 			<item_name>Полевой кинооператор</item_name>
 			<item_description>Я сценарист, режиссер, а еще играю главную роль.</item_description>
 			<proper_name>false</proper_name>
@@ -11327,7 +11342,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Scotch Bonnet</name>
 			<defindex>306</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Шлем</item_type_name>
 			<item_name>Шотландский чепец</item_name>
 			<item_description>Не дай этим придуркам забрать у тебя последний глаз!</item_description>
 			<proper_name>false</proper_name>
@@ -11973,7 +11988,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Prancer&apos;s Pride</name>
 			<defindex>318</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Рога</item_type_name>
 			<item_name>Гордость стаи</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12782,7 +12797,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>KF Pyro Tie</name>
 			<defindex>336</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Галстук</item_type_name>
 			<item_name>Галстук брокера</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12916,7 +12931,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Exquisite Rack</name>
 			<defindex>339</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Аксессуар</item_type_name>
+			<item_type_name>Рога</item_type_name>
 			<item_name>Изящная вешалка</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13053,7 +13068,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Prince Tavish&apos;s Crown</name>
 			<defindex>342</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Корона</item_type_name>
 			<item_name>Корона принца Тавиша</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -14717,7 +14732,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Reggaelator</name>
 			<defindex>390</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Прическа</item_type_name>
 			<item_name>Рэггилятор</item_name>
 			<item_description>Каждая волосинка на своем месте.</item_description>
 			<proper_name>false</proper_name>
@@ -15628,7 +15643,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Benefactor&apos;s Kanmuri</name>
 			<defindex>409</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Корона</item_type_name>
 			<item_name>Канмури благодетеля</item_name>
 			<item_description>Поддержка Японии в ликвидации последствий стихийных бедствий</item_description>
 			<proper_name>false</proper_name>
@@ -15674,7 +15689,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Mangnanimous Monarch</name>
 			<defindex>410</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Корона</item_type_name>
 			<item_name>Великодушный правитель</item_name>
 			<item_description>Поддержка Японии в ликвидации последствий стихийных бедствий</item_description>
 			<proper_name>false</proper_name>
@@ -16871,7 +16886,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Lord Cockswain&apos;s Pith Helmet</name>
 			<defindex>439</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Шлем</item_type_name>
 			<item_name>Колониальный шлем лорда Коксвейна</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -20142,8 +20157,8 @@ https://wiki.teamfortress.com/</item_description>
 			<image_inventory>backpack/player/items/soldier/ro_helmet</image_inventory>
 			<min_ilevel>10</min_ilevel>
 			<max_ilevel>10</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.77decfd553bf7f92b6dee93659d74d05746bf50d.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.3cd35448abe2f1cd575ee4dcede76d2998a19fae.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.16819575fb33093467434cbf0df5a04c9775b59b.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.55d8ebcc2dd316618b5e4af0bec3a6b531b1bea3.png</image_url_large>
 			<drop_type>drop</drop_type>
 			<craft_class>hat</craft_class>
 			<craft_material_type>hat</craft_material_type>
@@ -20380,7 +20395,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Belltower Spec Ops</name>
 			<defindex>521</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Балаклава</item_type_name>
 			<item_name>Нанобалаклава</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -20858,7 +20873,7 @@ Gamescom 2011</item_description>
 			<name>Sniper&apos;s Snipin&apos; Glass</name>
 			<defindex>534</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Очки</item_type_name>
 			<item_name>Снайперские очки Снайпера</item_name>
 			<item_description>Международный турнир по DOTA 2
 Gamescom 2011</item_description>
@@ -21286,7 +21301,7 @@ Gamescom 2011</item_description>
 			<name>Hair of the Dog</name>
 			<defindex>543</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Прическа</item_type_name>
 			<item_name>Собачья шерсть</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21338,7 +21353,7 @@ Gamescom 2011</item_description>
 			<name>Scottish Snarl</name>
 			<defindex>544</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Маска</item_type_name>
 			<item_name>Шотландский оскал</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21390,7 +21405,7 @@ Gamescom 2011</item_description>
 			<name>Pickled Paws</name>
 			<defindex>545</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Обувь</item_type_name>
 			<item_name>Заплетающиеся лапы</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21494,7 +21509,7 @@ Gamescom 2011</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Шаль</item_type_name>
 			<item_name>Б-анх!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21546,7 +21561,7 @@ Gamescom 2011</item_description>
 			<name>Futankhamun</name>
 			<defindex>548</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Обувь</item_type_name>
 			<item_name>Ступнянхамон</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21598,7 +21613,7 @@ Gamescom 2011</item_description>
 			<name>Blazing Bull</name>
 			<defindex>549</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Рога</item_type_name>
 			<item_name>Пылающий бык</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21650,7 +21665,7 @@ Gamescom 2011</item_description>
 			<name>Fallen Angel</name>
 			<defindex>550</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Крылья</item_type_name>
 			<item_name>Падший ангел</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21754,7 +21769,7 @@ Gamescom 2011</item_description>
 			<name>Einstein</name>
 			<defindex>552</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Прическа</item_type_name>
 			<item_name>Эйнштейн</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21806,7 +21821,7 @@ Gamescom 2011</item_description>
 			<name>Dr. Gogglestache</name>
 			<defindex>553</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Очки</item_type_name>
 			<item_name>Д-р Очкоусый</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21858,7 +21873,7 @@ Gamescom 2011</item_description>
 			<name>Emerald Jarate</name>
 			<defindex>554</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Рюкзак</item_type_name>
 			<item_name>Изумрудное банкате</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22014,7 +22029,7 @@ Gamescom 2011</item_description>
 			<name>Shoestring Budget</name>
 			<defindex>557</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Обувь</item_type_name>
 			<item_name>Бюджетная обувка</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22118,7 +22133,7 @@ Gamescom 2011</item_description>
 			<name>Griffin&apos;s Gog</name>
 			<defindex>559</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Очки</item_type_name>
 			<item_name>Очки Гриффина</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22326,7 +22341,7 @@ Gamescom 2011</item_description>
 			<name>Steel-Toed Stompers</name>
 			<defindex>563</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Обувь</item_type_name>
 			<item_name>Ботинки со стальным носком</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22430,7 +22445,7 @@ Gamescom 2011</item_description>
 			<name>Silver Bullets</name>
 			<defindex>565</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Декоративные пули</item_type_name>
 			<item_name>Серебряные пули</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22586,7 +22601,7 @@ Gamescom 2011</item_description>
 			<name>Frontier Flyboy</name>
 			<defindex>568</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Крылья</item_type_name>
 			<item_name>Передовой мухамант</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22638,7 +22653,7 @@ Gamescom 2011</item_description>
 			<name>Legend of Bugfoot</name>
 			<defindex>569</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Обувь</item_type_name>
 			<item_name>Легенда о Багфуте</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -23651,7 +23666,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Hairpiece</name>
 			<defindex>590</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Растительность на лице</item_type_name>
+			<item_type_name>Прическа</item_type_name>
 			<item_name>Шиньон умника</item_name>
 			<item_description>Данный головной убор улучшает математические способности и чувствительность любого индивида, будь то достопочтенный джентльмен, по праву заслуживающий этого, либо грязный крестьянин, который по праву заслуживает только хорошей взбучки.</item_description>
 			<proper_name>true</proper_name>
@@ -24898,7 +24913,7 @@ Gamescom 2011</item_description>
 			<name>The Hot Dogger</name>
 			<defindex>614</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Свинина</item_type_name>
 			<item_name>Хот-догщик</item_name>
 			<item_description>На фабрике хот-догов произошел ужасный взрыв! Вы можете сказать это людям, и они наверняка вам поверят, ведь вы будете выглядеть как настоящий эксперт по хот-догам.</item_description>
 			<proper_name>true</proper_name>
@@ -25495,7 +25510,7 @@ Gamescom 2011</item_description>
 			<name>The Flamboyant Flamenco</name>
 			<defindex>627</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Сомбреро</item_type_name>
 			<item_name>Яркое фламенко</item_name>
 			<item_description>Помогите своим врагам отпраздновать День мертвых, надев эту шляпу и убив их.</item_description>
 			<proper_name>true</proper_name>
@@ -26071,7 +26086,7 @@ Gamescom 2011</item_description>
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Рубашка</item_type_name>
+			<item_type_name>Bow Tie</item_type_name>
 			<item_name>Д-р Ктой</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -26319,7 +26334,7 @@ Gamescom 2011</item_description>
 			<name>The Head Warmer</name>
 			<defindex>644</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Капюшон</item_type_name>
 			<item_name>Головогрейка</item_name>
 			<item_description>Термоизоляция этой печи поддерживает вашу голову при постоянной температуре в 40 градусов и заодно приглушает галлюцинации, вызванные ношением шапки, постепенно запекающей ваш мозг.</item_description>
 			<proper_name>true</proper_name>
@@ -26464,6 +26479,11 @@ Gamescom 2011</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -26801,7 +26821,7 @@ Gamescom 2011</item_description>
 			<name>The Bootie Time</name>
 			<defindex>653</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Одежда</item_type_name>
+			<item_type_name>Ботинки</item_type_name>
 			<item_name>Эльфийские ботиночки</item_name>
 			<item_description>Ну, ты быстрый! Ну, танцор! Ну, дикарь! Ну, скакун! Тащи-ка сани Санты сам, красавчик.</item_description>
 			<proper_name>true</proper_name>
@@ -30825,7 +30845,7 @@ Gamescom 2011</item_description>
 			<name>The Toss-Proof Towel</name>
 			<defindex>757</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Одежда</item_type_name>
+			<item_type_name>Полотенце</item_type_name>
 			<item_name>Неспадающее полотенце</item_name>
 			<item_description>Никогда, даже по чистой случайности, не бросайте это полотенце где попало. Держите его рядом с собой, ухаживайте за ним, и оно не сбежит, пока вы не смотрите, и не сдастся как последний трус.</item_description>
 			<proper_name>true</proper_name>
@@ -30962,7 +30982,7 @@ Gamescom 2011</item_description>
 			<name>The Front Runner</name>
 			<defindex>760</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Ободок</item_type_name>
 			<item_name>Передовой фаворит</item_name>
 			<item_description>Эта памятная повязка — искренняя (а мы не разбрасываемся такими словами) дань героям, чья жизнь подобна вспотевшей свече на ветру.</item_description>
 			<proper_name>true</proper_name>
@@ -31674,6 +31694,11 @@ Gamescom 2011</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -32138,7 +32163,7 @@ Gamescom 2011</item_description>
 			<name>The Business Casual</name>
 			<defindex>782</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Рубашка</item_type_name>
+			<item_type_name>Дублёнка</item_type_name>
 			<item_name>Деловой стиляга</item_name>
 			<item_description>Такой стильный и деловой спереди и такой стильный и деловой сзади. А теперь посмотрите на бока. Ага, они тоже стильные и деловые. Этот расстегнутый пиджак откроет для вас все стороны стиля и бизнеса.</item_description>
 			<proper_name>true</proper_name>
@@ -32251,7 +32276,7 @@ Gamescom 2011</item_description>
 			<name>The Idea Tube</name>
 			<defindex>784</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Рюкзак</item_type_name>
+			<item_type_name>Чертежи</item_type_name>
 			<item_name>Тубус с идеями</item_name>
 			<item_description>Этот прелестный кожаный цилиндр во всем лучше обычного дневника. У вас есть тайные помыслы? Запишите их, сверните, засуньте в тубус и храните там. Найти нужные помыслы в нужное время? Легче легкого! Просто достаньте всё из тубуса и пожалуйста — они все перед вами. Вы всего лишь в одном шаге от того, чтобы запомнить всё, что вам необходимо.</item_description>
 			<proper_name>true</proper_name>
@@ -32300,7 +32325,7 @@ Gamescom 2011</item_description>
 			<name>Robot Chicken Hat</name>
 			<defindex>785</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Фальшивое улучшение</item_type_name>
 			<item_name>Шляпа Робоцыпа</item_name>
 			<item_description>Зачем же курица НА САМОМ ДЕЛЕ переходила дорогу? Чтобы оказаться под машиной, быть подобранной безумным ученым, который превратит ее в ужасающего киборга для ношения на голове. Теперь, когда кто-нибудь при вас станет рассказывать эту шутку, вы сможете уделать этого горе-шутника, потому что у вас есть ФАКТЫ.</item_description>
 			<proper_name>false</proper_name>
@@ -33876,7 +33901,7 @@ Gamescom 2011</item_description>
 			<name>The Russian Rocketeer</name>
 			<defindex>820</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Рюкзак</item_type_name>
+			<item_type_name>Бак с топливом</item_type_name>
 			<item_name>Русский ракетчик</item_name>
 			<item_description>Этот реактивный ранец, последнее достижение обезьянавтики, испытывался исключительно на обезьянах! Мы уж не знаем, как еще подчеркнуть, насколько мало было испытаний этого ранца на людях!</item_description>
 			<proper_name>true</proper_name>
@@ -33981,7 +34006,7 @@ Gamescom 2011</item_description>
 			<name>The Pocket Purrer</name>
 			<defindex>823</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Сумка</item_type_name>
+			<item_type_name>Карманный дружок</item_type_name>
 			<item_name>Карманный мурлыка</item_name>
 			<item_description>Малоизвестный факт: коты — выдающиеся инженеры. Можете спросить у одного из них, когда встретите в следующий раз. Если вы не знаете кошачьего, имейте в виду, что &quot;мяу&quot; переводится как &quot;эта консоль деформирована по оси одной из двутавровых балок&quot;. Да, это, похоже, очень емкое слово.</item_description>
 			<proper_name>true</proper_name>
@@ -34035,7 +34060,7 @@ Gamescom 2011</item_description>
 			<name>The Koala Compact</name>
 			<defindex>824</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Сумка</item_type_name>
+			<item_type_name>Карманный дружок</item_type_name>
 			<item_name>Карманный коала</item_name>
 			<item_description>Посмотрите, как враги дрожат от страха при виде этого маленького коалы! Послушайте, какой вопль вызывает его ужасающе миниатюрная шляпа! Почувствуйте запах их панического бегства от этого дьявольски крохотного существа! Предупреждение: есть опасность того, что вы и сами не выдержите этого ужаса!</item_description>
 			<proper_name>true</proper_name>
@@ -34195,7 +34220,7 @@ Gamescom 2011</item_description>
 			<name>The Track Terrorizer</name>
 			<defindex>827</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Рубашка</item_type_name>
+			<item_type_name>Куртка</item_type_name>
 			<item_name>Гроза беговой дорожки</item_name>
 			<item_description>Однажды, пробуя очередной способ кадрить девчонок, Разведчик вступил в школьную команду по бегу. Через три дня его оттуда вышибли, обнаружив, что ему 23 года, и что он в этой школе не учится.</item_description>
 			<proper_name>true</proper_name>
@@ -35090,7 +35115,7 @@ Gamescom 2011</item_description>
 			<name>The Tin Pot</name>
 			<defindex>844</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Шлем</item_type_name>
 			<item_name>Консервная банка</item_name>
 			<item_description>Самое лучшее в этом шлеме — то, что он может останавливать пули (нет, не может)! Только взгляните: он сделан из того же металла, что и роботы! А пули роботов не берут (берут, да еще как)! Если вы наденете этот шлем, то вашей голове точно ничего не навредит (навредит, это точно).</item_description>
 			<proper_name>true</proper_name>
@@ -35286,7 +35311,7 @@ Gamescom 2011</item_description>
 			<name>The Tin-1000</name>
 			<defindex>848</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Шлем</item_type_name>
 			<item_name>Тин-1000</item_name>
 			<item_description>Вам досаждают люди, пока вы трудитесь в поте лица? Просто наденьте Тин-1000, бросьте на них неустрашимый взгляд своих бездушных красных роботизированных глаз и наблюдайте, как все они разбегаются в ужасе. Быстрый и дешевый способ сузить круг знакомых!</item_description>
 			<proper_name>true</proper_name>
@@ -35513,7 +35538,7 @@ Gamescom 2011</item_description>
 			<name>Area 451</name>
 			<defindex>854</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Маска</item_type_name>
 			<item_name>Зона 451</item_name>
 			<item_description>Перед вами научно обоснованный вариант того, как могла бы выглядеть голова Поджигателя, если бы пришельцы вторглись в Пустоши и с помощью инопланетных технологий сделали бы наши головы похожими на свои. Мы попытались сделать аналогичные модели и для остальной команды TF, но нас затошнило уже от того, что получилось из Пулеметчика. До сих пор рыдаем.</item_description>
 			<proper_name>false</proper_name>
@@ -35894,6 +35919,11 @@ Gamescom 2011</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -36532,7 +36562,7 @@ Gamescom 2011</item_description>
 			<name>The Foppish Physician</name>
 			<defindex>878</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Одежда</item_type_name>
+			<item_type_name>Униформа</item_type_name>
 			<item_name>Доктор-пижон</item_name>
 			<item_description>Вы трепанируете череп, чтобы изгнать из него духов болезней? Прописываете пациенту столько пиявок, что он умирает от потери крови еще до того, как вы отрежете все подозрительные конечности? Эта опрятная гривистая рубашка и мундир убедят ваших пациентов в том, что они пришли прямо по адресу за столь нужным им, невероятно опасным лекарством 18 века.</item_description>
 			<proper_name>true</proper_name>
@@ -36589,7 +36619,7 @@ Gamescom 2011</item_description>
 			<name>The Distinguished Rogue</name>
 			<defindex>879</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Одежда</item_type_name>
+			<item_type_name>Униформа</item_type_name>
 			<item_name>Изысканный мошенник</item_name>
 			<item_description>Этот мундир столь сильно делает вас похожим на профессионала в шпионаже, что вам не нужно носить что-либо еще. Вы только посмотрите, как все оборачиваются, когда на каком-нибудь светском балу вы проходите рядом, одетый только в этот мундир. Как же они завидуют. А что насчет того парня, что вызывает полицию? Завидует ли ОН? Еще как.</item_description>
 			<proper_name>true</proper_name>
@@ -38252,7 +38282,7 @@ Gamescom 2011</item_description>
 			<name>The Scarecrow</name>
 			<defindex>919</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Часть костюма</item_type_name>
 			<item_name>Пугало</item_name>
 			<item_description>Нужно пугало, но нет лишнего тряпья и соломы? Тогда просто поймайте шпиона, заштопайте ему накрепко рот, пришейте глазки-пуговки и насадите на палку посреди вашего кукурузного поля. Он не станет возражать. Ведь все любят кукурузу.</item_description>
 			<proper_name>true</proper_name>
@@ -38344,7 +38374,7 @@ Gamescom 2011</item_description>
 			<name>The Executioner</name>
 			<defindex>921</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Капюшон</item_type_name>
 			<item_name>Палач</item_name>
 			<item_description>Работа палача заключается не только в убийстве людей. Иногда их сначала приходится помучить. Совет: чтобы было интереснее, почему бы вам не помучать кого-нибудь, пока он не выкрикнет секретное слово? (Подсказка: секретное слово — &quot;Свобода!&quot;).</item_description>
 			<proper_name>true</proper_name>
@@ -38596,7 +38626,7 @@ Gamescom 2011</item_description>
 			<name>The Zipperface</name>
 			<defindex>926</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Рана</item_type_name>
 			<item_name>Молниеликий</item_name>
 			<item_description>&quot;Папочка, а как выглядит твой череп?&quot; &quot;Похоже, мы никогда не узнаем из-за этого глупого лица&quot;. Абракадабра! Встречайте, Молниеликий! Больше вы никогда не будете выглядеть дураком в глазах своих детей.</item_description>
 			<proper_name>true</proper_name>
@@ -38841,7 +38871,7 @@ Gamescom 2011</item_description>
 			<name>The Grand Duchess Fairy Wings</name>
 			<defindex>931</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Крылья</item_type_name>
 			<item_name>Волшебные крылышки великой княжны</item_name>
 			<item_description>Этот мрачный исторический костюм посвящен великой княжне Анастасии Николаевне. Возрадуйтесь точной копии крылышек, в которых она правила Россией со своего тридцатиметрового леденцового трона.</item_description>
 			<proper_name>true</proper_name>
@@ -38891,7 +38921,7 @@ Gamescom 2011</item_description>
 			<name>The Grand Duchess Tiara</name>
 			<defindex>932</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Корона</item_type_name>
 			<item_name>Корона великой княжны</item_name>
 			<item_description>Этот мрачный исторический костюм посвящен великой княжне Анастасии Николаевне. Возрадуйтесь точной копии короны, в которой она правила Россией со своего тридцатиметрового леденцового трона.</item_description>
 			<proper_name>true</proper_name>
@@ -39135,7 +39165,7 @@ Gamescom 2011</item_description>
 			<name>The Wraith Wrap</name>
 			<defindex>937</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Одежда</item_type_name>
+			<item_type_name>Капюшон</item_type_name>
 			<item_name>Призрачный покров</item_name>
 			<item_description>Отличная вещица для тех, кто не хочет раскрывать свою личность, воруя кольца у полуросликов.</item_description>
 			<proper_name>true</proper_name>
@@ -39182,7 +39212,7 @@ Gamescom 2011</item_description>
 			<name>The Coffin Kit</name>
 			<defindex>938</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Рюкзак</item_type_name>
+			<item_type_name>Гроб</item_type_name>
 			<item_name>Похоронные принадлежности</item_name>
 			<item_description>В отличие от других наборов для выживания, эта весьма полезная аптечка справедливо предполагает, что если вы попали в чрезвычайную ситуацию, то вы вот-вот умрете. Просто потяните за трос, чтобы надуть миниатюрный гроб до стандартных размеров, и отправляйтесь в нем в свой последний путь.</item_description>
 			<proper_name>true</proper_name>
@@ -39564,7 +39594,7 @@ Gamescom 2011</item_description>
 			<name>The Siberian Sophisticate</name>
 			<defindex>946</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Рубашка</item_type_name>
+			<item_type_name>Дублёнка</item_type_name>
 			<item_name>Суровый сибиряк</item_name>
 			<item_description>Рубашка с галстуком дадут врагам знать, что вы — занятой человек. А вот жилет с короткими рукавами выдаст им то, что вы — занятой человек, который не может найти себе пиджак, который мог бы скрыть ваши огромные пушки.</item_description>
 			<proper_name>true</proper_name>
@@ -41004,7 +41034,7 @@ Gamescom 2011</item_description>
 			<name>Der Wintermantel</name>
 			<defindex>978</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Одежда</item_type_name>
+			<item_type_name>Пальто</item_type_name>
 			<item_name>Дер Винтермантель</item_name>
 			<item_description>Манн Ко. гарантирует, что, как и в случае со всеми нашими товарами, во время создания этого сочетания свитера и пальто с меховой отделкой исчезло не менее трех вымирающих видов. Примечание: мех искусственный.</item_description>
 			<proper_name>false</proper_name>
@@ -41166,7 +41196,7 @@ Gamescom 2011</item_description>
 			<name>The Cold Killer</name>
 			<defindex>981</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Капюшон</item_type_name>
 			<item_name>Хладнокровный убийца</item_name>
 			<item_description>Надев Хладнокровного убийцу, вы растворитесь в зимних тенях. Если только их цвета — белый, красный, бурый и хаки.</item_description>
 			<proper_name>true</proper_name>
@@ -41447,7 +41477,7 @@ Gamescom 2011</item_description>
 			<name>The Mutton Mann</name>
 			<defindex>986</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Прическа</item_type_name>
+			<item_type_name>Растительность на лице</item_type_name>
 			<item_name>Мохнатый Манн</item_name>
 			<item_description>Возрадуйтесь последнему писку бакенбардовой моды девятнадцатого века, отрастив эти блистательные, густые бакенбарды. Набрасывайтесь, дамы — эти волосы точно без капли жира.</item_description>
 			<proper_name>true</proper_name>
@@ -41796,7 +41826,7 @@ Gamescom 2011</item_description>
 			<name>Antlers</name>
 			<defindex>993</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Аксессуар</item_type_name>
+			<item_type_name>Рога</item_type_name>
 			<item_name>Рога</item_name>
 			<item_description>В этом году подарите противникам сомнения! Они подумают: &quot;Это милый маленький олень, или...&quot; БАБАХ! Наповал.</item_description>
 			<proper_name>false</proper_name>
@@ -43174,7 +43204,7 @@ Gamescom 2011</item_description>
 			<name>The Pounding Father</name>
 			<defindex>1018</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Прическа</item_type_name>
 			<item_name>Отец-избиватель</item_name>
 			<item_description>Пулемётчик не может лгать. Пулемётчик — первый президент Соединённых Штатов. Соединённых Штатов размазывания мелких людишек по стенке.</item_description>
 			<proper_name>true</proper_name>
@@ -43800,7 +43830,7 @@ Gamescom 2011</item_description>
 			<name>The Necronomicrown</name>
 			<defindex>1031</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Корона</item_type_name>
 			<item_name>Некрономикорона</item_name>
 			<item_description>Как и все однояйцевые близнецы, вы образовались из пузыря на шее вашего брата, развились в зловещую голову и в конце концов отделились от близнеца, сформировав точно такое же тело. Теперь вас невозможно отличить! Облегчите задачу, надев этот демонический череп.</item_description>
 			<proper_name>true</proper_name>
@@ -44101,7 +44131,7 @@ Gamescom 2011</item_description>
 			<name>The Breather Bag</name>
 			<defindex>1038</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Маска</item_type_name>
 			<item_name>Дыхательный мешок</item_name>
 			<item_description>С момента изобретения мусорного мешка человечество делало попытки носить его на голове. До сегодняшнего дня это приводило к моментальному удушью. ДО СЕГОДНЯШНЕГО ДНЯ! Пластиковый мешок на голове? Возможность дышать воздухом? Благодаря гениям в компании &quot;Дырявые Лицевые Мешки, Инкорпорейтед&quot; вам больше не нужно выбирать.</item_description>
 			<proper_name>true</proper_name>
@@ -44198,7 +44228,7 @@ Gamescom 2011</item_description>
 			<name>The Bacteria Blocker</name>
 			<defindex>1040</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Головной убор</item_type_name>
+			<item_type_name>Капюшон</item_type_name>
 			<item_name>Блокировщик бактерий</item_name>
 			<item_description>Человеческое лицо — помойка природы. На среднестатистическом (вашем) лице может быть найдено вообще все, от слюней (свидание) до масла (ремонт двигателя), от кусочков непрожеванной еды (ужин) до ядов (проверка еды для короля). Блокировщик бактерий значительно уменьшит количество прилипшего к лицу мусора.</item_description>
 			<proper_name>true</proper_name>
@@ -45161,7 +45191,7 @@ Gamescom 2011</item_description>
 			<name>The War on Smissmas Battle Socks</name>
 			<defindex>1074</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Декоративные бомбы</item_type_name>
+			<item_type_name>Носки</item_type_name>
 			<item_name>Носки Шмождественской битвы</item_name>
 			<item_description>Награда за создание значка праздничной распродажи Steam 2013.</item_description>
 			<proper_name>true</proper_name>
@@ -45213,7 +45243,7 @@ Gamescom 2011</item_description>
 			<name>The Sack Fulla Smissmas</name>
 			<defindex>1075</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Рюкзак</item_type_name>
+			<item_type_name>Носок</item_type_name>
 			<item_name>Мешок, полный Шмождества</item_name>
 			<item_description>Награда за создание значка праздничной распродажи Steam 2013.</item_description>
 			<proper_name>true</proper_name>
@@ -46014,6 +46044,11 @@ Gamescom 2011</item_description>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
 				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 			</attributes>
 		</item>
 		<item>
@@ -46218,7 +46253,7 @@ Gamescom 2011</item_description>
 			<name>The Criminal Cloak</name>
 			<defindex>1094</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Мантия</item_type_name>
+			<item_type_name>Накидка</item_type_name>
 			<item_name>Плащ преступника</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -47839,6 +47874,11 @@ Gamescom 2011</item_description>
 				</style>
 			</styles>
 			<attributes>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 				<attribute>
 					<name>display duck leaderboard</name>
 					<class>display_duck_leaderboard</class>

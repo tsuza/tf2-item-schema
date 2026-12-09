@@ -1,7 +1,7 @@
 "result"
 {
 	"status"	"1"
-	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt"
+	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt"
 	"qualities"
 	{
 		"Normal"	"0"
@@ -703,9 +703,9 @@ en krijg tijdelijke onzichtbaarheid, snelheid en schadeweerstand."
 			"name"	"set cloak is movement based"
 			"defindex"	"48"
 			"attribute_class"	"set_weapon_mode"
-			"description_string"	"Cloak Type: Motion Sensitive.
-Alt-Fire: Turn invisible.  Cannot attack while invisible.  Bumping in to enemies will make you slightly visible to enemies.
-Cloak drain rate based on movement speed."
+			"description_string"	"Verhullingstype: Bewegingsgevoelig.
+Alt-vuur: Word onzichtbaar. Je kunt niet aanvallen terwijl je onzichtbaar bent. Als je tegen vijanden aan loopt, word je enigszins zichtbaar.
+Verhullingsmeter loopt leeg op basis van bewegingssnelheid."
 			"description_format"	"value_is_additive"
 			"effect_type"	"neutral"
 			"hidden"	"0"
@@ -10857,7 +10857,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"139"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Bijeenkomende Werkelijkheid"
+			"name"	"Defragmenterende Werkelijkheid"
 		}
 		"123"
 		{
@@ -10873,7 +10873,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"141"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Uiteenvallende Werkelijkheid"
+			"name"	"Fragmenterende Werkelijkheid"
 		}
 		"125"
 		{
@@ -10881,7 +10881,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"142"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Refragmenting Reality"
+			"name"	"Refragmenterende Werkelijkheid"
 		}
 		"126"
 		{
@@ -11009,7 +11009,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"158"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Plum Prankster"
+			"name"	"Paarse Plaaggeest"
 		}
 		"142"
 		{
@@ -11033,7 +11033,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"161"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Vexed Volcanics"
+			"name"	"Woedende Waterspuwer"
 		}
 		"145"
 		{
@@ -11065,7 +11065,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"165"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Lavender Landfall"
+			"name"	"Lavendellawine"
 		}
 		"149"
 		{
@@ -11105,7 +11105,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"170"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Blighted Snowstorm"
+			"name"	"Verwoestende Sneeuwstorm"
 		}
 		"154"
 		{
@@ -11113,7 +11113,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"171"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Pale Nimbus"
+			"name"	"Bleke Nimbus"
 		}
 		"155"
 		{
@@ -11177,7 +11177,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"179"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Lucidation"
+			"name"	"Elucidatie"
 		}
 		"163"
 		{
@@ -11185,7 +11185,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"180"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Stunning"
+			"name"	"Verbluffend"
 		}
 		"164"
 		{
@@ -11273,7 +11273,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"191"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Severed Serration"
+			"name"	"Helse Hoorns"
 		}
 		"175"
 		{
@@ -11465,7 +11465,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"215"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Flurry Rush"
+			"name"	"Stijgende Sneeuwbal"
 		}
 		"199"
 		{
@@ -11497,7 +11497,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"219"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Shining Stag"
+			"name"	"Gloeiend Gewei"
 		}
 		"203"
 		{
@@ -11569,7 +11569,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"228"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Sprinkled Delights"
+			"name"	"Verrukkelijk Strooisel"
 		}
 		"212"
 		{
@@ -11577,7 +11577,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"229"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Terrestrial Favor"
+			"name"	"Galactische Gunst"
 		}
 		"213"
 		{
@@ -11585,7 +11585,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"230"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Tropical Thrill"
+			"name"	"Tropische Traktatie"
 		}
 		"214"
 		{
@@ -11657,7 +11657,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"239"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Flying Lights"
+			"name"	"Wensballonnen"
 		}
 		"223"
 		{
@@ -11665,7 +11665,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"240"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Flying Lights"
+			"name"	"Wensballonnen"
 		}
 		"224"
 		{
@@ -11673,7 +11673,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"241"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Limelight"
+			"name"	"Groene Wensballonnen"
 		}
 		"225"
 		{
@@ -11681,7 +11681,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"242"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Shining Star"
+			"name"	"Stralende Ster"
 		}
 		"226"
 		{
@@ -11697,7 +11697,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"244"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Refracting Fractals"
+			"name"	"Spectrale Fractalen"
 		}
 		"228"
 		{
@@ -11761,7 +11761,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"252"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Volcanic Eruption"
+			"name"	"Vulkaanuitbarsting"
 		}
 		"236"
 		{
@@ -11857,7 +11857,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"264"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Cursed Forever!"
+			"name"	"Voor Altijd Vervloekt!"
 		}
 		"248"
 		{
@@ -11953,7 +11953,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"276"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Dazzling Constellations"
+			"name"	"Schitterende Sterrenbeelden"
 		}
 		"260"
 		{
@@ -12057,7 +12057,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"289"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Treasure Trove"
+			"name"	"Jackpot"
 		}
 		"273"
 		{
@@ -12081,7 +12081,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"292"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Mountain Halo"
+			"name"	"Wolkenkrans"
 		}
 		"276"
 		{
@@ -12105,7 +12105,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"295"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Sapped"
+			"name"	"Gesaboteerd"
 		}
 		"279"
 		{
@@ -12113,7 +12113,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"296"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Sapped"
+			"name"	"Gesaboteerd"
 		}
 		"280"
 		{
@@ -12177,7 +12177,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"304"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"The Bone Zone"
+			"name"	"Schrikwekkende Schedels"
 		}
 		"288"
 		{
@@ -12201,7 +12201,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"307"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Otherworldly Weather"
+			"name"	"Bovennatuurlijk Weer"
 		}
 		"291"
 		{
@@ -12209,7 +12209,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"308"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Nightmarish Storm"
+			"name"	"Nachtmerriestorm"
 		}
 		"292"
 		{
@@ -12217,7 +12217,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"309"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Icestruck"
+			"name"	"IJspijl"
 		}
 		"293"
 		{
@@ -12225,7 +12225,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"310"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Icestruck"
+			"name"	"IJspijl"
 		}
 		"294"
 		{
@@ -12233,7 +12233,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"311"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Goldstruck"
+			"name"	"Gouden Pijl"
 		}
 		"295"
 		{
@@ -12257,7 +12257,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"314"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Radiant Legacy"
+			"name"	"Roemrijke Reputatie"
 		}
 		"298"
 		{
@@ -12281,7 +12281,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"317"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Mint Frost"
+			"name"	"Muntijs"
 		}
 		"301"
 		{
@@ -12521,7 +12521,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"348"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Psycho-Delic"
+			"name"	"Psycho-delisch"
 		}
 		"331"
 		{
@@ -12537,7 +12537,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"350"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Spectral Fire"
+			"name"	"Spookachtig Vuur"
 		}
 		"333"
 		{
@@ -12953,7 +12953,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"402"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Winter Whiteout"
+			"name"	"Zware Sneeuwval"
 		}
 		"385"
 		{
@@ -12961,7 +12961,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"403"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Midnight Frostfall"
+			"name"	"Nachtelijke Sneeuwval"
 		}
 		"386"
 		{
@@ -12969,7 +12969,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"404"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Twilight Snowfall"
+			"name"	"Sneeuwval in de Schemering"
 		}
 		"387"
 		{
@@ -12977,7 +12977,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"405"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Cryogenic"
+			"name"	"Cryogeen"
 		}
 		"388"
 		{
@@ -13104,7 +13104,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"421"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Fable Feathers"
+			"name"	"Fabelachtige Veertjes"
 		}
 		"404"
 		{
@@ -13112,7 +13112,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"422"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Fable Feathers"
+			"name"	"Fabelachtige Veertjes"
 		}
 		"405"
 		{
@@ -13120,7 +13120,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"423"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Fable Quills"
+			"name"	"Fabelachtige Verenpracht"
 		}
 		"406"
 		{
@@ -13128,7 +13128,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"424"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Grudge n' Drudge"
+			"name"	"Doodshoofden en Droefenis"
 		}
 		"407"
 		{
@@ -13136,7 +13136,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"id"	"425"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Boil n' Toil"
+			"name"	"Bellen en Beulen"
 		}
 		"408"
 		{
@@ -13164,13 +13164,101 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 		}
 		"411"
 		{
+			"system"	"unusual_celestialdial_teamcolor_red"
+			"id"	"429"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Celestial Aegis"
+		}
+		"412"
+		{
+			"system"	"unusual_celestialdial_teamcolor_blue"
+			"id"	"430"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Celestial Aegis"
+		}
+		"413"
+		{
+			"system"	"unusual_celestialdial_purple_parent"
+			"id"	"431"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Celestial Dial"
+		}
+		"414"
+		{
+			"system"	"unusual_celestialdial_green_parent"
+			"id"	"432"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Celestial Gyre"
+		}
+		"415"
+		{
+			"system"	"unusual_companygift_teamcolor_red"
+			"id"	"433"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Company Gift"
+		}
+		"416"
+		{
+			"system"	"unusual_companygift_teamcolor_blue"
+			"id"	"434"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Company Gift"
+		}
+		"417"
+		{
+			"system"	"unusual_fimbulwinter_teamcolor_red"
+			"id"	"435"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Fimbulwinter"
+		}
+		"418"
+		{
+			"system"	"unusual_fimbulwinter_teamcolor_blue"
+			"id"	"436"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Fimbulwinter"
+		}
+		"419"
+		{
+			"system"	"unusual_gildedsnowflakes_teamcolor_red"
+			"id"	"437"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Gilded Snowflakes"
+		}
+		"420"
+		{
+			"system"	"unusual_gildedsnowflakes_teamcolor_blue"
+			"id"	"438"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Gilded Snowflakes"
+		}
+		"421"
+		{
+			"system"	"unusual_gildedsnowflakes_parent_white"
+			"id"	"439"
+			"attach_to_rootbone"	"1"
+			"attachment"	"unusual"
+			"name"	"Blessed Snowflakes"
+		}
+		"422"
+		{
 			"system"	"weapon_unusual_hot"
 			"id"	"701"
 			"attach_to_rootbone"	"0"
 			"attachment"	"unusual_0"
 			"name"	"Heet"
 		}
-		"412"
+		"423"
 		{
 			"system"	"weapon_unusual_isotope"
 			"id"	"702"
@@ -13178,7 +13266,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"attachment"	"unusual_0"
 			"name"	"Isotoop"
 		}
-		"413"
+		"424"
 		{
 			"system"	"weapon_unusual_cool"
 			"id"	"703"
@@ -13186,7 +13274,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"attachment"	"unusual_0"
 			"name"	"Koel"
 		}
-		"414"
+		"425"
 		{
 			"system"	"weapon_unusual_energyorb"
 			"id"	"704"
@@ -13194,1792 +13282,1869 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"attachment"	"unusual_0"
 			"name"	"Energiebal"
 		}
-		"415"
+		"426"
 		{
 			"system"	"killstreak_eyeglow_1_teamcolor_red"
 			"id"	"2001"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2001"
 		}
-		"416"
+		"427"
 		{
 			"system"	"killstreak_t1_lvl1"
 			"id"	"2002"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2002"
 		}
-		"417"
+		"428"
 		{
 			"system"	"killstreak_t2_lvl1"
 			"id"	"2003"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2003"
 		}
-		"418"
+		"429"
 		{
 			"system"	"killstreak_t3_lvl1"
 			"id"	"2004"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2004"
 		}
-		"419"
+		"430"
 		{
 			"system"	"killstreak_t4_lvl1"
 			"id"	"2005"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2005"
 		}
-		"420"
+		"431"
 		{
 			"system"	"killstreak_t5_lvl1"
 			"id"	"2006"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2006"
 		}
-		"421"
+		"432"
 		{
 			"system"	"killstreak_t6_lvl1"
 			"id"	"2007"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2007"
 		}
-		"422"
+		"433"
 		{
 			"system"	"killstreak_t7_lvl1"
 			"id"	"2008"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle2008"
 		}
-		"423"
+		"434"
 		{
 			"system"	"utaunt_firework_teamcolor_red"
 			"id"	"3001"
 			"attach_to_rootbone"	"0"
 			"name"	"Showstopper"
 		}
-		"424"
+		"435"
 		{
 			"system"	"utaunt_firework_teamcolor_blue"
 			"id"	"3002"
 			"attach_to_rootbone"	"0"
 			"name"	"Showstopper"
 		}
-		"425"
+		"436"
 		{
 			"system"	"utaunt_beams_yellow"
 			"id"	"3003"
 			"attach_to_rootbone"	"0"
 			"name"	"Heilige Graal"
 		}
-		"426"
+		"437"
 		{
 			"system"	"utaunt_disco_party"
 			"id"	"3004"
 			"attach_to_rootbone"	"0"
 			"name"	"'72"
 		}
-		"427"
+		"438"
 		{
 			"system"	"utaunt_hearts_glow_parent"
 			"id"	"3005"
 			"attach_to_rootbone"	"0"
 			"name"	"Fontein der Genot"
 		}
-		"428"
+		"439"
 		{
 			"system"	"utaunt_meteor_parent"
 			"id"	"3006"
 			"attach_to_rootbone"	"0"
 			"name"	"Schreeuwende Tijger"
 		}
-		"429"
+		"440"
 		{
 			"system"	"utaunt_cash_confetti"
 			"id"	"3007"
 			"attach_to_rootbone"	"0"
 			"name"	"Bekwaamheid Maakt Rijk"
 		}
-		"430"
+		"441"
 		{
 			"system"	"utaunt_tornado_parent_black"
 			"id"	"3008"
 			"attach_to_rootbone"	"0"
 			"name"	"Middernachtswervelstorm"
 		}
-		"431"
+		"442"
 		{
 			"system"	"utaunt_tornado_parent_white"
 			"id"	"3009"
 			"attach_to_rootbone"	"0"
 			"name"	"Zilveren Cycloon"
 		}
-		"432"
+		"443"
 		{
 			"system"	"utaunt_lightning_parent"
 			"id"	"3010"
 			"attach_to_rootbone"	"0"
 			"name"	"Megaknal"
 		}
-		"433"
+		"444"
 		{
 			"system"	"utaunt_souls_green_parent"
 			"id"	"3011"
 			"attach_to_rootbone"	"0"
 			"name"	"Vervloekte Verschijning"
 		}
-		"434"
+		"445"
 		{
 			"system"	"utaunt_souls_purple_parent"
 			"id"	"3012"
 			"attach_to_rootbone"	"0"
 			"name"	"Griezelige Geesten"
 		}
-		"435"
+		"446"
 		{
 			"system"	"utaunt_hellpit_parent"
 			"id"	"3013"
 			"attach_to_rootbone"	"0"
 			"name"	"Hels Gefladder"
 		}
-		"436"
+		"447"
 		{
 			"system"	"utaunt_hellswirl"
 			"id"	"3014"
 			"attach_to_rootbone"	"0"
 			"name"	"Spookachtige Spiraal"
 		}
-		"437"
+		"448"
 		{
 			"system"	"utaunt_headless"
 			"id"	"3015"
 			"attach_to_rootbone"	"0"
 			"name"	"Helse Vlammen"
 		}
-		"438"
+		"449"
 		{
 			"system"	"utaunt_merasmus"
 			"id"	"3016"
 			"attach_to_rootbone"	"0"
 			"name"	"Helse Rook"
 		}
-		"439"
+		"450"
 		{
 			"system"	"utaunt_bubbles_glow_green_parent"
 			"id"	"3017"
 			"attach_to_rootbone"	"0"
 			"name"	"Zure Bellen der Afgunst"
 		}
-		"440"
+		"451"
 		{
 			"system"	"utaunt_bubbles_glow_orange_parent"
 			"id"	"3018"
 			"attach_to_rootbone"	"0"
 			"name"	"Brandbare Bellen der Aantrekking"
 		}
-		"441"
+		"452"
 		{
 			"system"	"utaunt_bubbles_glow_purple_parent"
 			"id"	"3019"
 			"attach_to_rootbone"	"0"
 			"name"	"Giftige Bellen der Spijt"
 		}
-		"442"
+		"453"
 		{
 			"system"	"utaunt_firework_dragon_parent"
 			"id"	"3020"
 			"attach_to_rootbone"	"0"
 			"name"	"Razende Raketten"
 		}
-		"443"
+		"454"
 		{
 			"system"	"utaunt_smoke_moon_parent"
 			"id"	"3021"
 			"attach_to_rootbone"	"0"
 			"name"	"Spookachtige Nacht"
 		}
-		"444"
+		"455"
 		{
 			"system"	"utaunt_smoke_moon_green_parent"
 			"id"	"3022"
 			"attach_to_rootbone"	"0"
 			"name"	"Onheilspellende Nacht"
 		}
-		"445"
+		"456"
 		{
 			"system"	"utaunt_arcane_purple_parent"
 			"id"	"3023"
 			"attach_to_rootbone"	"0"
 			"name"	"Behekst"
 		}
-		"446"
+		"457"
 		{
 			"system"	"utaunt_arcane_green_parent"
 			"id"	"3024"
 			"attach_to_rootbone"	"0"
 			"name"	"Vervloekt"
 		}
-		"447"
+		"458"
 		{
 			"system"	"utaunt_arcane_yellow_parent"
 			"id"	"3025"
 			"attach_to_rootbone"	"0"
 			"name"	"Betoverd"
 		}
-		"448"
+		"459"
 		{
 			"system"	"utaunt_electric_mist_parent"
 			"id"	"3026"
 			"attach_to_rootbone"	"0"
-			"name"	"Static Mist"
+			"name"	"Statische Nevel"
 		}
-		"449"
+		"460"
 		{
 			"system"	"utaunt_electricity_cloud_parent_WP"
 			"id"	"3027"
 			"attach_to_rootbone"	"0"
 			"name"	"Enge Bliksem"
 		}
-		"450"
+		"461"
 		{
 			"system"	"utaunt_electricity_cloud_parent_WB"
 			"id"	"3028"
 			"attach_to_rootbone"	"0"
 			"name"	"Dreigende Donder"
 		}
-		"451"
+		"462"
 		{
 			"system"	"utaunt_electricity_cloud_parent_WY"
 			"id"	"3029"
 			"attach_to_rootbone"	"0"
 			"name"	"Jarate-shock"
 		}
-		"452"
+		"463"
 		{
 			"system"	"utaunt_portalswirl_purple_parent"
 			"id"	"3030"
 			"attach_to_rootbone"	"0"
 			"name"	"Neder-Niets"
 		}
-		"453"
+		"464"
 		{
 			"system"	"utaunt_present_parent"
 			"id"	"3031"
 			"attach_to_rootbone"	"0"
 			"name"	"Cadeautjesregen"
 		}
-		"454"
+		"465"
 		{
 			"system"	"utaunt_snowring_icy_parent"
 			"id"	"3032"
 			"attach_to_rootbone"	"0"
 			"name"	"Winterse Mist"
 		}
-		"455"
+		"466"
 		{
 			"system"	"utaunt_snowring_space_parent"
 			"id"	"3033"
 			"attach_to_rootbone"	"0"
 			"name"	"Poollicht"
 		}
-		"456"
+		"467"
 		{
 			"system"	"utaunt_spirit_winter_parent"
 			"id"	"3034"
 			"attach_to_rootbone"	"0"
 			"name"	"Winterstemming"
 		}
-		"457"
+		"468"
 		{
 			"system"	"utaunt_spirit_festive_parent"
 			"id"	"3035"
 			"attach_to_rootbone"	"0"
 			"name"	"Feeststemming"
 		}
-		"458"
+		"469"
 		{
 			"system"	"utaunt_spirit_magical_parent"
 			"id"	"3036"
 			"attach_to_rootbone"	"0"
 			"name"	"Magische Stemming"
 		}
-		"459"
+		"470"
 		{
 			"system"	"utaunt_astralbodies_greenorange_parent"
 			"id"	"3037"
 			"attach_to_rootbone"	"0"
 			"name"	"Geestige Begeleiding"
 		}
-		"460"
+		"471"
 		{
 			"system"	"utaunt_astralbodies_tealpurple_parent"
 			"id"	"3038"
 			"attach_to_rootbone"	"0"
 			"name"	"Onstoffelijke Aanwezigheid"
 		}
-		"461"
+		"472"
 		{
 			"system"	"utaunt_astralbodies_teamcolor_red"
 			"id"	"3039"
 			"attach_to_rootbone"	"0"
 			"name"	"Geheimzinnige Assistentie"
 		}
-		"462"
+		"473"
 		{
 			"system"	"utaunt_astralbodies_teamcolor_blue"
 			"id"	"3040"
 			"attach_to_rootbone"	"0"
 			"name"	"Geheimzinnige Hulp"
 		}
-		"463"
+		"474"
 		{
 			"system"	"utaunt_glowyplayer_green_parent"
 			"id"	"3041"
 			"attach_to_rootbone"	"0"
 			"name"	"Smaragdgroene Sensatie"
 		}
-		"464"
+		"475"
 		{
 			"system"	"utaunt_glowyplayer_orange_parent"
 			"id"	"3042"
 			"attach_to_rootbone"	"0"
 			"name"	"Pyroforische Persoonlijkheid"
 		}
-		"465"
+		"476"
 		{
 			"system"	"utaunt_glowyplayer_purple_parent"
 			"id"	"3043"
 			"attach_to_rootbone"	"0"
 			"name"	"Betoverende Aanblik"
 		}
-		"466"
+		"477"
 		{
 			"system"	"utaunt_electricity_parent"
 			"id"	"3044"
 			"attach_to_rootbone"	"0"
 			"name"	"Statische Schok"
 		}
-		"467"
+		"478"
 		{
 			"system"	"utaunt_electricity_purple_parent"
 			"id"	"3045"
 			"attach_to_rootbone"	"0"
 			"name"	"Giftige Schok"
 		}
-		"468"
+		"479"
 		{
 			"system"	"utaunt_spider_green_parent"
 			"id"	"3046"
 			"attach_to_rootbone"	"0"
 			"name"	"Giftig Gevaar"
 		}
-		"469"
+		"480"
 		{
 			"system"	"utaunt_spider_orange_parent"
 			"id"	"3047"
 			"attach_to_rootbone"	"0"
 			"name"	"Arachnide Agressie"
 		}
-		"470"
+		"481"
 		{
 			"system"	"utaunt_spider_purple_parent"
 			"id"	"3048"
 			"attach_to_rootbone"	"0"
 			"name"	"Creepy Crawlies"
 		}
-		"471"
+		"482"
 		{
 			"system"	"utaunt_tf2smissmas_tree_parent"
 			"id"	"3049"
 			"attach_to_rootbone"	"0"
 			"name"	"Genoegzame Ster"
 		}
-		"472"
+		"483"
 		{
 			"system"	"utaunt_tf2smissmas_tree_parent_w"
 			"id"	"3050"
 			"attach_to_rootbone"	"0"
 			"name"	"Bevroren Ster"
 		}
-		"473"
+		"484"
 		{
 			"system"	"utaunt_spirits_blue_parent"
 			"id"	"3051"
 			"attach_to_rootbone"	"0"
 			"name"	"Apotheose"
 		}
-		"474"
+		"485"
 		{
 			"system"	"utaunt_spirits_purple_parent"
 			"id"	"3052"
 			"attach_to_rootbone"	"0"
 			"name"	"Hemelvaart"
 		}
-		"475"
+		"486"
 		{
 			"system"	"utaunt_balloonicorn_reindeer_teamcolor_red"
 			"id"	"3053"
 			"attach_to_rootbone"	"0"
 			"name"	"Rendonhoornboer"
 		}
-		"476"
+		"487"
 		{
 			"system"	"utaunt_balloonicorn_reindeer_teamcolor_blue"
 			"id"	"3054"
 			"attach_to_rootbone"	"0"
 			"name"	"Rendonhoornboer"
 		}
-		"477"
+		"488"
 		{
 			"system"	"utaunt_twinkling_rgb_parent"
 			"id"	"3055"
 			"attach_to_rootbone"	"0"
 			"name"	"Fonkelende Lichten"
 		}
-		"478"
+		"489"
 		{
 			"system"	"utaunt_twinkling_goldsilver_parent"
 			"id"	"3056"
 			"attach_to_rootbone"	"0"
 			"name"	"Flikkerende Lichten"
 		}
-		"479"
+		"490"
 		{
 			"system"	"utaunt_chain_green_parent"
 			"id"	"3059"
 			"attach_to_rootbone"	"0"
 			"name"	"Bovennatuurlijke Boeien"
 		}
-		"480"
+		"491"
 		{
 			"system"	"utaunt_chain_purple_parent"
 			"id"	"3060"
 			"attach_to_rootbone"	"0"
 			"name"	"Vervloekte Vrijheidsberoving"
 		}
-		"481"
+		"492"
 		{
 			"system"	"utaunt_tarotcard_teamcolor_red"
 			"id"	"3061"
 			"attach_to_rootbone"	"0"
 			"name"	"Cavalier de Carte"
 		}
-		"482"
+		"493"
 		{
 			"system"	"utaunt_tarotcard_teamcolor_blue"
 			"id"	"3062"
 			"attach_to_rootbone"	"0"
 			"name"	"Cavalier de Carte"
 		}
-		"483"
+		"494"
 		{
 			"system"	"utaunt_tarotcard_orange_parent"
 			"id"	"3063"
 			"attach_to_rootbone"	"0"
-			"name"	"Hollow Flourish"
+			"name"	"Open Kaart"
 		}
-		"484"
+		"495"
 		{
 			"system"	"utaunt_tarotcard_purple_parent"
 			"id"	"3064"
 			"attach_to_rootbone"	"0"
 			"name"	"Magisch Schudden"
 		}
-		"485"
+		"496"
 		{
 			"system"	"utaunt_elebound_green_parent"
 			"id"	"3065"
 			"attach_to_rootbone"	"0"
 			"name"	"Levendige Schok"
 		}
-		"486"
+		"497"
 		{
 			"system"	"utaunt_elebound_purple_parent"
 			"id"	"3066"
 			"attach_to_rootbone"	"0"
 			"name"	"Donderende Geest"
 		}
-		"487"
+		"498"
 		{
 			"system"	"utaunt_elebound_yellow_parent"
 			"id"	"3067"
 			"attach_to_rootbone"	"0"
-			"name"	"Galvanic Defiance"
+			"name"	"Stormachtige Stroomstoot"
 		}
-		"488"
+		"499"
 		{
 			"system"	"utaunt_wispy_parent_g"
 			"id"	"3068"
 			"attach_to_rootbone"	"0"
 			"name"	"Flarden Halo's"
 		}
-		"489"
+		"500"
 		{
 			"system"	"utaunt_wispy_parent_p"
 			"id"	"3069"
 			"attach_to_rootbone"	"0"
 			"name"	"Helse Pluim"
 		}
-		"490"
+		"501"
 		{
 			"system"	"utaunt_auroraglow_green_parent"
 			"id"	"3070"
 			"attach_to_rootbone"	"0"
 			"name"	"Aurora Borealis"
 		}
-		"491"
+		"502"
 		{
 			"system"	"utaunt_auroraglow_orange_parent"
 			"id"	"3071"
 			"attach_to_rootbone"	"0"
 			"name"	"Aurora Australis"
 		}
-		"492"
+		"503"
 		{
 			"system"	"utaunt_auroraglow_purple_parent"
 			"id"	"3072"
 			"attach_to_rootbone"	"0"
 			"name"	"Aurora Polaris"
 		}
-		"493"
+		"504"
 		{
 			"system"	"utaunt_snowswirl_purple_parent"
 			"id"	"3073"
 			"attach_to_rootbone"	"0"
 			"name"	"Violette Windvlagen"
 		}
-		"494"
+		"505"
 		{
 			"system"	"utaunt_snowswirl_yellow_parent"
 			"id"	"3074"
 			"attach_to_rootbone"	"0"
 			"name"	"Gouden Windstoten"
 		}
-		"495"
+		"506"
 		{
 			"system"	"utaunt_snowswirl_teamcolor_red"
 			"id"	"3075"
 			"attach_to_rootbone"	"0"
 			"name"	"Smissmas-werveling"
 		}
-		"496"
+		"507"
 		{
 			"system"	"utaunt_snowswirl_teamcolor_blue"
 			"id"	"3076"
 			"attach_to_rootbone"	"0"
 			"name"	"Smissmas-werveling"
 		}
-		"497"
+		"508"
 		{
 			"system"	"utaunt_treespiral_green_parent"
 			"id"	"3077"
 			"attach_to_rootbone"	"0"
 			"name"	"Minty Cypress"
 		}
-		"498"
+		"509"
 		{
 			"system"	"utaunt_treespiral_purple_parent"
 			"id"	"3078"
 			"attach_to_rootbone"	"0"
-			"name"	"Pristine Pine"
+			"name"	"Droomachtige Den"
 		}
-		"499"
+		"510"
 		{
 			"system"	"utaunt_treespiral_teamcolor_red"
 			"id"	"3079"
 			"attach_to_rootbone"	"0"
 			"name"	"Sprankelende Den"
 		}
-		"500"
+		"511"
 		{
 			"system"	"utaunt_treespiral_teamcolor_blue"
 			"id"	"3080"
 			"attach_to_rootbone"	"0"
 			"name"	"Sprankelende Den"
 		}
-		"501"
+		"512"
 		{
 			"system"	"utaunt_gifts_teamcolor_red"
 			"id"	"3081"
 			"attach_to_rootbone"	"0"
 			"name"	"Kerstkoorts"
 		}
-		"502"
+		"513"
 		{
 			"system"	"utaunt_gifts_teamcolor_blue"
 			"id"	"3082"
 			"attach_to_rootbone"	"0"
 			"name"	"Kerstkoorts"
 		}
-		"503"
+		"514"
 		{
 			"system"	"utaunt_glitter_parent_gold"
 			"id"	"3083"
 			"attach_to_rootbone"	"0"
 			"name"	"Gouden Glitters"
 		}
-		"504"
+		"515"
 		{
 			"system"	"utaunt_glitter_parent_silver"
 			"id"	"3084"
 			"attach_to_rootbone"	"0"
 			"name"	"Vrieskoud Zilver"
 		}
-		"505"
+		"516"
 		{
 			"system"	"utaunt_glitter_teamcolor_red"
 			"id"	"3085"
 			"attach_to_rootbone"	"0"
 			"name"	"Glamoureuze Verblinding"
 		}
-		"506"
+		"517"
 		{
 			"system"	"utaunt_glitter_teamcolor_blue"
 			"id"	"3086"
 			"attach_to_rootbone"	"0"
 			"name"	"Glamoureuze Verblinding"
 		}
-		"507"
+		"518"
 		{
 			"system"	"utaunt_ice_parent"
 			"id"	"3087"
 			"attach_to_rootbone"	"0"
 			"name"	"Sublieme Sneeuwstorm"
 		}
-		"508"
+		"519"
 		{
 			"system"	"utaunt_marigoldritual_teamcolor_red"
 			"id"	"3088"
 			"attach_to_rootbone"	"0"
 			"name"	"Goudsbloemenritueel"
 		}
-		"509"
+		"520"
 		{
 			"system"	"utaunt_marigoldritual_teamcolor_blue"
 			"id"	"3089"
 			"attach_to_rootbone"	"0"
 			"name"	"Goudsbloemenritueel"
 		}
-		"510"
+		"521"
 		{
 			"system"	"utaunt_poison_parent_green"
 			"id"	"3090"
 			"attach_to_rootbone"	"0"
 			"name"	"Goor Gifbad"
 		}
-		"511"
+		"522"
 		{
 			"system"	"utaunt_poison_parent_orange"
 			"id"	"3091"
 			"attach_to_rootbone"	"0"
 			"name"	"Gebrand Brouwsel"
 		}
-		"512"
+		"523"
 		{
 			"system"	"utaunt_poison_parent_purple"
 			"id"	"3092"
 			"attach_to_rootbone"	"0"
 			"name"	"Mysterieus Mengsel"
 		}
-		"513"
+		"524"
 		{
 			"system"	"utaunt_runeprison_green_parent"
 			"id"	"3093"
 			"attach_to_rootbone"	"0"
 			"name"	"Linguïstieke Afwijking"
 		}
-		"514"
+		"525"
 		{
 			"system"	"utaunt_runeprison_yellow_parent"
 			"id"	"3094"
 			"attach_to_rootbone"	"0"
 			"name"	"Gouden Zegel"
 		}
-		"515"
+		"526"
 		{
 			"system"	"utaunt_runeprison_teamcolor_red"
 			"id"	"3095"
 			"attach_to_rootbone"	"0"
-			"name"	"Runic Imprisonment"
+			"name"	"Runengevangenis"
 		}
-		"516"
+		"527"
 		{
 			"system"	"utaunt_runeprison_teamcolor_blue"
 			"id"	"3096"
 			"attach_to_rootbone"	"0"
-			"name"	"Runic Imprisonment"
+			"name"	"Runengevangenis"
 		}
-		"517"
+		"528"
 		{
 			"system"	"utaunt_prismatichaze_parent"
 			"id"	"3097"
 			"attach_to_rootbone"	"0"
 			"name"	"Prismatische Nevel"
 		}
-		"518"
+		"529"
 		{
 			"system"	"utaunt_risingsprit_teamcolor_red"
 			"id"	"3098"
 			"attach_to_rootbone"	"0"
 			"name"	"Rijzend Ritueel"
 		}
-		"519"
+		"530"
 		{
 			"system"	"utaunt_risingsprit_teamcolor_blue"
 			"id"	"3099"
 			"attach_to_rootbone"	"0"
 			"name"	"Rijzend Ritueel"
 		}
-		"520"
+		"531"
 		{
 			"system"	"utaunt_hands_teamcolor_red"
 			"id"	"3100"
 			"attach_to_rootbone"	"0"
 			"name"	"Bloedige Greep"
 		}
-		"521"
+		"532"
 		{
 			"system"	"utaunt_hands_teamcolor_blue"
 			"id"	"3101"
 			"attach_to_rootbone"	"0"
 			"name"	"Bloedige Greep"
 		}
-		"522"
+		"533"
 		{
 			"system"	"utaunt_hands_green_parent"
 			"id"	"3102"
 			"attach_to_rootbone"	"0"
 			"name"	"Giftige Greep"
 		}
-		"523"
+		"534"
 		{
 			"system"	"utaunt_hands_orange_parent"
 			"id"	"3103"
 			"attach_to_rootbone"	"0"
 			"name"	"Helse Greep"
 		}
-		"524"
+		"535"
 		{
 			"system"	"utaunt_hands_purple_parent"
 			"id"	"3104"
 			"attach_to_rootbone"	"0"
 			"name"	"Doodsgreep"
 		}
-		"525"
+		"536"
 		{
 			"system"	"utaunt_storm_parent_g"
 			"id"	"3105"
 			"attach_to_rootbone"	"0"
 			"name"	"Geladen Geheim"
 		}
-		"526"
+		"537"
 		{
 			"system"	"utaunt_storm_parent_k"
 			"id"	"3106"
 			"attach_to_rootbone"	"0"
-			"name"	"Thunderous Rage"
+			"name"	"Donderende Woede"
 		}
-		"527"
+		"538"
 		{
 			"system"	"utaunt_storm_parent_o"
 			"id"	"3107"
 			"attach_to_rootbone"	"0"
 			"name"	"Stuiptrekkende Vurigheid"
 		}
-		"528"
+		"539"
 		{
 			"system"	"utaunt_festivelights_teamcolor_red"
 			"id"	"3108"
 			"attach_to_rootbone"	"0"
 			"name"	"Verfeestelijkte Verschijning"
 		}
-		"529"
+		"540"
 		{
 			"system"	"utaunt_festivelights_teamcolor_blue"
 			"id"	"3109"
 			"attach_to_rootbone"	"0"
 			"name"	"Verfeestelijkte Verschijning"
 		}
-		"530"
+		"541"
 		{
 			"system"	"utaunt_glow_spirit_parent_cr"
 			"id"	"3110"
 			"attach_to_rootbone"	"0"
-			"name"	"Twirling Spirits"
+			"name"	"Wervelende Geesten"
 		}
-		"531"
+		"542"
 		{
 			"system"	"utaunt_glow_spirit_parent_og"
 			"id"	"3111"
 			"attach_to_rootbone"	"0"
-			"name"	"Squash n' Twist"
+			"name"	"Kronkelende Kalebaslichten"
 		}
-		"532"
+		"543"
 		{
 			"system"	"utaunt_glow_spirit_parent_pp"
 			"id"	"3112"
 			"attach_to_rootbone"	"0"
-			"name"	"Midnight Sparklers"
+			"name"	"Middernachtsterretjes"
 		}
-		"533"
+		"544"
 		{
 			"system"	"utaunt_snowflakesaura_parent"
 			"id"	"3113"
 			"attach_to_rootbone"	"0"
 			"name"	"Grenzeloze Sneeuwstorm"
 		}
-		"534"
+		"545"
 		{
 			"system"	"utaunt_sun_sand_rays_parent"
 			"id"	"3114"
 			"attach_to_rootbone"	"0"
 			"name"	"Zongeschroeid"
 		}
-		"535"
+		"546"
 		{
 			"system"	"utaunt_undersea_teamcolor_red"
 			"id"	"3115"
 			"attach_to_rootbone"	"0"
 			"name"	"Diepzee-Rave"
 		}
-		"536"
+		"547"
 		{
 			"system"	"utaunt_undersea_teamcolor_blue"
 			"id"	"3116"
 			"attach_to_rootbone"	"0"
 			"name"	"Diepzee-Rave"
 		}
-		"537"
+		"548"
 		{
 			"system"	"utaunt_lavalamp_green_parent"
 			"id"	"3117"
 			"attach_to_rootbone"	"0"
 			"name"	"Bloeiend Baken"
 		}
-		"538"
+		"549"
 		{
 			"system"	"utaunt_lavalamp_purple_parent"
 			"id"	"3118"
 			"attach_to_rootbone"	"0"
 			"name"	"Stralend Baken"
 		}
-		"539"
+		"550"
 		{
 			"system"	"utaunt_lavalamp_yellow_parent"
 			"id"	"3119"
 			"attach_to_rootbone"	"0"
 			"name"	"Brandend Baken"
 		}
-		"540"
+		"551"
 		{
 			"system"	"utaunt_fish_parent"
 			"id"	"3120"
 			"attach_to_rootbone"	"0"
-			"name"	"Floppin' Frenzy"
+			"name"	"Vissenfestijn"
 		}
-		"541"
+		"552"
 		{
 			"system"	"utaunt_rainbow_teamcolor_red"
 			"id"	"3121"
 			"attach_to_rootbone"	"0"
 			"name"	"Pasteldance"
 		}
-		"542"
+		"553"
 		{
 			"system"	"utaunt_rainbow_teamcolor_blue"
 			"id"	"3122"
 			"attach_to_rootbone"	"0"
 			"name"	"Pasteldance"
 		}
-		"543"
+		"554"
 		{
 			"system"	"utaunt_wild_meadows_parent"
 			"id"	"3123"
 			"attach_to_rootbone"	"0"
 			"name"	"Wildebloemenwei"
 		}
-		"544"
+		"555"
 		{
 			"system"	"utaunt_krakenmouth_green_parent"
 			"id"	"3124"
 			"attach_to_rootbone"	"0"
-			"name"	"Deep-Sea Devourer"
+			"name"	"Diepzeeverslinder"
 		}
-		"545"
+		"556"
 		{
 			"system"	"utaunt_krakenmouth_purple_parent"
 			"id"	"3125"
 			"attach_to_rootbone"	"0"
 			"name"	"Griezelig Gat"
 		}
-		"546"
+		"557"
 		{
 			"system"	"utaunt_leaftaunt_parent"
 			"id"	"3126"
 			"attach_to_rootbone"	"0"
 			"name"	"Herfstbladeren"
 		}
-		"547"
+		"558"
 		{
 			"system"	"utaunt_graveparty_parent"
 			"id"	"3127"
 			"attach_to_rootbone"	"0"
 			"name"	"Dodemans-dans"
 		}
-		"548"
+		"559"
 		{
 			"system"	"utaunt_spellsplash_parent"
 			"id"	"3128"
 			"attach_to_rootbone"	"0"
 			"name"	"Barstende Brouwsels"
 		}
-		"549"
+		"560"
 		{
 			"system"	"utaunt_cremation_purple_parent"
 			"id"	"3129"
 			"attach_to_rootbone"	"0"
 			"name"	"Behekste Crematie"
 		}
-		"550"
+		"561"
 		{
 			"system"	"utaunt_cremation_black_parent"
 			"id"	"3130"
 			"attach_to_rootbone"	"0"
 			"name"	"Crematie"
 		}
-		"551"
+		"562"
 		{
 			"system"	"utaunt_snowfall_parent"
 			"id"	"3131"
 			"attach_to_rootbone"	"0"
-			"name"	"Snowfall"
+			"name"	"Sneeuwbui"
 		}
-		"552"
+		"563"
 		{
 			"system"	"utaunt_constellations_teamcolor_red"
 			"id"	"3132"
 			"attach_to_rootbone"	"0"
 			"name"	"Cosmische Connectie"
 		}
-		"553"
+		"564"
 		{
 			"system"	"utaunt_constellations_teamcolor_blue"
 			"id"	"3133"
 			"attach_to_rootbone"	"0"
 			"name"	"Cosmische Connectie"
 		}
-		"554"
+		"565"
 		{
 			"system"	"utaunt_constellations_purple_parent"
 			"id"	"3134"
 			"attach_to_rootbone"	"0"
 			"name"	"Duistere Schemering"
 		}
-		"555"
+		"566"
 		{
 			"system"	"utaunt_constellations_pink_parent"
 			"id"	"3135"
 			"attach_to_rootbone"	"0"
 			"name"	"Griezelige Gloed"
 		}
-		"556"
+		"567"
 		{
 			"system"	"utaunt_wispyworks_orangegreen_parent"
 			"id"	"3136"
 			"attach_to_rootbone"	"0"
 			"name"	"Onbaatzuchtige Opschudding"
 		}
-		"557"
+		"568"
 		{
 			"system"	"utaunt_wispyworks_purpleblue_parent"
 			"id"	"3137"
 			"attach_to_rootbone"	"0"
 			"name"	"Verafgelegen Verlangen"
 		}
-		"558"
+		"569"
 		{
 			"system"	"utaunt_wispyworks_yellowpurple_parent"
 			"id"	"3138"
 			"attach_to_rootbone"	"0"
-			"name"	"Glamorous Glance"
+			"name"	"Glamoureuze Glans"
 		}
-		"559"
+		"570"
 		{
 			"system"	"utaunt_innerblizzard_teamcolor_red"
 			"id"	"3139"
 			"attach_to_rootbone"	"0"
 			"name"	"Permafrost-extract"
 		}
-		"560"
+		"571"
 		{
 			"system"	"utaunt_innerblizzard_teamcolor_blue"
 			"id"	"3140"
 			"attach_to_rootbone"	"0"
 			"name"	"Permafrost-extract"
 		}
-		"561"
+		"572"
 		{
 			"system"	"utaunt_innerblizzard_purple_parent"
 			"id"	"3141"
 			"attach_to_rootbone"	"0"
 			"name"	"Poolpret"
 		}
-		"562"
+		"573"
 		{
 			"system"	"utaunt_spotlight_parent"
 			"id"	"3142"
 			"attach_to_rootbone"	"0"
 			"name"	"Winnaarsmentaliteit"
 		}
-		"563"
+		"574"
 		{
 			"system"	"utaunt_pedalfly_teamcolor_red"
 			"id"	"3143"
 			"attach_to_rootbone"	"0"
 			"name"	"Blije Blaadjes"
 		}
-		"564"
+		"575"
 		{
 			"system"	"utaunt_pedalfly_teamcolor_blue"
 			"id"	"3144"
 			"attach_to_rootbone"	"0"
 			"name"	"Blije Blaadjes"
 		}
-		"565"
+		"576"
 		{
 			"system"	"utaunt_dragonfly_teamcolor_red"
 			"id"	"3145"
 			"attach_to_rootbone"	"0"
 			"name"	"Libellenomarming"
 		}
-		"566"
+		"577"
 		{
 			"system"	"utaunt_dragonfly_teamcolor_blue"
 			"id"	"3146"
 			"attach_to_rootbone"	"0"
 			"name"	"Libellenomarming"
 		}
-		"567"
+		"578"
 		{
 			"system"	"utaunt_dragonfly_green_parent"
 			"id"	"3147"
 			"attach_to_rootbone"	"0"
 			"name"	"Libellennatuur"
 		}
-		"568"
+		"579"
 		{
 			"system"	"utaunt_dragonfly_purple_parent"
 			"id"	"3148"
 			"attach_to_rootbone"	"0"
 			"name"	"Libellenschemer"
 		}
-		"569"
+		"580"
 		{
 			"system"	"utaunt_demigodery_teamcolor_red"
 			"id"	"3149"
 			"attach_to_rootbone"	"0"
 			"name"	"Elektrocutie"
 		}
-		"570"
+		"581"
 		{
 			"system"	"utaunt_demigodery_teamcolor_blue"
 			"id"	"3150"
 			"attach_to_rootbone"	"0"
 			"name"	"Elektrocutie"
 		}
-		"571"
+		"582"
 		{
 			"system"	"utaunt_signalflares_teamcolor_red"
 			"id"	"3151"
 			"attach_to_rootbone"	"0"
 			"name"	"Noodsignaal"
 		}
-		"572"
+		"583"
 		{
 			"system"	"utaunt_signalflares_teamcolor_blue"
 			"id"	"3152"
 			"attach_to_rootbone"	"0"
 			"name"	"Noodsignaal"
 		}
-		"573"
+		"584"
 		{
 			"system"	"utaunt_signalflares_green_parent"
 			"id"	"3153"
 			"attach_to_rootbone"	"0"
 			"name"	"Vreugdevuur"
 		}
-		"574"
+		"585"
 		{
 			"system"	"utaunt_celebrationtime_teamcolor_red"
 			"id"	"3154"
 			"attach_to_rootbone"	"0"
 			"name"	"Fiesta Royale"
 		}
-		"575"
+		"586"
 		{
 			"system"	"utaunt_celebrationtime_teamcolor_blue"
 			"id"	"3155"
 			"attach_to_rootbone"	"0"
 			"name"	"Fiesta Royale"
 		}
-		"576"
+		"587"
 		{
 			"system"	"utaunt_celebrationtime_yellow_parent"
 			"id"	"3156"
 			"attach_to_rootbone"	"0"
 			"name"	"Fantastisch Feest"
 		}
-		"577"
+		"588"
 		{
 			"system"	"utaunt_god_lava_teamcolor_red"
 			"id"	"3157"
 			"attach_to_rootbone"	"0"
 			"name"	"Elementair"
 		}
-		"578"
+		"589"
 		{
 			"system"	"utaunt_god_lava_teamcolor_blue"
 			"id"	"3158"
 			"attach_to_rootbone"	"0"
 			"name"	"Elementair"
 		}
-		"579"
+		"590"
 		{
 			"system"	"utaunt_god_gold_parent"
 			"id"	"3159"
 			"attach_to_rootbone"	"0"
 			"name"	"Goddelijk"
 		}
-		"580"
+		"591"
 		{
 			"system"	"utaunt_aestheticlogo_teamcolor_red"
 			"id"	"3160"
 			"attach_to_rootbone"	"0"
 			"name"	"Teammoed"
 		}
-		"581"
+		"592"
 		{
 			"system"	"utaunt_aestheticlogo_teamcolor_blue"
 			"id"	"3161"
 			"attach_to_rootbone"	"0"
 			"name"	"Teammoed"
 		}
-		"582"
+		"593"
 		{
 			"system"	"utaunt_aestheticlogo_orange_parent"
 			"id"	"3162"
 			"attach_to_rootbone"	"0"
 			"name"	"Legendarisch Logo"
 		}
-		"583"
+		"594"
 		{
 			"system"	"utaunt_desert_wind_parent"
 			"id"	"3163"
 			"attach_to_rootbone"	"0"
 			"name"	"Woestijnwind"
 		}
-		"584"
+		"595"
 		{
 			"system"	"utaunt_desert_monsoon_parent"
 			"id"	"3164"
 			"attach_to_rootbone"	"0"
 			"name"	"Moessonseizoen"
 		}
-		"585"
+		"596"
 		{
 			"system"	"utaunt_treasure_teamcolor_red"
 			"id"	"3165"
 			"attach_to_rootbone"	"0"
 			"name"	"Overvloedige Rijkdommen"
 		}
-		"586"
+		"597"
 		{
 			"system"	"utaunt_treasure_teamcolor_blue"
 			"id"	"3166"
 			"attach_to_rootbone"	"0"
 			"name"	"Overvloedige Rijkdommen"
 		}
-		"587"
+		"598"
 		{
 			"system"	"utaunt_hearttreasure_parent"
 			"id"	"3167"
 			"attach_to_rootbone"	"0"
 			"name"	"Liefhebber van Luxe"
 		}
-		"588"
+		"599"
 		{
 			"system"	"utaunt_wiggletube_teamcolor_red"
 			"id"	"3168"
 			"attach_to_rootbone"	"0"
 			"name"	"Amoureus"
 		}
-		"589"
+		"600"
 		{
 			"system"	"utaunt_wiggletube_teamcolor_blue"
 			"id"	"3169"
 			"attach_to_rootbone"	"0"
 			"name"	"Amoureus"
 		}
-		"590"
+		"601"
 		{
 			"system"	"utaunt_wiggletube_coffee_parent"
 			"id"	"3170"
 			"attach_to_rootbone"	"0"
 			"name"	"Elektrum"
 		}
-		"591"
+		"602"
 		{
 			"system"	"utaunt_flowerrain_teamcolor_red"
 			"id"	"3171"
 			"attach_to_rootbone"	"0"
 			"name"	"Sakurazegen"
 		}
-		"592"
+		"603"
 		{
 			"system"	"utaunt_flowerrain_teamcolor_blue"
 			"id"	"3172"
 			"attach_to_rootbone"	"0"
 			"name"	"Sakurazegen"
 		}
-		"593"
+		"604"
 		{
 			"system"	"utaunt_flowerrain_purple_parent"
 			"id"	"3173"
 			"attach_to_rootbone"	"0"
 			"name"	"Vechtende Viooltjes"
 		}
-		"594"
+		"605"
 		{
 			"system"	"utaunt_poweraura_teamcolor_red"
 			"id"	"3174"
 			"attach_to_rootbone"	"0"
 			"name"	"Stroomstoot"
 		}
-		"595"
+		"606"
 		{
 			"system"	"utaunt_poweraura_teamcolor_blue"
 			"id"	"3175"
 			"attach_to_rootbone"	"0"
 			"name"	"Stroomstoot"
 		}
-		"596"
+		"607"
 		{
 			"system"	"utaunt_poweraura_green_parent"
 			"id"	"3176"
 			"attach_to_rootbone"	"0"
 			"name"	"Magistraal Moment"
 		}
-		"597"
+		"608"
 		{
 			"system"	"utaunt_poweraura_purple_parent"
 			"id"	"3177"
 			"attach_to_rootbone"	"0"
 			"name"	"Opladende Katalysator"
 		}
-		"598"
+		"609"
 		{
 			"system"	"utaunt_poweraura_yellow_parent"
 			"id"	"3178"
 			"attach_to_rootbone"	"0"
 			"name"	"Versterkende Aura"
 		}
-		"599"
+		"610"
 		{
 			"system"	"utaunt_mysticfusion_parent"
 			"id"	"3179"
 			"attach_to_rootbone"	"0"
 			"name"	"Mystieke Fusie"
 		}
-		"600"
+		"611"
 		{
 			"system"	"utaunt_confetti_gy_parent"
 			"id"	"3180"
 			"attach_to_rootbone"	"0"
 			"name"	"Vervelende Confetti"
 		}
-		"601"
+		"612"
 		{
 			"system"	"utaunt_confetti_pp_parent"
 			"id"	"3181"
 			"attach_to_rootbone"	"0"
 			"name"	"Schattige Confetti"
 		}
-		"602"
+		"613"
 		{
 			"system"	"utaunt_confetti_yp_parent"
 			"id"	"3182"
 			"attach_to_rootbone"	"0"
 			"name"	"Confettifeest"
 		}
-		"603"
+		"614"
 		{
 			"system"	"utaunt_heavyrain_parent"
 			"id"	"3183"
 			"attach_to_rootbone"	"0"
 			"name"	"Gietende Regen"
 		}
-		"604"
+		"615"
 		{
 			"system"	"utaunt_field_parent"
 			"id"	"3184"
 			"attach_to_rootbone"	"0"
 			"name"	"Pompoenentuin"
 		}
-		"605"
+		"616"
 		{
 			"system"	"utaunt_whitesmissmas_parent"
 			"id"	"3185"
 			"attach_to_rootbone"	"0"
 			"name"	"Sneeuwdag"
 		}
-		"606"
+		"617"
 		{
 			"system"	"utaunt_busysnow_teamcolor_red"
 			"id"	"3186"
 			"attach_to_rootbone"	"0"
 			"name"	"Sneeuwstemming"
 		}
-		"607"
+		"618"
 		{
 			"system"	"utaunt_busysnow_teamcolor_blue"
 			"id"	"3187"
 			"attach_to_rootbone"	"0"
 			"name"	"Sneeuwstemming"
 		}
-		"608"
+		"619"
 		{
 			"system"	"utaunt_busysnow_parent_p"
 			"id"	"3188"
 			"attach_to_rootbone"	"0"
 			"name"	"Lavendelsensatie"
 		}
-		"609"
+		"620"
 		{
 			"system"	"utaunt_busysnow_parent_g"
 			"id"	"3189"
 			"attach_to_rootbone"	"0"
 			"name"	"Groen Fenomeen"
 		}
-		"610"
+		"621"
 		{
 			"system"	"utaunt_roses_teamcolor_red"
 			"id"	"3190"
 			"attach_to_rootbone"	"0"
 			"name"	"Bekroond"
 		}
-		"611"
+		"622"
 		{
 			"system"	"utaunt_roses_teamcolor_blue"
 			"id"	"3191"
 			"attach_to_rootbone"	"0"
 			"name"	"Bekroond"
 		}
-		"612"
+		"623"
 		{
 			"system"	"utaunt_roses_gold_parent"
 			"id"	"3192"
 			"attach_to_rootbone"	"0"
 			"name"	"Opera-triomf"
 		}
-		"613"
+		"624"
 		{
 			"system"	"utaunt_tangledlights_parent"
 			"id"	"3193"
 			"attach_to_rootbone"	"0"
 			"name"	"Lichtjes in de War"
 		}
-		"614"
+		"625"
 		{
 			"system"	"utaunt_seamine_teamcolor_red"
 			"id"	"3194"
 			"attach_to_rootbone"	"0"
 			"name"	"Zeemijn"
 		}
-		"615"
+		"626"
 		{
 			"system"	"utaunt_seamine_teamcolor_blue"
 			"id"	"3195"
 			"attach_to_rootbone"	"0"
 			"name"	"Zeemijn"
 		}
-		"616"
+		"627"
 		{
 			"system"	"utaunt_iconicoutline_teamcolor_red"
 			"id"	"3196"
 			"attach_to_rootbone"	"0"
-			"name"	"Iconic Outline"
+			"name"	"Iconisch Contour"
 		}
-		"617"
+		"628"
 		{
 			"system"	"utaunt_iconicoutline_teamcolor_blue"
 			"id"	"3197"
 			"attach_to_rootbone"	"0"
-			"name"	"Iconic Outline"
+			"name"	"Iconisch Contour"
 		}
-		"618"
+		"629"
 		{
 			"system"	"utaunt_iconicoutline_pink_parent"
 			"id"	"3198"
 			"attach_to_rootbone"	"0"
 			"name"	"Subtiel Silhouet"
 		}
-		"619"
+		"630"
 		{
 			"system"	"utaunt_oceanreef_parent"
 			"id"	"3199"
 			"attach_to_rootbone"	"0"
 			"name"	"Oceaanbodem"
 		}
-		"620"
+		"631"
 		{
 			"system"	"utaunt_signalinterference_parent"
 			"id"	"3200"
 			"attach_to_rootbone"	"0"
 			"name"	"Verbroken Verbinding"
 		}
-		"621"
+		"632"
 		{
 			"system"	"utaunt_waterwave_parent"
 			"id"	"3201"
 			"attach_to_rootbone"	"0"
 			"name"	"Zomerse Golven"
 		}
-		"622"
+		"633"
 		{
 			"system"	"utaunt_sharkfin2_parent"
 			"id"	"3202"
 			"attach_to_rootbone"	"0"
 			"name"	"Haaienaanval"
 		}
-		"623"
+		"634"
 		{
 			"system"	"utaunt_phantasam_green_parent"
 			"id"	"3203"
 			"attach_to_rootbone"	"0"
-			"name"	"Hazardous Gas"
+			"name"	"Gevaarlijk Gas"
 		}
-		"624"
+		"635"
 		{
 			"system"	"utaunt_phantasam_grey_parent"
 			"id"	"3204"
 			"attach_to_rootbone"	"0"
-			"name"	"Phantasmal Fog"
+			"name"	"Fantoommist"
 		}
-		"625"
+		"636"
 		{
 			"system"	"utaunt_phantasam_purple_parent"
 			"id"	"3205"
 			"attach_to_rootbone"	"0"
 			"name"	"Haunted Mist"
 		}
-		"626"
+		"637"
 		{
 			"system"	"utaunt_multicurse_teamcolor_red"
 			"id"	"3206"
 			"attach_to_rootbone"	"0"
 			"name"	"Split Malice"
 		}
-		"627"
+		"638"
 		{
 			"system"	"utaunt_multicurse_teamcolor_blue"
 			"id"	"3207"
 			"attach_to_rootbone"	"0"
 			"name"	"Split Malice"
 		}
-		"628"
+		"639"
 		{
 			"system"	"utaunt_voidcrawlers_parent"
 			"id"	"3208"
 			"attach_to_rootbone"	"0"
 			"name"	"Void Crawlers"
 		}
-		"629"
+		"640"
 		{
 			"system"	"utaunt_tarpit_dinos_parent"
 			"id"	"3209"
 			"attach_to_rootbone"	"0"
-			"name"	"Fossil Fueled"
+			"name"	"Fossiele Brandstof"
 		}
-		"630"
+		"641"
 		{
 			"system"	"utaunt_tarpit_people_parent"
 			"id"	"3210"
 			"attach_to_rootbone"	"0"
-			"name"	"Tar Pit"
+			"name"	"Teerput"
 		}
-		"631"
+		"642"
 		{
 			"system"	"utaunt_morbed_teamcolor_red"
 			"id"	"3211"
 			"attach_to_rootbone"	"0"
-			"name"	"Morbidly Beast"
+			"name"	"Morbide Beest"
 		}
-		"632"
+		"643"
 		{
 			"system"	"utaunt_morbed_teamcolor_blue"
 			"id"	"3212"
 			"attach_to_rootbone"	"0"
-			"name"	"Morbidly Beast"
+			"name"	"Morbide Beest"
 		}
-		"633"
+		"644"
 		{
 			"system"	"utaunt_2fort_teamc_teamcolor_red"
 			"id"	"3213"
 			"attach_to_rootbone"	"0"
-			"name"	"Snow Dome"
+			"name"	"Sneeuwkoepel"
 		}
-		"634"
+		"645"
 		{
 			"system"	"utaunt_2fort_teamc_teamcolor_blue"
 			"id"	"3214"
 			"attach_to_rootbone"	"0"
-			"name"	"Snow Dome"
+			"name"	"Sneeuwkoepel"
 		}
-		"635"
+		"646"
 		{
 			"system"	"utaunt_burningdesire_green_parent"
 			"id"	"3215"
 			"attach_to_rootbone"	"0"
-			"name"	"Scorching Sensation"
+			"name"	"Verzengend Gevoel"
 		}
-		"636"
+		"647"
 		{
 			"system"	"utaunt_burningdesire_orange_parent"
 			"id"	"3216"
 			"attach_to_rootbone"	"0"
-			"name"	"Burning Sensation"
+			"name"	"Brandend Gevoel"
 		}
-		"637"
+		"648"
 		{
 			"system"	"utaunt_spacecoated_2colored_parent_pb"
 			"id"	"3217"
 			"attach_to_rootbone"	"0"
-			"name"	"Galactic Dust"
+			"name"	"Galactisch Stof"
 		}
-		"638"
+		"649"
 		{
 			"system"	"utaunt_spacecoated_2colored_parent_pg"
 			"id"	"3218"
 			"attach_to_rootbone"	"0"
-			"name"	"Galactic Cloud"
+			"name"	"Galactische Wolk"
 		}
-		"639"
+		"650"
 		{
 			"system"	"utaunt_aurora25_teamcolor_red"
 			"id"	"3219"
 			"attach_to_rootbone"	"0"
-			"name"	"Aurora Aura"
+			"name"	"Aurora-aura"
 		}
-		"640"
+		"651"
 		{
 			"system"	"utaunt_aurora25_teamcolor_blue"
 			"id"	"3220"
 			"attach_to_rootbone"	"0"
-			"name"	"Aurora Aura"
+			"name"	"Aurora-aura"
 		}
-		"641"
+		"652"
 		{
 			"system"	"utaunt_aurora25_parent_purple"
 			"id"	"3221"
 			"attach_to_rootbone"	"0"
 			"name"	"Noordelijke Nachten"
 		}
-		"642"
+		"653"
 		{
 			"system"	"utaunt_chillingmist_parent"
 			"id"	"3222"
 			"attach_to_rootbone"	"0"
-			"name"	"Chilling Mist"
+			"name"	"IJzige Mist"
 		}
-		"643"
+		"654"
 		{
 			"system"	"utaunt_80smalfunction_parent"
 			"id"	"3223"
 			"attach_to_rootbone"	"0"
 			"name"	"Circuit Break"
 		}
-		"644"
+		"655"
 		{
 			"system"	"utaunt_wheatfield_parent"
 			"id"	"3224"
 			"attach_to_rootbone"	"0"
 			"name"	"Tarweveld"
 		}
-		"645"
+		"656"
 		{
 			"system"	"utaunt_luminousdrift_teamcolor_red"
 			"id"	"3225"
 			"attach_to_rootbone"	"0"
 			"name"	"Verlichte Vloed"
 		}
-		"646"
+		"657"
 		{
 			"system"	"utaunt_luminousdrift_teamcolor_blue"
 			"id"	"3226"
 			"attach_to_rootbone"	"0"
 			"name"	"Verlichte Vloed"
 		}
-		"647"
+		"658"
 		{
 			"system"	"utaunt_luminousdrift_purple_parent"
 			"id"	"3227"
 			"attach_to_rootbone"	"0"
 			"name"	"Verlichte Verandering"
 		}
-		"648"
+		"659"
 		{
 			"system"	"utaunt_dualspotlights_parent"
 			"id"	"3228"
 			"attach_to_rootbone"	"0"
 			"name"	"Spotlights voor Showtime"
 		}
-		"649"
+		"660"
 		{
 			"system"	"utaunt_underwater_parent"
 			"id"	"3229"
 			"attach_to_rootbone"	"0"
 			"name"	"Diepe Duik"
 		}
-		"650"
+		"661"
 		{
 			"system"	"utaunt_electropulse_teamc_teamcolor_red"
 			"id"	"3230"
 			"attach_to_rootbone"	"0"
-			"name"	"Electric Impulse"
+			"name"	"Elektrische Impuls"
 		}
-		"651"
+		"662"
 		{
 			"system"	"utaunt_electropulse_teamc_teamcolor_blue"
 			"id"	"3231"
 			"attach_to_rootbone"	"0"
-			"name"	"Electric Impulse"
+			"name"	"Elektrische Impuls"
 		}
-		"652"
+		"663"
 		{
 			"system"	"utaunt_waste_purple_parent"
 			"id"	"3232"
 			"attach_to_rootbone"	"0"
-			"name"	"Primordial Ooze"
+			"name"	"Oerslijm"
 		}
-		"653"
+		"664"
 		{
 			"system"	"utaunt_waste_green_parent"
 			"id"	"3233"
 			"attach_to_rootbone"	"0"
-			"name"	"Geiger Breaker"
+			"name"	"Geigergas"
 		}
-		"654"
+		"665"
 		{
 			"system"	"utaunt_waste_yellow_parent"
 			"id"	"3234"
 			"attach_to_rootbone"	"0"
-			"name"	"Sulfuric Acid"
+			"name"	"Zwavelzuur"
 		}
-		"655"
+		"666"
 		{
 			"system"	"utaunt_shroud_parent"
 			"id"	"3235"
 			"attach_to_rootbone"	"0"
-			"name"	"Shroud of Darkness"
+			"name"	"Sluier van Duisternis"
 		}
-		"656"
+		"667"
 		{
 			"system"	"utaunt_spiral_teamcolor_red"
 			"id"	"3236"
 			"attach_to_rootbone"	"0"
-			"name"	"Gradient Gale"
+			"name"	"Kolk van Kleur"
 		}
-		"657"
+		"668"
 		{
 			"system"	"utaunt_spiral_teamcolor_blue"
 			"id"	"3237"
 			"attach_to_rootbone"	"0"
-			"name"	"Gradient Gale"
+			"name"	"Kolk van Kleur"
 		}
-		"658"
+		"669"
 		{
 			"system"	"utaunt_spiral_parent_purple"
 			"id"	"3238"
 			"attach_to_rootbone"	"0"
-			"name"	"Amethyst Gale"
+			"name"	"Kolk van Amethist"
 		}
-		"659"
+		"670"
 		{
 			"system"	"utaunt_radioactive_teamcolor_red"
 			"id"	"3239"
 			"attach_to_rootbone"	"0"
-			"name"	"Gamma Rays"
+			"name"	"Gammastralen"
 		}
-		"660"
+		"671"
 		{
 			"system"	"utaunt_radioactive_teamcolor_blue"
 			"id"	"3240"
 			"attach_to_rootbone"	"0"
-			"name"	"Gamma Rays"
+			"name"	"Gammastralen"
 		}
-		"661"
+		"672"
 		{
 			"system"	"utaunt_radioactive_purple_parent"
 			"id"	"3241"
 			"attach_to_rootbone"	"0"
 			"name"	"Meltdown"
 		}
-		"662"
+		"673"
 		{
 			"system"	"utaunt_radioactive_green_parent"
 			"id"	"3242"
 			"attach_to_rootbone"	"0"
-			"name"	"Radioactive"
+			"name"	"Radioactief"
 		}
-		"663"
+		"674"
+		{
+			"system"	"utaunt_spiralcool_green_parent"
+			"id"	"3243"
+			"attach_to_rootbone"	"0"
+			"name"	"Hexed Helix"
+		}
+		"675"
+		{
+			"system"	"utaunt_spiralcool_orange_parent"
+			"id"	"3244"
+			"attach_to_rootbone"	"0"
+			"name"	"Twisting Trance"
+		}
+		"676"
+		{
+			"system"	"utaunt_spiralcool_purple_parent"
+			"id"	"3245"
+			"attach_to_rootbone"	"0"
+			"name"	"Wicked Whirl"
+		}
+		"677"
+		{
+			"system"	"utaunt_frost_whirlwind6_teamcolor_red"
+			"id"	"3246"
+			"attach_to_rootbone"	"0"
+			"name"	"Rivalry Surge"
+		}
+		"678"
+		{
+			"system"	"utaunt_frost_whirlwind6_teamcolor_blue"
+			"id"	"3247"
+			"attach_to_rootbone"	"0"
+			"name"	"Rivalry Surge"
+		}
+		"679"
+		{
+			"system"	"utaunt_frost_whirlwind6_aurora_parent"
+			"id"	"3248"
+			"attach_to_rootbone"	"0"
+			"name"	"Boreal Maelstrom"
+		}
+		"680"
+		{
+			"system"	"utaunt_ornamental_orb_parent"
+			"id"	"3249"
+			"attach_to_rootbone"	"0"
+			"name"	"Ornamental Orb"
+		}
+		"681"
+		{
+			"system"	"utaunt_winterwisp_teamcolor_red"
+			"id"	"3250"
+			"attach_to_rootbone"	"0"
+			"name"	"Splendent Snow Festival"
+		}
+		"682"
+		{
+			"system"	"utaunt_winterwisp_teamcolor_blue"
+			"id"	"3251"
+			"attach_to_rootbone"	"0"
+			"name"	"Splendent Snow Festival"
+		}
+		"683"
+		{
+			"system"	"utaunt_winterwisp_purple_parent"
+			"id"	"3252"
+			"attach_to_rootbone"	"0"
+			"name"	"Alluring Snow Festival"
+		}
+		"684"
+		{
+			"system"	"utaunt_winterwisp_green_parent"
+			"id"	"3253"
+			"attach_to_rootbone"	"0"
+			"name"	"Mystic Snow Festival"
+		}
+		"685"
 		{
 			"system"	"killstreak_eyeglow_4_teamcolor_red"
 			"id"	"22001"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle22001"
 		}
-		"664"
+		"686"
 		{
 			"system"	"killstreak_t1_lvl2"
 			"id"	"22002"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle22002"
 		}
-		"665"
+		"687"
 		{
 			"system"	"killstreak_t2_lvl2"
 			"id"	"22003"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle22003"
 		}
-		"666"
+		"688"
 		{
 			"system"	"killstreak_t3_lvl2"
 			"id"	"22004"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle22004"
 		}
-		"667"
+		"689"
 		{
 			"system"	"killstreak_t4_lvl2"
 			"id"	"22005"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle22005"
 		}
-		"668"
+		"690"
 		{
 			"system"	"killstreak_t5_lvl2"
 			"id"	"22006"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle22006"
 		}
-		"669"
+		"691"
 		{
 			"system"	"killstreak_t6_lvl2"
 			"id"	"22007"
 			"attach_to_rootbone"	"0"
 			"name"	"Attrib_Particle22007"
 		}
-		"670"
+		"692"
 		{
 			"system"	"killstreak_t7_lvl2"
 			"id"	"22008"

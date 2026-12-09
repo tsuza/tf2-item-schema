@@ -1,7 +1,7 @@
 {
 	"result": {
 		"status": 1,
-		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt",
+		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt",
 		"qualities": {
 			"Normal": 0,
 			"rarity1": 1,
@@ -620,7 +620,7 @@
 				"name": "set cloak is movement based",
 				"defindex": 48,
 				"attribute_class": "set_weapon_mode",
-				"description_string": "Cloak Type: Motion Sensitive.\nAlt-Fire: Turn invisible.  Cannot attack while invisible.  Bumping in to enemies will make you slightly visible to enemies.\nCloak drain rate based on movement speed.",
+				"description_string": "Verhullingstype: Bewegingsgevoelig.\nAlt-vuur: Word onzichtbaar. Je kunt niet aanvallen terwijl je onzichtbaar bent. Als je tegen vijanden aan loopt, word je enigszins zichtbaar.\nVerhullingsmeter loopt leeg op basis van bewegingssnelheid.",
 				"description_format": "value_is_additive",
 				"effect_type": "neutral",
 				"hidden": false,
@@ -9729,7 +9729,7 @@
 				"id": 139,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Bijeenkomende Werkelijkheid"
+				"name": "Defragmenterende Werkelijkheid"
 			},
 			{
 				"system": "unusual_polygon_teamcolor_blue",
@@ -9743,14 +9743,14 @@
 				"id": 141,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Uiteenvallende Werkelijkheid"
+				"name": "Fragmenterende Werkelijkheid"
 			},
 			{
 				"system": "unusual_polygon_amber",
 				"id": 142,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Refragmenting Reality"
+				"name": "Refragmenterende Werkelijkheid"
 			},
 			{
 				"system": "unusual_snowfall_blue",
@@ -9862,7 +9862,7 @@
 				"id": 158,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Plum Prankster"
+				"name": "Paarse Plaaggeest"
 			},
 			{
 				"system": "unusual_undead_mayor_balloonicorn",
@@ -9883,7 +9883,7 @@
 				"id": 161,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Vexed Volcanics"
+				"name": "Woedende Waterspuwer"
 			},
 			{
 				"system": "unusual_candy_parent",
@@ -9911,7 +9911,7 @@
 				"id": 165,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Lavender Landfall"
+				"name": "Lavendellawine"
 			},
 			{
 				"system": "unusual_froststorm_yellow_parent",
@@ -9946,14 +9946,14 @@
 				"id": 170,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Blighted Snowstorm"
+				"name": "Verwoestende Sneeuwstorm"
 			},
 			{
 				"system": "unusual_icetornado_white_parent",
 				"id": 171,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Pale Nimbus"
+				"name": "Bleke Nimbus"
 			},
 			{
 				"system": "unusual_genplasmos_parent",
@@ -10009,14 +10009,14 @@
 				"id": 179,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Lucidation"
+				"name": "Elucidatie"
 			},
 			{
 				"system": "unusual_star_parent",
 				"id": 180,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Stunning"
+				"name": "Verbluffend"
 			},
 			{
 				"system": "unusual_magic_stingers_orange_parent",
@@ -10093,7 +10093,7 @@
 				"id": 191,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Severed Serration"
+				"name": "Helse Hoorns"
 			},
 			{
 				"system": "unusual_souls_shades_parent",
@@ -10261,7 +10261,7 @@
 				"id": 215,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Flurry Rush"
+				"name": "Stijgende Sneeuwbal"
 			},
 			{
 				"system": "unusual_spire_firework_teamcolor_red",
@@ -10289,7 +10289,7 @@
 				"id": 219,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Shining Stag"
+				"name": "Gloeiend Gewei"
 			},
 			{
 				"system": "unusual_antlers_purple_parent",
@@ -10352,21 +10352,21 @@
 				"id": 228,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Sprinkled Delights"
+				"name": "Verrukkelijk Strooisel"
 			},
 			{
 				"system": "unusual_liquidmagic_green_parent",
 				"id": 229,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Terrestrial Favor"
+				"name": "Galactische Gunst"
 			},
 			{
 				"system": "unusual_liquidmagic_ocean_parent",
 				"id": 230,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Tropical Thrill"
+				"name": "Tropische Traktatie"
 			},
 			{
 				"system": "unusual_liquidmagic_pink_parent",
@@ -10429,28 +10429,28 @@
 				"id": 239,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Flying Lights"
+				"name": "Wensballonnen"
 			},
 			{
 				"system": "unusual_lanterns_teamcolor_blue",
 				"id": 240,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Flying Lights"
+				"name": "Wensballonnen"
 			},
 			{
 				"system": "unusual_lanterns_green_parent",
 				"id": 241,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Limelight"
+				"name": "Groene Wensballonnen"
 			},
 			{
 				"system": "unusual_lanterns_yellow_parent",
 				"id": 242,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Shining Star"
+				"name": "Stralende Ster"
 			},
 			{
 				"system": "unusual_coldcosmos_parent",
@@ -10464,7 +10464,7 @@
 				"id": 244,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Refracting Fractals"
+				"name": "Spectrale Fractalen"
 			},
 			{
 				"system": "unusual_stardust_teamcolor_red",
@@ -10520,7 +10520,7 @@
 				"id": 252,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Volcanic Eruption"
+				"name": "Vulkaanuitbarsting"
 			},
 			{
 				"system": "unusual_supernova_parent",
@@ -10604,7 +10604,7 @@
 				"id": 264,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Cursed Forever!"
+				"name": "Voor Altijd Vervloekt!"
 			},
 			{
 				"system": "unusual_moths_parent",
@@ -10688,7 +10688,7 @@
 				"id": 276,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Dazzling Constellations"
+				"name": "Schitterende Sterrenbeelden"
 			},
 			{
 				"system": "unusual_blood_snow_parent",
@@ -10779,7 +10779,7 @@
 				"id": 289,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Treasure Trove"
+				"name": "Jackpot"
 			},
 			{
 				"system": "unusual_buble_parent",
@@ -10800,7 +10800,7 @@
 				"id": 292,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Mountain Halo"
+				"name": "Wolkenkrans"
 			},
 			{
 				"system": "unusual_risingstar_green_parent",
@@ -10821,14 +10821,14 @@
 				"id": 295,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Sapped"
+				"name": "Gesaboteerd"
 			},
 			{
 				"system": "unusual_sapper_teamcolor_blue",
 				"id": 296,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Sapped"
+				"name": "Gesaboteerd"
 			},
 			{
 				"system": "unusual_devilish_teamcolor_red",
@@ -10884,7 +10884,7 @@
 				"id": 304,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "The Bone Zone"
+				"name": "Schrikwekkende Schedels"
 			},
 			{
 				"system": "unusual_spiderweb_parent",
@@ -10905,35 +10905,35 @@
 				"id": 307,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Otherworldly Weather"
+				"name": "Bovennatuurlijk Weer"
 			},
 			{
 				"system": "unusual_deepsmoke_parent_o",
 				"id": 308,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Nightmarish Storm"
+				"name": "Nachtmerriestorm"
 			},
 			{
 				"system": "unusual_icearrow_teamcolor_red",
 				"id": 309,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Icestruck"
+				"name": "IJspijl"
 			},
 			{
 				"system": "unusual_icearrow_teamcolor_blue",
 				"id": 310,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Icestruck"
+				"name": "IJspijl"
 			},
 			{
 				"system": "unusual_goldarrow_parent",
 				"id": 311,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Goldstruck"
+				"name": "Gouden Pijl"
 			},
 			{
 				"system": "unusual_aestheticsigns_teamcolor_red",
@@ -10954,7 +10954,7 @@
 				"id": 314,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Radiant Legacy"
+				"name": "Roemrijke Reputatie"
 			},
 			{
 				"system": "unusual_frosty_flavours_teamcolor_red",
@@ -10975,7 +10975,7 @@
 				"id": 317,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Mint Frost"
+				"name": "Muntijs"
 			},
 			{
 				"system": "unusual_northstar_teamcolor_red",
@@ -11185,7 +11185,7 @@
 				"id": 348,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Psycho-Delic"
+				"name": "Psycho-delisch"
 			},
 			{
 				"system": "unusual_butterfly_parent",
@@ -11199,7 +11199,7 @@
 				"id": 350,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Spectral Fire"
+				"name": "Spookachtig Vuur"
 			},
 			{
 				"system": "unusual_galactic_fire_parent",
@@ -11563,28 +11563,28 @@
 				"id": 402,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Winter Whiteout"
+				"name": "Zware Sneeuwval"
 			},
 			{
 				"system": "unusual_growing_flake_parent_purple",
 				"id": 403,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Midnight Frostfall"
+				"name": "Nachtelijke Sneeuwval"
 			},
 			{
 				"system": "unusual_growing_flake_parent_twilight",
 				"id": 404,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Twilight Snowfall"
+				"name": "Sneeuwval in de Schemering"
 			},
 			{
 				"system": "unusual_cryogenic_parent",
 				"id": 405,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Cryogenic"
+				"name": "Cryogeen"
 			},
 			{
 				"system": "coin_spin",
@@ -11695,35 +11695,35 @@
 				"id": 421,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Fable Feathers"
+				"name": "Fabelachtige Veertjes"
 			},
 			{
 				"system": "unusual_fablefeathers_teamcolor_blue",
 				"id": 422,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Fable Feathers"
+				"name": "Fabelachtige Veertjes"
 			},
 			{
 				"system": "unusual_fablefeathers_purple_parent",
 				"id": 423,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Fable Quills"
+				"name": "Fabelachtige Verenpracht"
 			},
 			{
 				"system": "unusual_boiltoil_purple_parent",
 				"id": 424,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Grudge n' Drudge"
+				"name": "Doodshoofden en Droefenis"
 			},
 			{
 				"system": "unusual_boiltoil_green_parent",
 				"id": 425,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Boil n' Toil"
+				"name": "Bellen en Beulen"
 			},
 			{
 				"system": "unusual_scaredsouls_purple_parent",
@@ -11745,6 +11745,83 @@
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
 				"name": "Gepijnigde Ziel"
+			},
+			{
+				"system": "unusual_celestialdial_teamcolor_red",
+				"id": 429,
+				"attach_to_rootbone": true,
+				"attachment": "unusual",
+				"name": "Celestial Aegis"
+			},
+			{
+				"system": "unusual_celestialdial_teamcolor_blue",
+				"id": 430,
+				"attach_to_rootbone": true,
+				"attachment": "unusual",
+				"name": "Celestial Aegis"
+			},
+			{
+				"system": "unusual_celestialdial_purple_parent",
+				"id": 431,
+				"attach_to_rootbone": true,
+				"attachment": "unusual",
+				"name": "Celestial Dial"
+			},
+			{
+				"system": "unusual_celestialdial_green_parent",
+				"id": 432,
+				"attach_to_rootbone": true,
+				"attachment": "unusual",
+				"name": "Celestial Gyre"
+			},
+			{
+				"system": "unusual_companygift_teamcolor_red",
+				"id": 433,
+				"attach_to_rootbone": true,
+				"attachment": "unusual",
+				"name": "Company Gift"
+			},
+			{
+				"system": "unusual_companygift_teamcolor_blue",
+				"id": 434,
+				"attach_to_rootbone": true,
+				"attachment": "unusual",
+				"name": "Company Gift"
+			},
+			{
+				"system": "unusual_fimbulwinter_teamcolor_red",
+				"id": 435,
+				"attach_to_rootbone": true,
+				"attachment": "unusual",
+				"name": "Fimbulwinter"
+			},
+			{
+				"system": "unusual_fimbulwinter_teamcolor_blue",
+				"id": 436,
+				"attach_to_rootbone": true,
+				"attachment": "unusual",
+				"name": "Fimbulwinter"
+			},
+			{
+				"system": "unusual_gildedsnowflakes_teamcolor_red",
+				"id": 437,
+				"attach_to_rootbone": true,
+				"attachment": "unusual",
+				"name": "Gilded Snowflakes"
+			},
+			{
+				"system": "unusual_gildedsnowflakes_teamcolor_blue",
+				"id": 438,
+				"attach_to_rootbone": true,
+				"attachment": "unusual",
+				"name": "Gilded Snowflakes"
+			},
+			{
+				"system": "unusual_gildedsnowflakes_parent_white",
+				"id": 439,
+				"attach_to_rootbone": true,
+				"attachment": "unusual",
+				"name": "Blessed Snowflakes"
 			},
 			{
 				"system": "weapon_unusual_hot",
@@ -11976,7 +12053,7 @@
 				"system": "utaunt_electric_mist_parent",
 				"id": 3026,
 				"attach_to_rootbone": false,
-				"name": "Static Mist"
+				"name": "Statische Nevel"
 			},
 			{
 				"system": "utaunt_electricity_cloud_parent_WP",
@@ -12186,7 +12263,7 @@
 				"system": "utaunt_tarotcard_orange_parent",
 				"id": 3063,
 				"attach_to_rootbone": false,
-				"name": "Hollow Flourish"
+				"name": "Open Kaart"
 			},
 			{
 				"system": "utaunt_tarotcard_purple_parent",
@@ -12210,7 +12287,7 @@
 				"system": "utaunt_elebound_yellow_parent",
 				"id": 3067,
 				"attach_to_rootbone": false,
-				"name": "Galvanic Defiance"
+				"name": "Stormachtige Stroomstoot"
 			},
 			{
 				"system": "utaunt_wispy_parent_g",
@@ -12276,7 +12353,7 @@
 				"system": "utaunt_treespiral_purple_parent",
 				"id": 3078,
 				"attach_to_rootbone": false,
-				"name": "Pristine Pine"
+				"name": "Droomachtige Den"
 			},
 			{
 				"system": "utaunt_treespiral_teamcolor_red",
@@ -12378,13 +12455,13 @@
 				"system": "utaunt_runeprison_teamcolor_red",
 				"id": 3095,
 				"attach_to_rootbone": false,
-				"name": "Runic Imprisonment"
+				"name": "Runengevangenis"
 			},
 			{
 				"system": "utaunt_runeprison_teamcolor_blue",
 				"id": 3096,
 				"attach_to_rootbone": false,
-				"name": "Runic Imprisonment"
+				"name": "Runengevangenis"
 			},
 			{
 				"system": "utaunt_prismatichaze_parent",
@@ -12444,7 +12521,7 @@
 				"system": "utaunt_storm_parent_k",
 				"id": 3106,
 				"attach_to_rootbone": false,
-				"name": "Thunderous Rage"
+				"name": "Donderende Woede"
 			},
 			{
 				"system": "utaunt_storm_parent_o",
@@ -12468,19 +12545,19 @@
 				"system": "utaunt_glow_spirit_parent_cr",
 				"id": 3110,
 				"attach_to_rootbone": false,
-				"name": "Twirling Spirits"
+				"name": "Wervelende Geesten"
 			},
 			{
 				"system": "utaunt_glow_spirit_parent_og",
 				"id": 3111,
 				"attach_to_rootbone": false,
-				"name": "Squash n' Twist"
+				"name": "Kronkelende Kalebaslichten"
 			},
 			{
 				"system": "utaunt_glow_spirit_parent_pp",
 				"id": 3112,
 				"attach_to_rootbone": false,
-				"name": "Midnight Sparklers"
+				"name": "Middernachtsterretjes"
 			},
 			{
 				"system": "utaunt_snowflakesaura_parent",
@@ -12528,7 +12605,7 @@
 				"system": "utaunt_fish_parent",
 				"id": 3120,
 				"attach_to_rootbone": false,
-				"name": "Floppin' Frenzy"
+				"name": "Vissenfestijn"
 			},
 			{
 				"system": "utaunt_rainbow_teamcolor_red",
@@ -12552,7 +12629,7 @@
 				"system": "utaunt_krakenmouth_green_parent",
 				"id": 3124,
 				"attach_to_rootbone": false,
-				"name": "Deep-Sea Devourer"
+				"name": "Diepzeeverslinder"
 			},
 			{
 				"system": "utaunt_krakenmouth_purple_parent",
@@ -12594,7 +12671,7 @@
 				"system": "utaunt_snowfall_parent",
 				"id": 3131,
 				"attach_to_rootbone": false,
-				"name": "Snowfall"
+				"name": "Sneeuwbui"
 			},
 			{
 				"system": "utaunt_constellations_teamcolor_red",
@@ -12636,7 +12713,7 @@
 				"system": "utaunt_wispyworks_yellowpurple_parent",
 				"id": 3138,
 				"attach_to_rootbone": false,
-				"name": "Glamorous Glance"
+				"name": "Glamoureuze Glans"
 			},
 			{
 				"system": "utaunt_innerblizzard_teamcolor_red",
@@ -12984,13 +13061,13 @@
 				"system": "utaunt_iconicoutline_teamcolor_red",
 				"id": 3196,
 				"attach_to_rootbone": false,
-				"name": "Iconic Outline"
+				"name": "Iconisch Contour"
 			},
 			{
 				"system": "utaunt_iconicoutline_teamcolor_blue",
 				"id": 3197,
 				"attach_to_rootbone": false,
-				"name": "Iconic Outline"
+				"name": "Iconisch Contour"
 			},
 			{
 				"system": "utaunt_iconicoutline_pink_parent",
@@ -13026,13 +13103,13 @@
 				"system": "utaunt_phantasam_green_parent",
 				"id": 3203,
 				"attach_to_rootbone": false,
-				"name": "Hazardous Gas"
+				"name": "Gevaarlijk Gas"
 			},
 			{
 				"system": "utaunt_phantasam_grey_parent",
 				"id": 3204,
 				"attach_to_rootbone": false,
-				"name": "Phantasmal Fog"
+				"name": "Fantoommist"
 			},
 			{
 				"system": "utaunt_phantasam_purple_parent",
@@ -13062,73 +13139,73 @@
 				"system": "utaunt_tarpit_dinos_parent",
 				"id": 3209,
 				"attach_to_rootbone": false,
-				"name": "Fossil Fueled"
+				"name": "Fossiele Brandstof"
 			},
 			{
 				"system": "utaunt_tarpit_people_parent",
 				"id": 3210,
 				"attach_to_rootbone": false,
-				"name": "Tar Pit"
+				"name": "Teerput"
 			},
 			{
 				"system": "utaunt_morbed_teamcolor_red",
 				"id": 3211,
 				"attach_to_rootbone": false,
-				"name": "Morbidly Beast"
+				"name": "Morbide Beest"
 			},
 			{
 				"system": "utaunt_morbed_teamcolor_blue",
 				"id": 3212,
 				"attach_to_rootbone": false,
-				"name": "Morbidly Beast"
+				"name": "Morbide Beest"
 			},
 			{
 				"system": "utaunt_2fort_teamc_teamcolor_red",
 				"id": 3213,
 				"attach_to_rootbone": false,
-				"name": "Snow Dome"
+				"name": "Sneeuwkoepel"
 			},
 			{
 				"system": "utaunt_2fort_teamc_teamcolor_blue",
 				"id": 3214,
 				"attach_to_rootbone": false,
-				"name": "Snow Dome"
+				"name": "Sneeuwkoepel"
 			},
 			{
 				"system": "utaunt_burningdesire_green_parent",
 				"id": 3215,
 				"attach_to_rootbone": false,
-				"name": "Scorching Sensation"
+				"name": "Verzengend Gevoel"
 			},
 			{
 				"system": "utaunt_burningdesire_orange_parent",
 				"id": 3216,
 				"attach_to_rootbone": false,
-				"name": "Burning Sensation"
+				"name": "Brandend Gevoel"
 			},
 			{
 				"system": "utaunt_spacecoated_2colored_parent_pb",
 				"id": 3217,
 				"attach_to_rootbone": false,
-				"name": "Galactic Dust"
+				"name": "Galactisch Stof"
 			},
 			{
 				"system": "utaunt_spacecoated_2colored_parent_pg",
 				"id": 3218,
 				"attach_to_rootbone": false,
-				"name": "Galactic Cloud"
+				"name": "Galactische Wolk"
 			},
 			{
 				"system": "utaunt_aurora25_teamcolor_red",
 				"id": 3219,
 				"attach_to_rootbone": false,
-				"name": "Aurora Aura"
+				"name": "Aurora-aura"
 			},
 			{
 				"system": "utaunt_aurora25_teamcolor_blue",
 				"id": 3220,
 				"attach_to_rootbone": false,
-				"name": "Aurora Aura"
+				"name": "Aurora-aura"
 			},
 			{
 				"system": "utaunt_aurora25_parent_purple",
@@ -13140,7 +13217,7 @@
 				"system": "utaunt_chillingmist_parent",
 				"id": 3222,
 				"attach_to_rootbone": false,
-				"name": "Chilling Mist"
+				"name": "IJzige Mist"
 			},
 			{
 				"system": "utaunt_80smalfunction_parent",
@@ -13188,67 +13265,67 @@
 				"system": "utaunt_electropulse_teamc_teamcolor_red",
 				"id": 3230,
 				"attach_to_rootbone": false,
-				"name": "Electric Impulse"
+				"name": "Elektrische Impuls"
 			},
 			{
 				"system": "utaunt_electropulse_teamc_teamcolor_blue",
 				"id": 3231,
 				"attach_to_rootbone": false,
-				"name": "Electric Impulse"
+				"name": "Elektrische Impuls"
 			},
 			{
 				"system": "utaunt_waste_purple_parent",
 				"id": 3232,
 				"attach_to_rootbone": false,
-				"name": "Primordial Ooze"
+				"name": "Oerslijm"
 			},
 			{
 				"system": "utaunt_waste_green_parent",
 				"id": 3233,
 				"attach_to_rootbone": false,
-				"name": "Geiger Breaker"
+				"name": "Geigergas"
 			},
 			{
 				"system": "utaunt_waste_yellow_parent",
 				"id": 3234,
 				"attach_to_rootbone": false,
-				"name": "Sulfuric Acid"
+				"name": "Zwavelzuur"
 			},
 			{
 				"system": "utaunt_shroud_parent",
 				"id": 3235,
 				"attach_to_rootbone": false,
-				"name": "Shroud of Darkness"
+				"name": "Sluier van Duisternis"
 			},
 			{
 				"system": "utaunt_spiral_teamcolor_red",
 				"id": 3236,
 				"attach_to_rootbone": false,
-				"name": "Gradient Gale"
+				"name": "Kolk van Kleur"
 			},
 			{
 				"system": "utaunt_spiral_teamcolor_blue",
 				"id": 3237,
 				"attach_to_rootbone": false,
-				"name": "Gradient Gale"
+				"name": "Kolk van Kleur"
 			},
 			{
 				"system": "utaunt_spiral_parent_purple",
 				"id": 3238,
 				"attach_to_rootbone": false,
-				"name": "Amethyst Gale"
+				"name": "Kolk van Amethist"
 			},
 			{
 				"system": "utaunt_radioactive_teamcolor_red",
 				"id": 3239,
 				"attach_to_rootbone": false,
-				"name": "Gamma Rays"
+				"name": "Gammastralen"
 			},
 			{
 				"system": "utaunt_radioactive_teamcolor_blue",
 				"id": 3240,
 				"attach_to_rootbone": false,
-				"name": "Gamma Rays"
+				"name": "Gammastralen"
 			},
 			{
 				"system": "utaunt_radioactive_purple_parent",
@@ -13260,7 +13337,73 @@
 				"system": "utaunt_radioactive_green_parent",
 				"id": 3242,
 				"attach_to_rootbone": false,
-				"name": "Radioactive"
+				"name": "Radioactief"
+			},
+			{
+				"system": "utaunt_spiralcool_green_parent",
+				"id": 3243,
+				"attach_to_rootbone": false,
+				"name": "Hexed Helix"
+			},
+			{
+				"system": "utaunt_spiralcool_orange_parent",
+				"id": 3244,
+				"attach_to_rootbone": false,
+				"name": "Twisting Trance"
+			},
+			{
+				"system": "utaunt_spiralcool_purple_parent",
+				"id": 3245,
+				"attach_to_rootbone": false,
+				"name": "Wicked Whirl"
+			},
+			{
+				"system": "utaunt_frost_whirlwind6_teamcolor_red",
+				"id": 3246,
+				"attach_to_rootbone": false,
+				"name": "Rivalry Surge"
+			},
+			{
+				"system": "utaunt_frost_whirlwind6_teamcolor_blue",
+				"id": 3247,
+				"attach_to_rootbone": false,
+				"name": "Rivalry Surge"
+			},
+			{
+				"system": "utaunt_frost_whirlwind6_aurora_parent",
+				"id": 3248,
+				"attach_to_rootbone": false,
+				"name": "Boreal Maelstrom"
+			},
+			{
+				"system": "utaunt_ornamental_orb_parent",
+				"id": 3249,
+				"attach_to_rootbone": false,
+				"name": "Ornamental Orb"
+			},
+			{
+				"system": "utaunt_winterwisp_teamcolor_red",
+				"id": 3250,
+				"attach_to_rootbone": false,
+				"name": "Splendent Snow Festival"
+			},
+			{
+				"system": "utaunt_winterwisp_teamcolor_blue",
+				"id": 3251,
+				"attach_to_rootbone": false,
+				"name": "Splendent Snow Festival"
+			},
+			{
+				"system": "utaunt_winterwisp_purple_parent",
+				"id": 3252,
+				"attach_to_rootbone": false,
+				"name": "Alluring Snow Festival"
+			},
+			{
+				"system": "utaunt_winterwisp_green_parent",
+				"id": 3253,
+				"attach_to_rootbone": false,
+				"name": "Mystic Snow Festival"
 			},
 			{
 				"system": "killstreak_eyeglow_4_teamcolor_red",

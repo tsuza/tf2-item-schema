@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -2866,7 +2866,7 @@
 			<name>Respectless Rubber Glove</name>
 			<defindex>102</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>장갑</item_type_name>
 			<item_name>무례한 고무 장갑</item_name>
 			<item_description>불에 활활 타는 적이 당신을 얼마나 존중하는지는 그리 중요한 문제가 아니겠죠.</item_description>
 			<proper_name>false</proper_name>
@@ -2914,7 +2914,7 @@
 			<name>Camera Beard</name>
 			<defindex>103</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>수염</item_type_name>
+			<item_type_name>카메라</item_type_name>
 			<item_name>카메라 턱수염</item_name>
 			<item_description>제가 턱수염으로 이 일급 기밀 문서를 읽어도 괜찮으시죠?</item_description>
 			<proper_name>false</proper_name>
@@ -2962,7 +2962,7 @@
 			<name>Otolaryngologist&apos;s Mirror</name>
 			<defindex>104</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>반사경</item_type_name>
 			<item_name>이비인후과 의사의 거울</item_name>
 			<item_description>이것의 독일어는 저희도 어떻게 발음하는지 모르겠습니다.</item_description>
 			<proper_name>false</proper_name>
@@ -4986,7 +4986,7 @@
 			<name>Engineer Welding Mask</name>
 			<defindex>148</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>가면</item_type_name>
+			<item_type_name>방패</item_type_name>
 			<item_name>용접용 안면 보호구</item_name>
 			<item_description>자외선이 아무 해도 입히지 못하고 눈알에서 튕겨져 나갈 테니, 태양 따위는 불꽃 광선으로 무시해버리세요.</item_description>
 			<proper_name>false</proper_name>
@@ -5480,6 +5480,11 @@
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -5590,6 +5595,11 @@
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -6071,7 +6081,7 @@
 			<name>Scout Whoopee Cap</name>
 			<defindex>174</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>왕관</item_type_name>
 			<item_name>후피 모자</item_name>
 			<item_description>감각 있는 젊은이들 사이에서 최고로 유행하는 모자라는 걸 모르다니 당신은 바보임이 틀림없군요.</item_description>
 			<proper_name>false</proper_name>
@@ -6167,7 +6177,7 @@
 			<name>Medic Goggles</name>
 			<defindex>177</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>안경</item_type_name>
+			<item_type_name>고글</item_type_name>
 			<item_name>제트 고글</item_name>
 			<item_description>쓸모 없음</item_description>
 			<proper_name>false</proper_name>
@@ -6214,7 +6224,7 @@
 			<name>Engineer Earmuffs</name>
 			<defindex>178</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>헤드폰</item_type_name>
 			<item_name>안전과 평화</item_name>
 			<item_description>주변에서 총소리와 비명이 정신없이 들려 올 땐, 가속도 벡터 구간에서의 신체 회전 운동에 가해지는 총 외부 회전력을 계산하기가 어렵습니다. &apos;안전과 평화&apos;가 자아내는 고요함 속에서 더욱 뛰어나면서도 안전한 기계를 제작하세요!</item_description>
 			<proper_name>false</proper_name>
@@ -8975,7 +8985,7 @@ Mann Co.에서 최근 출시한 제품으로,
 			<name>Old Guadalajara</name>
 			<defindex>247</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>솜브레로</item_type_name>
 			<item_name>옛 과달라하라</item_name>
 			<item_description>어떤 상황에서도 멋을 더해줍니다.</item_description>
 			<proper_name>false</proper_name>
@@ -9541,7 +9551,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Polycount Pin</name>
 			<defindex>262</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>휘장</item_type_name>
+			<item_type_name>커뮤니티 훈장</item_type_name>
 			<item_name>Polycount 장식핀</item_name>
 			<item_description>Polycount 대회 참가자들에게 수여되었습니다.</item_description>
 			<proper_name>false</proper_name>
@@ -9857,7 +9867,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Scout</name>
 			<defindex>268</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>가면</item_type_name>
 			<item_name>스카웃 가면</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9898,7 +9908,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Sniper</name>
 			<defindex>269</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>가면</item_type_name>
 			<item_name>스나이퍼 가면</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9939,7 +9949,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Soldier</name>
 			<defindex>270</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>가면</item_type_name>
 			<item_name>솔저 가면</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9980,7 +9990,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Demoman</name>
 			<defindex>271</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>가면</item_type_name>
 			<item_name>데모맨 가면</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10021,7 +10031,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Medic</name>
 			<defindex>272</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>가면</item_type_name>
 			<item_name>메딕 가면</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10062,7 +10072,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Heavy</name>
 			<defindex>273</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>가면</item_type_name>
 			<item_name>헤비 가면</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10103,7 +10113,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Spy</name>
 			<defindex>274</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>가면</item_type_name>
 			<item_name>스파이 가면</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10144,7 +10154,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Engineer</name>
 			<defindex>275</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>가면</item_type_name>
 			<item_name>엔지니어 가면</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10185,7 +10195,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Pyro</name>
 			<defindex>276</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>가면</item_type_name>
 			<item_name>파이로 가면</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10226,7 +10236,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Saxton Hale</name>
 			<defindex>277</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>가면</item_type_name>
 			<item_name>색스턴 헤일 가면</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10781,7 +10791,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Horrific Headsplitter</name>
 			<defindex>291</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>두통</item_type_name>
 			<item_name>끔찍한 머리 절골개</item_name>
 			<item_description>이런 모자를 쓰려면 열린 마음을 가지는 것이 중요하겠죠.</item_description>
 			<proper_name>false</proper_name>
@@ -10826,7 +10836,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Poker Visor</name>
 			<defindex>292</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>바이저</item_type_name>
 			<item_name>딜러의 햇빛 가리개</item_name>
 			<item_description>사샤한테 허세는 안통해.</item_description>
 			<proper_name>false</proper_name>
@@ -10896,6 +10906,11 @@ http://wiki.teamfortress.com/</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -11120,7 +11135,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Camera Helm</name>
 			<defindex>302</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>머리장식</item_type_name>
+			<item_type_name>카메라</item_type_name>
 			<item_name>최전방 종군 특파원</item_name>
 			<item_description>극본, 연출, 감독, 주연까지 하는 나는야 만능 엔터테이너</item_description>
 			<proper_name>false</proper_name>
@@ -11321,7 +11336,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Scotch Bonnet</name>
 			<defindex>306</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>머리장식</item_type_name>
+			<item_type_name>머리 보호구</item_type_name>
 			<item_name>스코치 보닛</item_name>
 			<item_description>저 바보들한테 찔려 시력을 잃기 싫으면 이걸 당장 써!</item_description>
 			<proper_name>false</proper_name>
@@ -11964,7 +11979,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Prancer&apos;s Pride</name>
 			<defindex>318</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>사슴뿔</item_type_name>
 			<item_name>프랜서의 자존심</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12773,7 +12788,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>KF Pyro Tie</name>
 			<defindex>336</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>넥타이</item_type_name>
 			<item_name>투자 전문가의 넥타이</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12907,7 +12922,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Exquisite Rack</name>
 			<defindex>339</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>장식 아이템</item_type_name>
+			<item_type_name>사슴뿔</item_type_name>
 			<item_name>쌔끈한 뿔</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13044,7 +13059,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Prince Tavish&apos;s Crown</name>
 			<defindex>342</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>왕관</item_type_name>
 			<item_name>태비시 왕자의 왕관</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -14710,7 +14725,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Reggaelator</name>
 			<defindex>390</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>머리칼</item_type_name>
 			<item_name>레게레이터</item_name>
 			<item_description>모든 사소한 일들은 다 잘될 겁니다.</item_description>
 			<proper_name>false</proper_name>
@@ -15619,7 +15634,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Benefactor&apos;s Kanmuri</name>
 			<defindex>409</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>왕관</item_type_name>
 			<item_name>은인의 사제모</item_name>
 			<item_description>일본 재난 구호 지원</item_description>
 			<proper_name>false</proper_name>
@@ -15665,7 +15680,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Mangnanimous Monarch</name>
 			<defindex>410</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>왕관</item_type_name>
 			<item_name>관대한 군주</item_name>
 			<item_description>일본 재난 구호 지원</item_description>
 			<proper_name>false</proper_name>
@@ -16861,7 +16876,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Lord Cockswain&apos;s Pith Helmet</name>
 			<defindex>439</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>머리장식</item_type_name>
+			<item_type_name>머리 보호구</item_type_name>
 			<item_name>콕스웨인 경의 방서모</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -18156,7 +18171,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Scout MtG Hat</name>
 			<defindex>468</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>안경</item_type_name>
+			<item_type_name>고글</item_type_name>
 			<item_name>플레인스워커 보안경</item_name>
 			<item_description>이제 맵을 발에 불이 나도록 뛰어다녀도 눈에 벌레가 끼는 일은 없습니다.</item_description>
 			<proper_name>true</proper_name>
@@ -20132,8 +20147,8 @@ http://wiki.teamfortress.com/</item_description>
 			<image_inventory>backpack/player/items/soldier/ro_helmet</image_inventory>
 			<min_ilevel>10</min_ilevel>
 			<max_ilevel>10</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.77decfd553bf7f92b6dee93659d74d05746bf50d.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.3cd35448abe2f1cd575ee4dcede76d2998a19fae.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.16819575fb33093467434cbf0df5a04c9775b59b.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.55d8ebcc2dd316618b5e4af0bec3a6b531b1bea3.png</image_url_large>
 			<drop_type>drop</drop_type>
 			<craft_class>hat</craft_class>
 			<craft_material_type>hat</craft_material_type>
@@ -20370,7 +20385,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Belltower Spec Ops</name>
 			<defindex>521</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>발라클라바</item_type_name>
 			<item_name>나노발라클라바</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -20848,7 +20863,7 @@ Gamescom 2011</item_description>
 			<name>Sniper&apos;s Snipin&apos; Glass</name>
 			<defindex>534</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>안경</item_type_name>
 			<item_name>저격수의 저격용 안경</item_name>
 			<item_description>DOTA 2 국제 챔피언쉽
 Gamescom 2011</item_description>
@@ -21276,7 +21291,7 @@ Gamescom 2011</item_description>
 			<name>Hair of the Dog</name>
 			<defindex>543</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>머리칼</item_type_name>
 			<item_name>개같은 머리털</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21328,7 +21343,7 @@ Gamescom 2011</item_description>
 			<name>Scottish Snarl</name>
 			<defindex>544</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>가면</item_type_name>
 			<item_name>스코틀랜드의 이빨</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21380,7 +21395,7 @@ Gamescom 2011</item_description>
 			<name>Pickled Paws</name>
 			<defindex>545</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>신발</item_type_name>
 			<item_name>술에 절은 뒷발</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21484,7 +21499,7 @@ Gamescom 2011</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>판초</item_type_name>
 			<item_name>바앙크!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21536,7 +21551,7 @@ Gamescom 2011</item_description>
 			<name>Futankhamun</name>
 			<defindex>548</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>신발</item_type_name>
 			<item_name>푸탕카멘</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21588,7 +21603,7 @@ Gamescom 2011</item_description>
 			<name>Blazing Bull</name>
 			<defindex>549</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>뿔</item_type_name>
 			<item_name>맹렬한 황소</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21640,7 +21655,7 @@ Gamescom 2011</item_description>
 			<name>Fallen Angel</name>
 			<defindex>550</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>날개</item_type_name>
 			<item_name>타락한 천사</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21744,7 +21759,7 @@ Gamescom 2011</item_description>
 			<name>Einstein</name>
 			<defindex>552</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>머리칼</item_type_name>
 			<item_name>아인슈타인</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21796,7 +21811,7 @@ Gamescom 2011</item_description>
 			<name>Dr. Gogglestache</name>
 			<defindex>553</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>고글</item_type_name>
 			<item_name>보안경 콧수염 박사</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21848,7 +21863,7 @@ Gamescom 2011</item_description>
 			<name>Emerald Jarate</name>
 			<defindex>554</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>배낭</item_type_name>
 			<item_name>에메랄드빛 병수도</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22004,7 +22019,7 @@ Gamescom 2011</item_description>
 			<name>Shoestring Budget</name>
 			<defindex>557</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>신발</item_type_name>
 			<item_name>저예산 신발</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22108,7 +22123,7 @@ Gamescom 2011</item_description>
 			<name>Griffin&apos;s Gog</name>
 			<defindex>559</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>고글</item_type_name>
 			<item_name>그리핀의 고글</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22316,7 +22331,7 @@ Gamescom 2011</item_description>
 			<name>Steel-Toed Stompers</name>
 			<defindex>563</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>신발</item_type_name>
 			<item_name>철굽 신발</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22420,7 +22435,7 @@ Gamescom 2011</item_description>
 			<name>Silver Bullets</name>
 			<defindex>565</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>장식용 탄환</item_type_name>
 			<item_name>은제 탄환</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22576,7 +22591,7 @@ Gamescom 2011</item_description>
 			<name>Frontier Flyboy</name>
 			<defindex>568</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>날개</item_type_name>
 			<item_name>개척지의 플라이보이</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22628,7 +22643,7 @@ Gamescom 2011</item_description>
 			<name>Legend of Bugfoot</name>
 			<defindex>569</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>신발</item_type_name>
 			<item_name>버그풋의 전설</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -23642,7 +23657,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Hairpiece</name>
 			<defindex>590</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>수염</item_type_name>
+			<item_type_name>머리칼</item_type_name>
 			<item_name>괴짜의 가발</item_name>
 			<item_description>수학적 능력을 길러 주는 이 가발은 영적 감각을 향상시키도록 만들어졌으며, 온화한 여가의 신사나 죽도록 패 주고 싶을 만큼 하찮은 평민이 써도 효과를 발휘합니다.</item_description>
 			<proper_name>true</proper_name>
@@ -23702,7 +23717,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Goggles</name>
 			<defindex>591</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>안경</item_type_name>
+			<item_type_name>고글</item_type_name>
 			<item_name>괴짜의 보안경</item_name>
 			<item_description>처방제를 주입하는 이 보안경은 총구에 반사되는 빛에서 눈을 보호하려고 만들어진 것으로, 복시와 사시, 조기 시력 감퇴, 그리고 다른 종류의 구조적 결함을 교정합니다.</item_description>
 			<proper_name>true</proper_name>
@@ -24891,7 +24906,7 @@ Gamescom 2011</item_description>
 			<name>The Hot Dogger</name>
 			<defindex>614</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>돼지고기 가공품</item_type_name>
 			<item_name>핫도그 뻥쟁이</item_name>
 			<item_description>핫 도그 생산공장에서 끔찍한 폭발이 있었습니다! 그게 당신이 사람들에게 말할 수 있는 것이고, 당신이 핫도그의 전문가인것처럼 보이기 때문에 그들은 믿습니다.</item_description>
 			<proper_name>true</proper_name>
@@ -25488,7 +25503,7 @@ Gamescom 2011</item_description>
 			<name>The Flamboyant Flamenco</name>
 			<defindex>627</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>솜브레로</item_type_name>
 			<item_name>화려한 플라멩코</item_name>
 			<item_description>적들이 죽은 자의 날을 즐길 수 있도록 이 모자를 쓰고 그들을 죽이세요.</item_description>
 			<proper_name>true</proper_name>
@@ -26064,7 +26079,7 @@ Gamescom 2011</item_description>
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>셔츠</item_type_name>
+			<item_type_name>Bow Tie</item_type_name>
 			<item_name>닥터 후아</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -26312,7 +26327,7 @@ Gamescom 2011</item_description>
 			<name>The Head Warmer</name>
 			<defindex>644</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>후드</item_type_name>
 			<item_name>머리 방한구</item_name>
 			<item_description>이 소각로의 단열재는 여러분의 머리를 완벽하게 섭씨 40도로 유지시켜주면서 뇌를 천천히 데우고 있는 모자를 쓰는 바람에 생겨나는 환각을 억제해줍니다.</item_description>
 			<proper_name>true</proper_name>
@@ -26457,6 +26472,11 @@ Gamescom 2011</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -26794,7 +26814,7 @@ Gamescom 2011</item_description>
 			<name>The Bootie Time</name>
 			<defindex>653</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>의복</item_type_name>
+			<item_type_name>부츠</item_type_name>
 			<item_name>신발의 대활약</item_name>
 			<item_description>당신은 질주하는 순록입니다! 춤추는 순록입니다! 날뛰는 순록입니다! &apos;여우&apos; 같은 순록입니다! 산타의 썰매는 혼자 알아서 끌어봐요, 이 요염한 사람!</item_description>
 			<proper_name>true</proper_name>
@@ -30818,7 +30838,7 @@ Gamescom 2011</item_description>
 			<name>The Toss-Proof Towel</name>
 			<defindex>757</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>의복</item_type_name>
+			<item_type_name>수건</item_type_name>
 			<item_name>패배 따윈 없다</item_name>
 			<item_description>한눈팔 때 겁쟁이처럼 달아나지 못하도록, 실수라도 이 수건을 던지지 않도록 가까이 두세요.</item_description>
 			<proper_name>true</proper_name>
@@ -30955,7 +30975,7 @@ Gamescom 2011</item_description>
 			<name>The Front Runner</name>
 			<defindex>760</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>머리띠</item_type_name>
 			<item_name>선두주자</item_name>
 			<item_description>이 기념 머리띠는 바람 속에서도 타오르는 촛불 같이 살아간 영웅(이라는, 우리가 섣불리 사용하지 않는 표현을 받아 마땅한 인물)들을 향한 애정의 헌정입니다.</item_description>
 			<proper_name>true</proper_name>
@@ -31667,6 +31687,11 @@ Gamescom 2011</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -32131,7 +32156,7 @@ Gamescom 2011</item_description>
 			<name>The Business Casual</name>
 			<defindex>782</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>셔츠</item_type_name>
+			<item_type_name>정장</item_type_name>
 			<item_name>사업가의 비격식</item_name>
 			<item_description>앞은 편히 입는 사업용 복장이고, 등짝은 더 편하게 입는 사업용 복장 같네요. 그럼 옆구리는 어떨까요? 네엡. 여기도 편히 입는 사업용 복장 같군요. 이 편하게 입는 사업용 복장을 단추로 여미지 않은 정장 상의로 가러버리세요.</item_description>
 			<proper_name>true</proper_name>
@@ -32244,7 +32269,7 @@ Gamescom 2011</item_description>
 			<name>The Idea Tube</name>
 			<defindex>784</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>배낭</item_type_name>
+			<item_type_name>청사진</item_type_name>
 			<item_name>발상의 대롱</item_name>
 			<item_description>이 훌륭한 가죽 원통형 용기는 모든 면에서 수첩보다 낫습니다. 혼자만의 꿍꿍이를 가지고 계십시까? 그럴 땐 그걸 받아 적고, 구겨 넣고, 이 용기에다 쑤셔 넣으세요. 여러분이 필요할 때 저장된 생각을 찾는 것도 매우 쉽습니다. 단순히 용기를 비우시면 여기에 다 있습니다! 이제 이 구긴 걸 펴시면 다시 기억 나실겁니다!</item_description>
 			<proper_name>true</proper_name>
@@ -32293,7 +32318,7 @@ Gamescom 2011</item_description>
 			<name>Robot Chicken Hat</name>
 			<defindex>785</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>장식용 강화장치</item_type_name>
 			<item_name>로봇 치킨 모자</item_name>
 			<item_description>진짜로 닭이 왜 도로를 건넜을까요? 차에 치이고, 미치광이 과학자가 훔쳐가서, 머리에 쓸 수 있는 무서운 사이보그로 만들어지기 위해서죠. 그러니까 앞으로 누가 이걸로 드립치는 걸 당신이 들었을 때, 그 웃기지도 않는 드립을 잘난 척하며 던지는 그놈에게 똑바로 말하세요. 왜냐하면 당신은 진실을 알고 있으니까요.</item_description>
 			<proper_name>false</proper_name>
@@ -33868,7 +33893,7 @@ Gamescom 2011</item_description>
 			<name>The Russian Rocketeer</name>
 			<defindex>820</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>배낭</item_type_name>
+			<item_type_name>연료통</item_type_name>
 			<item_name>러시아인 로켓사수</item_name>
 			<item_description>우주영장류 추진 분야에서 최첨단으로서, 이 추진 장치는 오로지 유인원 대상 실험만을 거쳤습니다! 저희가 이 제품을 가지고 얼마나 소수의 인간 비행 실험을 실시했는지에 대해서는 말로 표현할 수 없을 정도입니다!</item_description>
 			<proper_name>true</proper_name>
@@ -33973,7 +33998,7 @@ Gamescom 2011</item_description>
 			<name>The Pocket Purrer</name>
 			<defindex>823</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>주머니</item_type_name>
+			<item_type_name>호주머니 친구</item_type_name>
 			<item_name>호주머니 야옹이</item_name>
 			<item_description>잘 알려지지 않은 사실: 고양이는 엄청난 엔지니어라 카더라. 나중에 한 마리 보시게 되면 물어보세요. 고양이 어를 모르실 경우를 대비해 예를 들자면, &quot;야옹&quot; 은 &quot;그 캔틸레버는 g-타입 장선형 들보 위로 굽어있어.&quot;라는 뜻입니다. 아마 저런 말 많이 할 겁니다.</item_description>
 			<proper_name>true</proper_name>
@@ -34027,7 +34052,7 @@ Gamescom 2011</item_description>
 			<name>The Koala Compact</name>
 			<defindex>824</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>주머니</item_type_name>
+			<item_type_name>호주머니 친구</item_type_name>
 			<item_name>작은 코알라와의 맹약</item_name>
 			<item_description>여러분의 적들이 이 조그마한 코알라를 보고 공포에 전율하는 모습을 지켜보세요! 그들이 코알라의 작고 소름끼치는 모자에 내지르는 비명을 들어보세요! 그들이 이 코알라가 얼마나 기만적으로 작은지에 불안을 느끼며 심적으로 동요하는지 낌새를 느껴보세요! 경고: 여러분 스스로도 이 공포를 견뎌내지 못할 수 있습니다.</item_description>
 			<proper_name>true</proper_name>
@@ -34187,7 +34212,7 @@ Gamescom 2011</item_description>
 			<name>The Track Terrorizer</name>
 			<defindex>827</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>셔츠</item_type_name>
+			<item_type_name>웃옷</item_type_name>
 			<item_name>경주로의 무법자</item_name>
 			<item_description>고등학교에서 보낸 짧은 시간 동안, 스카웃은 그의 수많은 여자 꼬시기 계획의 일환으로 육상부에 가입했었습니다. 그러나 그는 3일 뒤 모두가 스카웃이 23살이고 학교에 등록도 안 된 놈이라는 사실을 알게 되었을 때 육상부에서 쫓겨났습니다.</item_description>
 			<proper_name>true</proper_name>
@@ -35082,7 +35107,7 @@ Gamescom 2011</item_description>
 			<name>The Tin Pot</name>
 			<defindex>844</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>머리 보호구</item_type_name>
 			<item_name>고철모</item_name>
 			<item_description>이 철모의 장점은 바로 이 철모가 총탄을 막아낼 수 있다는 것이다! (아니, 안 그래!) 잘 보라고, 이건 로봇에 쓰이는 금속으로 만들어져 있지! 총탄은 로봇에 쓰이는 금속을 뜷을 수 없다! (할 수 있거든!) 이 철모를 쓰고 있는 한 네가 다칠 일은 없어. (확실히 다칠 것 같은데.)</item_description>
 			<proper_name>true</proper_name>
@@ -35278,7 +35303,7 @@ Gamescom 2011</item_description>
 			<name>The Tin-1000</name>
 			<defindex>848</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>머리 보호구</item_type_name>
 			<item_name>Tin-1000</item_name>
 			<item_description>여러분이 일을 하려고 할 때면 사람들이 방해를 하나요? 그럴 땐 그냥 이 Tin-1000을 쓴 다음, 여러분의 삭막하고 빨간 로봇 눈으로 그들을 가차없이 째려봐 준 후에, 그들이 공포에 질려 살금살금 뒷걸음질을 치는 걸 구경하세요. 이건 여러분의 인맥을 빠르게 정리하는 아주 훌륭한 방법이라고요!</item_description>
 			<proper_name>true</proper_name>
@@ -35505,7 +35530,7 @@ Gamescom 2011</item_description>
 			<name>Area 451</name>
 			<defindex>854</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>가면</item_type_name>
 			<item_name>451 구역</item_name>
 			<item_description>만약 외계인들이 Badlands를 침략하여 특수한 외계의 힘으로 우리 머리를 죄다 외계인처럼 보이게 만들었다고 가정했을 때 이것은 파이로가 어떻게 생겼을 지 과학적으로 정확하게 묘사한 것입니다. 우리는 나머지 병과들이 쓸 것도 만들려고 했지만 헤비의 모형을 만들고 난 뒤 다른 병과를 만들 수 없을 정도로 울면서 토까지 하며 웃어버리는 바람에 만들지 못했죠.</item_description>
 			<proper_name>false</proper_name>
@@ -35886,6 +35911,11 @@ Gamescom 2011</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -36524,7 +36554,7 @@ Gamescom 2011</item_description>
 			<name>The Foppish Physician</name>
 			<defindex>878</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>의복</item_type_name>
+			<item_type_name>제복</item_type_name>
 			<item_name>멋쟁이 내과의</item_name>
 			<item_description>여러분이 질병 귀신들을 내보내려고 두개골에 구멍을 뚫거나 어떤 수상해 보이는 사지를 자르기도 전에 환자가 혈액 손실로 기절하도록 충분한 수의 거머리들을 붙일 때, 이 말쑥한 옷주름이 있는 셔츠와 외투는 환자들로 하여금 그들이 18세기의 위험하고 정신나간 의료를 위해 적절한 곳으로 왔다는 걸 확신시켜 줄 겁니다.</item_description>
 			<proper_name>true</proper_name>
@@ -36581,7 +36611,7 @@ Gamescom 2011</item_description>
 			<name>The Distinguished Rogue</name>
 			<defindex>879</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>의복</item_type_name>
+			<item_type_name>제복</item_type_name>
 			<item_name>성공한 사기꾼</item_name>
 			<item_description>이 외투는 다른 거 다 빼고 이것만 입고 있어도 세련된 첩보원처럼 보이게 하는, 무척 어려운 일을 가능케 합니다. 다음엔 알몸뚱이에 이 외투만 두르고 축제에 갈 때 여러분을 향한 사람들의 시선을 구경해 보세요. 참 질투 가득한 시선을 느끼실 것입니다. 물론 저기 경찰을 부르고 있는 사람도 포함해서요.</item_description>
 			<proper_name>true</proper_name>
@@ -38244,7 +38274,7 @@ Gamescom 2011</item_description>
 			<name>The Scarecrow</name>
 			<defindex>919</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>역할 의상</item_type_name>
 			<item_name>허수아비</item_name>
 			<item_description>허수아비가 필요한데 짚과 나무가 부족하다고요? 스파이를 잡아다가 입을 꿰메고, 눈 대신에 단추를 박아준 다음 옥수수 밭에 박아놓지 그래요? 스파이도 그걸 싫어하진 않을 겁니다. 누구나 옥수수를 좋아하니까요!</item_description>
 			<proper_name>true</proper_name>
@@ -38336,7 +38366,7 @@ Gamescom 2011</item_description>
 			<name>The Executioner</name>
 			<defindex>921</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>후드</item_type_name>
 			<item_name>사형집행인</item_name>
 			<item_description>사형집행인이 된다는 것은 그저 사람들을 죽이는 것보다 훨씬 더 많은 것을 의미합니다. 때로는 여러분이 그놈들을 고문부터 해야할 때가 있으니까요. 일을 더 재미있게 하라고 조언 하나 해드리죠. 그놈들이 &apos;비밀의 단어&apos;를 내뱉을 때까지 고문을 하는 건 어떨까요? (암시를 주자면 그 비밀의 단어라는 것은 &apos;자유&apos;입니다.)</item_description>
 			<proper_name>true</proper_name>
@@ -38588,7 +38618,7 @@ Gamescom 2011</item_description>
 			<name>The Zipperface</name>
 			<defindex>926</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>상처</item_type_name>
 			<item_name>개폐식 면상</item_name>
 			<item_description>&quot;아빠, 아빠 머리뼈는 어떻게 생겼어요?&quot; &quot;아무래도 그건 내 멍청한 얼굴 때문에 우리 둘 다 평생 모를 것 같구나.&quot; 펑! 지이익! 계폐식 면상! 다시는 당신들의 자녀 앞에서 멍청하게 보이지 마세요!</item_description>
 			<proper_name>true</proper_name>
@@ -38833,7 +38863,7 @@ Gamescom 2011</item_description>
 			<name>The Grand Duchess Fairy Wings</name>
 			<defindex>931</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>날개</item_type_name>
 			<item_name>대공비의 요정 날개</item_name>
 			<item_description>대공비 아나스타샤 니콜라예브나의 삶을 이 역사적이고 수수한 복장으로 기념하세요. 그녀가 30 미터나 되는 젤리사탕 왕좌 위에서 러시아를 통치하는 동안 입은 요정 날개의 모조품을 즐겨보세요.</item_description>
 			<proper_name>true</proper_name>
@@ -38883,7 +38913,7 @@ Gamescom 2011</item_description>
 			<name>The Grand Duchess Tiara</name>
 			<defindex>932</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>왕관</item_type_name>
 			<item_name>대공비의 작은 왕관</item_name>
 			<item_description>대공비 아나스타샤 니콜라예브나의 삶을 이 역사적이고 수수한 복장으로 기념하세요. 그녀가 30 미터나 되는 젤리사탕 왕좌 위에서 러시아를 통치하는 동안 쓰던 작은 왕관의 모조품을 즐겨보세요.</item_description>
 			<proper_name>true</proper_name>
@@ -39127,7 +39157,7 @@ Gamescom 2011</item_description>
 			<name>The Wraith Wrap</name>
 			<defindex>937</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>의복</item_type_name>
+			<item_type_name>후드</item_type_name>
 			<item_name>망령의 덮개</item_name>
 			<item_description>난쟁이들에게서 반지를 훔칠 때 익명성을 유지하기 위한 최고의 장신구입니다.</item_description>
 			<proper_name>true</proper_name>
@@ -39174,7 +39204,7 @@ Gamescom 2011</item_description>
 			<name>The Coffin Kit</name>
 			<defindex>938</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>배낭</item_type_name>
+			<item_type_name>관짝</item_type_name>
 			<item_name>관짝 장비</item_name>
 			<item_description>다른 생존 장비와는 다르게, 이 유용한 최후 처치 상자는 여러분이 살아있는 한 언젠가 죽을 것이기에 만들어졌습니다. 줄만 당기시면 이 소형 관이 커져서 여러분이 죽기 딱 좋은 크기로 변합니다!</item_description>
 			<proper_name>true</proper_name>
@@ -39556,7 +39586,7 @@ Gamescom 2011</item_description>
 			<name>The Siberian Sophisticate</name>
 			<defindex>946</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>셔츠</item_type_name>
+			<item_type_name>정장</item_type_name>
 			<item_name>세련된 시베리아인</item_name>
 			<item_description>셔츠와 넥타이는 적들에게 당신이 사업에 몰두하고 있다는 것을 알려줍니다. 그런데 반팔 조끼는 당신이 커다란 총을 가려주는 정장 웃옷을 찾지 못한 사업가라는 것을 말해줍니다</item_description>
 			<proper_name>true</proper_name>
@@ -40996,7 +41026,7 @@ Gamescom 2011</item_description>
 			<name>Der Wintermantel</name>
 			<defindex>978</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>의복</item_type_name>
+			<item_type_name>외투</item_type_name>
 			<item_name>겨울 외투</item_name>
 			<item_description>본 의상은 안에 모피를 댄 외투와 스웨터로 구성된 것으로, 여타 제품처럼 본 제품을 만드는 동안 적어도 3종의 멸종위기 동물이 절멸되었다는 Mann Co.의 보증서가 포함되어 있습니다. 참고로, 모피는 인조 모피입니다.</item_description>
 			<proper_name>false</proper_name>
@@ -41158,7 +41188,7 @@ Gamescom 2011</item_description>
 			<name>The Cold Killer</name>
 			<defindex>981</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>후드</item_type_name>
 			<item_name>차가운 살인마</item_name>
 			<item_description>그림자로 가정한 흰색, 빨간색, 갈색, 카키색의 혼합물들은 차가운 그림자에 차가운 살인마와 함께 녹을 것입니다.</item_description>
 			<proper_name>true</proper_name>
@@ -41439,7 +41469,7 @@ Gamescom 2011</item_description>
 			<name>The Mutton Mann</name>
 			<defindex>986</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>머리칼</item_type_name>
+			<item_type_name>수염</item_type_name>
 			<item_name>구레나룻만 신사</item_name>
 			<item_description>윤기 흐르고, 안면에 바짝 붙은 긴 구레나룻과 함께 19세기의 완벽한 최첨단 구레나룻 유행을 즐기세요. 여기엔 고기가 없답니다 숙녀 여러분, 대신 늠름한 근육질 남자는 있죠.</item_description>
 			<proper_name>true</proper_name>
@@ -41788,7 +41818,7 @@ Gamescom 2011</item_description>
 			<name>Antlers</name>
 			<defindex>993</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>장식 아이템</item_type_name>
+			<item_type_name>사슴뿔</item_type_name>
 			<item_name>사슴뿔</item_name>
 			<item_description>이 축제일 기간에 적에게 망설일 수 있는 특혜를 주세요. &quot;저게 작고 귀여운 사슴인가, 아니면...&quot; 적이 잠시 멈춰 이런 생각을 할 때, 콰광! 그는 죽었습니다.</item_description>
 			<proper_name>false</proper_name>
@@ -43165,7 +43195,7 @@ Gamescom 2011</item_description>
 			<name>The Pounding Father</name>
 			<defindex>1018</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>머리칼</item_type_name>
 			<item_name>권법 제정자</item_name>
 			<item_description>헤비는 거짓말 안해. 헤비는 미국의 첫 번째 대통령이야. 쬐끄만 애같은 놈들을 죽이는 대통령.</item_description>
 			<proper_name>true</proper_name>
@@ -43791,7 +43821,7 @@ Gamescom 2011</item_description>
 			<name>The Necronomicrown</name>
 			<defindex>1031</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>왕관</item_type_name>
 			<item_name>네크로노미관</item_name>
 			<item_description>다른 일란성 쌍둥이처럼, 당신은 당신 형재자매 목에 난 혹에서 태어나 사악한 머리가 되었고, 마침내 당신 쌍둥이 형재자매를 똑같이 복제된 당신 몸 그 자체에다 쳐넣었죠. 이제 당신은 누가 누구인지 알 수 없게 되었습니다! 이 감정용 악마의 해골바가지를 쓰고 한 번 추리해 보세요.</item_description>
 			<proper_name>true</proper_name>
@@ -44093,7 +44123,7 @@ Gamescom 2011</item_description>
 			<name>The Breather Bag</name>
 			<defindex>1038</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>가면</item_type_name>
 			<item_name>호흡용 봉투</item_name>
 			<item_description>쓰레기 봉투가 발명되고 나서, 인류는 이걸 머리 위에 뒤집어 쓰고 싶어했습니다. 그건 곧 질식해서 죽는 것을 뜻햇죠. 적어도 지금까지는 말입니다! 머리에 비닐 봉투냐? 숨쉴 공기냐? ㈜머리봉투구멍의 천재들 덕분에, 이제 고민하실 필요가 없습니다.</item_description>
 			<proper_name>true</proper_name>
@@ -44190,7 +44220,7 @@ Gamescom 2011</item_description>
 			<name>The Bacteria Blocker</name>
 			<defindex>1040</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>후드</item_type_name>
 			<item_name>세균 차단기</item_name>
 			<item_description>인간의 얼굴은 자연의 쓰레기통입니다. (화장용) 침, (엔진 수리용) 윤활유, (먹을 수 있는) 씹다 만 고기 조각, (왕을 위해 검식한) 독 같은 것들이 보통 볼 수 있는 (여러분의) 얼굴에 뒤범벅되어있죠. 이 세균 차단기로 조금이나마 더러움을 줄여보세요.</item_description>
 			<proper_name>true</proper_name>
@@ -45153,7 +45183,7 @@ Gamescom 2011</item_description>
 			<name>The War on Smissmas Battle Socks</name>
 			<defindex>1074</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>장식용 폭탄</item_type_name>
+			<item_type_name>양말</item_type_name>
 			<item_name>스미스마스 전투용 양말</item_name>
 			<item_description>Steam 2013년도 휴일 할인 배지 제작으로 획득했습니다.</item_description>
 			<proper_name>true</proper_name>
@@ -45205,7 +45235,7 @@ Gamescom 2011</item_description>
 			<name>The Sack Fulla Smissmas</name>
 			<defindex>1075</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>배낭</item_type_name>
+			<item_type_name>양말</item_type_name>
 			<item_name>스미스마스 선물 주머니</item_name>
 			<item_description>Steam 2013년도 휴일 할인 배지 제작으로 획득했습니다.</item_description>
 			<proper_name>true</proper_name>
@@ -46003,6 +46033,11 @@ Gamescom 2011</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -47829,6 +47864,11 @@ TF2 동영상 &apos;Expiration Date&apos;에서 영감을 받아 제작되었습
 				</style>
 			</styles>
 			<attributes>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 				<attribute>
 					<name>display duck leaderboard</name>
 					<class>display_duck_leaderboard</class>

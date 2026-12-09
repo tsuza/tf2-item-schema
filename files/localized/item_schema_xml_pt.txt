@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -2887,7 +2887,7 @@ Eu cravei-te um pontapé tão forte no rabo que ele voltou atrás no tempo e tro
 			<name>Respectless Rubber Glove</name>
 			<defindex>102</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Luva</item_type_name>
 			<item_name>Luva de Borracha Sem Respeito</item_name>
 			<item_description>Nome original inglês: RESPECTLESS RUBBER GLOVE
 
@@ -2937,7 +2937,7 @@ Não importa o quanto as pessoas te respeitam quando elas estão a arder.</item_
 			<name>Camera Beard</name>
 			<defindex>103</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pelos Faciais</item_type_name>
+			<item_type_name>Câmara</item_type_name>
 			<item_name>Barba com Câmara</item_name>
 			<item_description>Nome original inglês: CAMERA BEARD
 
@@ -2987,7 +2987,7 @@ Não te importarias se eu lesse este documento confidencial com a minha barba po
 			<name>Otolaryngologist&apos;s Mirror</name>
 			<defindex>104</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Espelho Frontal</item_type_name>
 			<item_name>Espelho Frontal de Otorrinolaringologista</item_name>
 			<item_description>Nome original inglês: OTOLARYNGOLOGIST&apos;S MIRROR
 
@@ -5044,7 +5044,7 @@ Dizem que a Justiça é cega. O que não dizem é que a Justiça é também invi
 			<name>Engineer Welding Mask</name>
 			<defindex>148</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Máscara</item_type_name>
+			<item_type_name>Escudo</item_type_name>
 			<item_name>Máscara de Soldar</item_name>
 			<item_description>Nome original inglês: HOTROD
 
@@ -5546,6 +5546,11 @@ Disparo alternativo: Lança o item para que outro jogador possa usá-lo (mesmo e
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -5658,6 +5663,11 @@ Um chapéu fabricado profissionalmente em quintas livres de crueldade nas Filipi
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -6141,7 +6151,7 @@ Esta é uma provocação para duas pessoas. Pressiona a tecla de provocação pa
 			<name>Scout Whoopee Cap</name>
 			<defindex>174</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Coroa</item_type_name>
 			<item_name>Coroa dos Crachás</item_name>
 			<item_description>Nome original inglês: WHOOPEE CAP
 
@@ -6241,7 +6251,7 @@ O tipo mais elegante de pelo facial auto-adesivo e resistente ao fogo disponíve
 			<name>Medic Goggles</name>
 			<defindex>177</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Óculos</item_type_name>
+			<item_type_name>Óculos de Proteção</item_type_name>
 			<item_name>Ze Goggles</item_name>
 			<item_description>Não fazem nada!</item_description>
 			<proper_name>false</proper_name>
@@ -6288,7 +6298,7 @@ O tipo mais elegante de pelo facial auto-adesivo e resistente ao fogo disponíve
 			<name>Engineer Earmuffs</name>
 			<defindex>178</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Auscultadores</item_type_name>
 			<item_name>Som e Salvo</item_name>
 			<item_description>Nome original inglês: SAFE&apos;N&apos;SOUND
 
@@ -9058,7 +9068,7 @@ Aumenta o seu nível vencendo mais duelos!</item_description>
 			<name>Old Guadalajara</name>
 			<defindex>247</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Sombrero</item_type_name>
 			<item_name>Velho Guadalajara</item_name>
 			<item_description>Nome original inglês: OLD GUADALAJARA
 
@@ -9638,7 +9648,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Polycount Pin</name>
 			<defindex>262</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Crachá</item_type_name>
+			<item_type_name>Medalha Comunitária</item_type_name>
 			<item_name>Crachá Polycount</item_name>
 			<item_description>Dado a participantes do concurso Polycount.</item_description>
 			<proper_name>false</proper_name>
@@ -9950,7 +9960,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Scout</name>
 			<defindex>268</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara do Scout</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9991,7 +10001,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Sniper</name>
 			<defindex>269</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara do Sniper</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10032,7 +10042,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Soldier</name>
 			<defindex>270</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara do Soldier</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10073,7 +10083,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Demoman</name>
 			<defindex>271</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara do Demoman</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10114,7 +10124,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Medic</name>
 			<defindex>272</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara do Medic</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10155,7 +10165,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Heavy</name>
 			<defindex>273</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara do Heavy</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10196,7 +10206,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Spy</name>
 			<defindex>274</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara do Spy</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10237,7 +10247,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Engineer</name>
 			<defindex>275</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara do Engineer</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10278,7 +10288,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Pyro</name>
 			<defindex>276</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara do Pyro</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10319,7 +10329,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Saxton Hale</name>
 			<defindex>277</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara do Saxton Hale</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10876,7 +10886,7 @@ Exprime o teu ódio eterno pelos vivos.</item_description>
 			<name>Horrific Headsplitter</name>
 			<defindex>291</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Dor de Cabeça</item_type_name>
 			<item_name>Abre-Cabeças Horripilante</item_name>
 			<item_description>Nome original inglês: HORRIFIC HEADSPLITTER
 
@@ -10923,7 +10933,7 @@ Quando se usa um acessório destes é melhor manter uma mente aberta.</item_desc
 			<name>Poker Visor</name>
 			<defindex>292</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Viseira</item_type_name>
 			<item_name>Viseira de Negociante</item_name>
 			<item_description>Nome original inglês: DEALER&apos;S VISOR
 
@@ -10995,6 +11005,11 @@ Não tentes bluffar a Sasha.</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -11221,7 +11236,7 @@ E matar, e partir, e esmagar, e morder. Mas principalmente mutilar.</item_descri
 			<name>Camera Helm</name>
 			<defindex>302</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Câmara</item_type_name>
 			<item_name>Gravador do Campo da Linha da Frente</item_name>
 			<item_description>Eu sou o escritor, o realizador e a estrela.</item_description>
 			<proper_name>false</proper_name>
@@ -11421,7 +11436,7 @@ Esta arma será recarregada automaticamente enquanto não estiver ativa.</item_d
 			<name>Scotch Bonnet</name>
 			<defindex>306</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Capacete</item_type_name>
 			<item_name>Capacete da Escócia</item_name>
 			<item_description>Nome original inglês: SCOTCH BONNET
 
@@ -12066,7 +12081,7 @@ Quem é que precisa de pão?</item_description>
 			<name>Prancer&apos;s Pride</name>
 			<defindex>318</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Hastes</item_type_name>
 			<item_name>Orgulho do Pavoneante</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12881,7 +12896,7 @@ Ganho ao completar 28 objetivos na &apos;Grande Caça ao Tesouro Steam&apos;. Cu
 			<name>KF Pyro Tie</name>
 			<defindex>336</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Gravata</item_type_name>
 			<item_name>Gravata do Investidor</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13015,7 +13030,7 @@ Ganho ao completar 28 objetivos na &apos;Grande Caça ao Tesouro Steam&apos;. Cu
 			<name>Exquisite Rack</name>
 			<defindex>339</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Acessório</item_type_name>
+			<item_type_name>Hastes</item_type_name>
 			<item_name>Par Requintado</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13152,7 +13167,7 @@ Ganho ao completar 28 objetivos na &apos;Grande Caça ao Tesouro Steam&apos;. Cu
 			<name>Prince Tavish&apos;s Crown</name>
 			<defindex>342</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Coroa</item_type_name>
 			<item_name>A Coroa do Príncipe Tavish</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -14849,7 +14864,7 @@ Mantém um olho no teu inimigo e o outro em tudo o resto.</item_description>
 			<name>Reggaelator</name>
 			<defindex>390</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Cabelo</item_type_name>
 			<item_name>Reggaelador</item_name>
 			<item_description>Nome original inglês: REGGAELATOR
 
@@ -15776,7 +15791,7 @@ Podes executar um ataque crítico com a tua arma corpo a corpo após o impacto c
 			<name>Benefactor&apos;s Kanmuri</name>
 			<defindex>409</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Coroa</item_type_name>
 			<item_name>Kanmuri do Benfeitor</item_name>
 			<item_description>A apoiar as vítimas do desastre no Japão</item_description>
 			<proper_name>false</proper_name>
@@ -15822,7 +15837,7 @@ Podes executar um ataque crítico com a tua arma corpo a corpo após o impacto c
 			<name>Mangnanimous Monarch</name>
 			<defindex>410</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Coroa</item_type_name>
 			<item_name>Monarca Magnânimo</item_name>
 			<item_description>A apoiar as vítimas do desastre no Japão</item_description>
 			<proper_name>false</proper_name>
@@ -17030,7 +17045,7 @@ Equipa este item num Compartimento de Provocação. Ativa-o para mostrares às t
 			<name>Lord Cockswain&apos;s Pith Helmet</name>
 			<defindex>439</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Capacete</item_type_name>
 			<item_name>Chapéu de Safari do Lord Cockswain</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -18338,7 +18353,7 @@ Se alguém te perguntar, diz-lhes que as presas te qualificam para trabalho vete
 			<name>Scout MtG Hat</name>
 			<defindex>468</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Óculos</item_type_name>
+			<item_type_name>Óculos de Proteção</item_type_name>
 			<item_name>Os Óculos do Viajante dos Planos</item_name>
 			<item_description>Nome original inglês: THE PLANESWALKER GOGGLES
 
@@ -20326,8 +20341,8 @@ Uma máscara de invencibilidade criada pelos Ancestrais. Não tem funcionado há
 			<image_inventory>backpack/player/items/soldier/ro_helmet</image_inventory>
 			<min_ilevel>10</min_ilevel>
 			<max_ilevel>10</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.77decfd553bf7f92b6dee93659d74d05746bf50d.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.3cd35448abe2f1cd575ee4dcede76d2998a19fae.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.16819575fb33093467434cbf0df5a04c9775b59b.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.55d8ebcc2dd316618b5e4af0bec3a6b531b1bea3.png</image_url_large>
 			<drop_type>drop</drop_type>
 			<craft_class>hat</craft_class>
 			<craft_material_type>hat</craft_material_type>
@@ -20566,7 +20581,7 @@ Um elmo criado para provocar o medo. Porém, os dragões nos quais este elmo foi
 			<name>Belltower Spec Ops</name>
 			<defindex>521</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Balaclava</item_type_name>
 			<item_name>A Nanobalaclava</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21044,7 +21059,7 @@ Gamescom 2011</item_description>
 			<name>Sniper&apos;s Snipin&apos; Glass</name>
 			<defindex>534</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Óculos</item_type_name>
 			<item_name>Tecnóculos do Sniper</item_name>
 			<item_description>Campeonato de DOTA 2 - The International
 Gamescom 2011</item_description>
@@ -21478,7 +21493,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Hair of the Dog</name>
 			<defindex>543</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Cabelo</item_type_name>
 			<item_name>O Pelo do Cão</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21530,7 +21545,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Scottish Snarl</name>
 			<defindex>544</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>O Rosnador Escocês</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21582,7 +21597,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Pickled Paws</name>
 			<defindex>545</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Sapatos</item_type_name>
 			<item_name>As Patas em Conserva</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21686,7 +21701,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Xaile</item_type_name>
 			<item_name>B-Ankh!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21738,7 +21753,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Futankhamun</name>
 			<defindex>548</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Sapatos</item_type_name>
 			<item_name>O Pétancámon</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21790,7 +21805,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Blazing Bull</name>
 			<defindex>549</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Chifres</item_type_name>
 			<item_name>O Touro Flamejante</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21842,7 +21857,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Fallen Angel</name>
 			<defindex>550</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Asas</item_type_name>
 			<item_name>O Anjo Caído</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21946,7 +21961,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Einstein</name>
 			<defindex>552</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Cabelo</item_type_name>
 			<item_name>O Einstein</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21998,7 +22013,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Dr. Gogglestache</name>
 			<defindex>553</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Óculos de Proteção</item_type_name>
 			<item_name>Dr. Bigodóculos</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22050,7 +22065,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Emerald Jarate</name>
 			<defindex>554</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Mochila</item_type_name>
 			<item_name>O Jaraté de Esmeralda</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22206,7 +22221,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Shoestring Budget</name>
 			<defindex>557</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Sapatos</item_type_name>
 			<item_name>O Orçamento A-pé-rtado</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22310,7 +22325,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Griffin&apos;s Gog</name>
 			<defindex>559</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Óculos de Proteção</item_type_name>
 			<item_name>Grandes Óculos do Griffin</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22518,7 +22533,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Steel-Toed Stompers</name>
 			<defindex>563</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Sapatos</item_type_name>
 			<item_name>As Botas de Dedos de Aço</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22622,7 +22637,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Silver Bullets</name>
 			<defindex>565</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Balas Decorativas</item_type_name>
 			<item_name>Balas de Prata</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22778,7 +22793,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Frontier Flyboy</name>
 			<defindex>568</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Asas</item_type_name>
 			<item_name>A Mosca da Fronteira</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22830,7 +22845,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Legend of Bugfoot</name>
 			<defindex>569</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Sapatos</item_type_name>
 			<item_name>A Lenda do Abominável Homem das Patas</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -23852,7 +23867,7 @@ A mais aterrorizante parceria Soviética/Latina desde a Crise dos Mísseis de Cu
 			<name>The Brainiac Hairpiece</name>
 			<defindex>590</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Pelos Faciais</item_type_name>
+			<item_type_name>Cabelo</item_type_name>
 			<item_name>O Penteado do Génio Louco</item_name>
 			<item_description>Nome original inglês: THE BRAINIAC HAIRPIECE
 
@@ -23914,7 +23929,7 @@ Uma peruca melhoradora de cálculos que garante a ascendência dos sentidos de q
 			<name>The Brainiac Goggles</name>
 			<defindex>591</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Óculos</item_type_name>
+			<item_type_name>Óculos de Proteção</item_type_name>
 			<item_name>Os Óculos do Génio Louco</item_name>
 			<item_description>Nome original inglês: THE BRAINIAC GOGGLES
 
@@ -25132,7 +25147,7 @@ As pessoas vão pensar que estás na Marinha. É hilariante, PORQUE NÃO ESTÁS!
 			<name>The Hot Dogger</name>
 			<defindex>614</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Produto Suíno</item_type_name>
 			<item_name>O Hot Dog</item_name>
 			<item_description>Nome original inglês: THE HOT DOGGER
 
@@ -25747,7 +25762,7 @@ Este é o melhor chapéu de todos. Não poderíamos dizê-lo se não fosse verda
 			<name>The Flamboyant Flamenco</name>
 			<defindex>627</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Sombrero</item_type_name>
 			<item_name>O Flamenco Flamejante</item_name>
 			<item_description>Nome original inglês: THE FLAMBOYANT FLAMENCO
 
@@ -26345,7 +26360,7 @@ Esta lâmina mortífera do século XV a sair da manga dá um novo significado à
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Camisola</item_type_name>
+			<item_type_name>Bow Tie</item_type_name>
 			<item_name>Dr. Whoa</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -26597,7 +26612,7 @@ Tais como as granadas do Soldier, estas bolas de vidro brilhantes são puramente
 			<name>The Head Warmer</name>
 			<defindex>644</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Capuz</item_type_name>
 			<item_name>O Aquecedor Craniano</item_name>
 			<item_description>Nome original inglês: THE HEAD WARMER
 
@@ -26748,6 +26763,11 @@ Isso aí no teu bolso é um Spy miniatura, ou estás só contente de me AH QUE D
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -27093,7 +27113,7 @@ Pergunta-me se eu quero ser um dentista mais uma vez, pá, e enfio-te os dentes 
 			<name>The Bootie Time</name>
 			<defindex>653</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Roupa</item_type_name>
+			<item_type_name>Botas</item_type_name>
 			<item_name>As Botinhas Festivas</item_name>
 			<item_description>Nome original inglês: THE BOOTIE TIME
 
@@ -31165,7 +31185,7 @@ Qualquer capacete protege-vos a cabeça quando o estão a usar - mas e quando N�
 			<name>The Toss-Proof Towel</name>
 			<defindex>757</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Roupa</item_type_name>
+			<item_type_name>Toalha</item_type_name>
 			<item_name>A Toalha Que Nunca Desiste</item_name>
 			<item_description>Nome original inglês: THE TOSS-PROOF TOWEL
 
@@ -31308,7 +31328,7 @@ Esta divertida atividade para todas as faixas etárias faz-nos reviver a histór
 			<name>The Front Runner</name>
 			<defindex>760</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Bandolete</item_type_name>
 			<item_name>O Corredor da Linha da Frente</item_name>
 			<item_description>Nome original inglês: THE FRONT RUNNER
 
@@ -32040,6 +32060,11 @@ O Demo guarda o seu tesouro perto de si, amarrado às costas. Tu não vais encon
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -32516,7 +32541,7 @@ Esta mochila vem com umas correias de couro para que todo o teu dinheiro não po
 			<name>The Business Casual</name>
 			<defindex>782</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Camisola</item_type_name>
+			<item_type_name>Fato</item_type_name>
 			<item_name>O Formal Informal</item_name>
 			<item_description>Nome original inglês: THE BUSINESS CASUAL
 
@@ -32633,7 +32658,7 @@ Este capuz impermeável mantém a tua cabeça confortável a temperaturas de 200
 			<name>The Idea Tube</name>
 			<defindex>784</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Mochila</item_type_name>
+			<item_type_name>Plantas</item_type_name>
 			<item_name>O Tubo de Ideias</item_name>
 			<item_description>Nome original inglês: THE IDEA TUBE
 
@@ -32684,7 +32709,7 @@ Este belo cilindro de couro é muito melhor que um diário em todos os aspetos. 
 			<name>Robot Chicken Hat</name>
 			<defindex>785</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Prótese Decorativa</item_type_name>
 			<item_name>Chapéu Robot Chicken</item_name>
 			<item_description>Nome original inglês: ROBOT CHICKEN HAT
 
@@ -34279,7 +34304,7 @@ Tu és o maior por estas bandas; mereces um grande chapéu com uma estrela. O ta
 			<name>The Russian Rocketeer</name>
 			<defindex>820</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Mochila</item_type_name>
+			<item_type_name>Tanque de Combustível</item_type_name>
 			<item_name>O Rocket Russo</item_name>
 			<item_description>Nome original inglês: THE RUSSIAN ROCKETEER
 
@@ -34388,7 +34413,7 @@ O Heavy é um homem intrigante, e qualquer homem intrigante que se preze merece 
 			<name>The Pocket Purrer</name>
 			<defindex>823</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sacola</item_type_name>
+			<item_type_name>Companheiro de Bolso</item_type_name>
 			<item_name>O Bichano de Bolso</item_name>
 			<item_description>Nome original inglês: THE POCKET PURRER
 
@@ -34444,7 +34469,7 @@ Facto pouco conhecido: os gatos são engenheiros fantásticos. Quando vires um, 
 			<name>The Koala Compact</name>
 			<defindex>824</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sacola</item_type_name>
+			<item_type_name>Companheiro de Bolso</item_type_name>
 			<item_name>O Coala Compacto</item_name>
 			<item_description>Nome original inglês: THE KOALA COMPACT
 
@@ -34610,7 +34635,7 @@ Um dia, o Medic fez uma experiência: colocou esta máscara, libertou gases inof
 			<name>The Track Terrorizer</name>
 			<defindex>827</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Camisola</item_type_name>
+			<item_type_name>Casaco</item_type_name>
 			<item_name>O Aterrorizador Atlético</item_name>
 			<item_description>Nome original inglês: THE TRACK TERRORIZER
 
@@ -35525,7 +35550,7 @@ A melhor parte de lutar contra um exército de robots é que tu podes juntar as 
 			<name>The Tin Pot</name>
 			<defindex>844</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Capacete</item_type_name>
 			<item_name>O Capacete de Latão</item_name>
 			<item_description>Nome original inglês: TIN POT
 
@@ -35730,7 +35755,7 @@ Sabes que mais, alguns chapéus só precisam de dizer duas coisas.</item_descrip
 			<name>The Tin-1000</name>
 			<defindex>848</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Capacete</item_type_name>
 			<item_name>Tin-1000</item_name>
 			<item_description>As pessoas chateiam-te quando estás a tentar trabalhar? Coloca o Tin-1000 na tua tola, olha fixamente para eles com os teus olhos robóticos vermelhos desprovidos de alma e vê como eles fogem de medo. É uma ótima maneira de diminuir o teu grupo de amigos - rapidamente!</item_description>
 			<proper_name>true</proper_name>
@@ -35961,7 +35986,7 @@ Se lutar contra extraterrestres está nos teus planos, este é o penteado que pr
 			<name>Area 451</name>
 			<defindex>854</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Área 451</item_name>
 			<item_description>Nome original inglês: AREA 451
 
@@ -36356,6 +36381,11 @@ Ao contrário de asas de verdade, estas não te ajudam nada a voar, nem têm Pau
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -37014,7 +37044,7 @@ Este chapéu é perfeito para aqueles que gostam de se esconder nas sombras e de
 			<name>The Foppish Physician</name>
 			<defindex>878</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Roupa</item_type_name>
+			<item_type_name>Uniforme</item_type_name>
 			<item_name>O Médico Adamado</item_name>
 			<item_description>Nome original inglês: FOPPISH PHYSICIAN
 
@@ -37073,7 +37103,7 @@ Quer estejas a trepanar um crânio para deixar os fantasmas da doença sair ou a
 			<name>The Distinguished Rogue</name>
 			<defindex>879</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Roupa</item_type_name>
+			<item_type_name>Uniforme</item_type_name>
 			<item_name>O Trapaceiro Distinto</item_name>
 			<item_description>Nome original inglês: DISTINGUISHED ROGUE
 
@@ -38744,7 +38774,7 @@ Facto científico: o cérebro humano é 70% mais eficaz quando está exposto a o
 			<name>The Scarecrow</name>
 			<defindex>919</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Parte de Fato</item_type_name>
 			<item_name>O Espantalho</item_name>
 			<item_description>Nome original inglês: SCARECROW
 
@@ -38840,7 +38870,7 @@ Durante centenas de anos, as mulheres têm desfrutado de todas as vantagens de s
 			<name>The Executioner</name>
 			<defindex>921</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Capuz</item_type_name>
 			<item_name>O Carrasco</item_name>
 			<item_description>Nome original inglês: EXECUTIONER
 
@@ -39102,7 +39132,7 @@ Compra isto já, antes que o Glenn Danzig saiba da existência destas camisolas 
 			<name>The Zipperface</name>
 			<defindex>926</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Ferimento</item_type_name>
 			<item_name>O Cara-de-Braguilha</item_name>
 			<item_description>Nome original inglês: ZIPPERFACE
 
@@ -39355,7 +39385,7 @@ Celebra a vida da Grã-Duquesa Anastásia Nikolaevna com este conjunto históric
 			<name>The Grand Duchess Fairy Wings</name>
 			<defindex>931</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Asas</item_type_name>
 			<item_name>As Asas de Fada da Grã-Duquesa</item_name>
 			<item_description>Nome original inglês: GRAND DUCHESS FAIRY WINGS
 
@@ -39407,7 +39437,7 @@ Celebra a vida da Grã-Duquesa Anastásia Nikolaevna com este conjunto históric
 			<name>The Grand Duchess Tiara</name>
 			<defindex>932</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Coroa</item_type_name>
 			<item_name>A Tiara da Grã-Duquesa</item_name>
 			<item_description>Nome original inglês: GRAND DUCHESS TIARA
 
@@ -39657,7 +39687,7 @@ Ide dar uma curva, cães: chegou o novo Melhor Amigo do Homem. O teu fantasma de
 			<name>The Wraith Wrap</name>
 			<defindex>937</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Roupa</item_type_name>
+			<item_type_name>Capuz</item_type_name>
 			<item_name>O Envoltório Espectral</item_name>
 			<item_description>Nome original inglês: WRAITH WRAP
 
@@ -39706,7 +39736,7 @@ Ide dar uma curva, cães: chegou o novo Melhor Amigo do Homem. O teu fantasma de
 			<name>The Coffin Kit</name>
 			<defindex>938</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Mochila</item_type_name>
+			<item_type_name>Caixão</item_type_name>
 			<item_name>O Kit de Caixão</item_name>
 			<item_description>Nome original inglês: COFFIN KIT
 
@@ -40098,7 +40128,7 @@ O melhor produto para te fazeres passar por um agente da polícia britânica des
 			<name>The Siberian Sophisticate</name>
 			<defindex>946</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Camisola</item_type_name>
+			<item_type_name>Fato</item_type_name>
 			<item_name>A Sofisticação Siberiana</item_name>
 			<item_description>Nome original inglês: SIBERIAN SOPHISTICATE
 
@@ -41558,7 +41588,7 @@ Engana os teus inimigos, fazendo-os pensar que és o porteiro de um hotel de cla
 			<name>Der Wintermantel</name>
 			<defindex>978</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Roupa</item_type_name>
+			<item_type_name>Casaco</item_type_name>
 			<item_name>Der Wintermantel</item_name>
 			<item_description>Esta combinação de casaco e sweater forrada a pelo vem com a garantia Mann Co. de que, assim como com todos os nossos produtos, pelo menos três espécies em vias de extinção foram extintas durante a produção deste produto. Nota: os pelos são sintéticos.</item_description>
 			<proper_name>false</proper_name>
@@ -41724,7 +41754,7 @@ Estes óculos de esqui extremamente avançados mostram às pessoas que quem os u
 			<name>The Cold Killer</name>
 			<defindex>981</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Capuz</item_type_name>
 			<item_name>O Assassino de Sangue Frio</item_name>
 			<item_description>Nome original inglês: COLD KILLER
 
@@ -42015,7 +42045,7 @@ Celebra a tradição à moda antiga de esmurrar os teus oponentes no gelo sem ra
 			<name>The Mutton Mann</name>
 			<defindex>986</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Cabelo</item_type_name>
+			<item_type_name>Pelos Faciais</item_type_name>
 			<item_name>O Suíça-Mann</item_name>
 			<item_description>Nome original inglês: THE MUTTON MANN
 
@@ -42372,7 +42402,7 @@ Nada diz &quot;Boas Festas&quot; como umas quantas folhas espinhosas e bagas ven
 			<name>Antlers</name>
 			<defindex>993</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Acessório</item_type_name>
+			<item_type_name>Hastes</item_type_name>
 			<item_name>Hastes</item_name>
 			<item_description>Nome original inglês: ANTLERS
 
@@ -43768,7 +43798,7 @@ Chamadas assim em homenagem ao famoso corredor de Badlands que bateu o recorde d
 			<name>The Pounding Father</name>
 			<defindex>1018</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Cabelo</item_type_name>
 			<item_name>O POW Fundador</item_name>
 			<item_description>Nome original inglês: THE POUNDING FATHER
 
@@ -44416,7 +44446,7 @@ Mantém-te incógnito com esta bela máscara e desfruta dos benefícios secretos
 			<name>The Necronomicrown</name>
 			<defindex>1031</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Coroa</item_type_name>
 			<item_name>A Necronomicoroa</item_name>
 			<item_description>Nome original inglês: THE NECRONOMICROWN
 
@@ -44721,7 +44751,7 @@ a até 23 outras pessoas no servidor!</item_description>
 			<name>The Breather Bag</name>
 			<defindex>1038</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>O Saco Respiratório</item_name>
 			<item_description>Nome original inglês: THE BREATHER BAG
 
@@ -44822,7 +44852,7 @@ Chamaram-te LOUCO quando disseste que um capacete com nuvens de esponja e relâm
 			<name>The Bacteria Blocker</name>
 			<defindex>1040</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Chapéu</item_type_name>
+			<item_type_name>Capuz</item_type_name>
 			<item_name>O Bloqueador de Bactérias</item_name>
 			<item_description>Nome original inglês: BACTERIA BLOCKER
 
@@ -45790,7 +45820,7 @@ Item obtido ao fabricar a medalha da Promoção Steam de Fim de Ano 2013.</item_
 			<name>The War on Smissmas Battle Socks</name>
 			<defindex>1074</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bombas Decorativas</item_type_name>
+			<item_type_name>Meias</item_type_name>
 			<item_name>Meias da Guerra Natalícia</item_name>
 			<item_description>Nome original inglês: WAR ON SMISSMAS BATTLE SOCKS
 
@@ -45844,7 +45874,7 @@ Item obtido ao fabricar a medalha da Promoção Steam de Fim de Ano 2013.</item_
 			<name>The Sack Fulla Smissmas</name>
 			<defindex>1075</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Mochila</item_type_name>
+			<item_type_name>Meia</item_type_name>
 			<item_name>Saco Com Prendas P&apos;ra Todos</item_name>
 			<item_description>Nome original inglês: SACK FULLA SMISSMAS
 
@@ -46654,6 +46684,11 @@ Defende-te de carteiristas, ladrões de bolsos e batoteiros que ignoram as regra
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
 				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 			</attributes>
 		</item>
 		<item>
@@ -46860,7 +46895,7 @@ Estadista. Cientista. Inventor. Finge que és tudo isso e muito mais com esta m�
 			<name>The Criminal Cloak</name>
 			<defindex>1094</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Capa</item_type_name>
+			<item_type_name>Manto</item_type_name>
 			<item_name>Capa Criminosa</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -48521,6 +48556,11 @@ Mais potência significa uma maior chance de encontrar patos.</item_description>
 				</style>
 			</styles>
 			<attributes>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 				<attribute>
 					<name>display duck leaderboard</name>
 					<class>display_duck_leaderboard</class>

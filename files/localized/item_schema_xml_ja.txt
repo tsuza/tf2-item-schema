@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -2866,7 +2866,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>Respectless Rubber Glove</name>
 			<defindex>102</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>グローブ</item_type_name>
 			<item_name>どうでもいいゴム手袋</item_name>
 			<item_description>燃えてるときは、他の人に何を言われようが関係ない。</item_description>
 			<proper_name>false</proper_name>
@@ -2914,7 +2914,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>Camera Beard</name>
 			<defindex>103</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>フェイシャルヘア</item_type_name>
+			<item_type_name>カメラ</item_type_name>
 			<item_name>カメラボード</item_name>
 			<item_description>これだけ立派なヒゲをつけてれば、超機密文書を読んでもかまわない...だろ？</item_description>
 			<proper_name>false</proper_name>
@@ -2962,7 +2962,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>Otolaryngologist&apos;s Mirror</name>
 			<defindex>104</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>額帯鏡</item_type_name>
 			<item_name>耳鼻科医のミラー</item_name>
 			<item_description>英語の正式名称は、名付け親も読み方がわからないらしい。</item_description>
 			<proper_name>false</proper_name>
@@ -4987,7 +4987,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>Engineer Welding Mask</name>
 			<defindex>148</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>仮面</item_type_name>
+			<item_type_name>盾</item_type_name>
 			<item_name>ホットロッド</item_name>
 			<item_description>どんなに強い紫外線にも、眼球が傷つけられることはない。太陽も悔しがって歯ぎしりするだろう。</item_description>
 			<proper_name>false</proper_name>
@@ -5480,6 +5480,11 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -5591,6 +5596,11 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -6072,7 +6082,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>Scout Whoopee Cap</name>
 			<defindex>174</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>冠</item_type_name>
 			<item_name>ウーピー キャップ</item_name>
 			<item_description>ナウなヤングのあいだで大ヒット中のこの帽子、知らないのはモグリだぜ。</item_description>
 			<proper_name>false</proper_name>
@@ -6168,7 +6178,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>Medic Goggles</name>
 			<defindex>177</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>眼鏡</item_type_name>
+			<item_type_name>ゴーグル</item_type_name>
 			<item_name>ザ ゴーグル</item_name>
 			<item_description>なし</item_description>
 			<proper_name>false</proper_name>
@@ -6215,7 +6225,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>Engineer Earmuffs</name>
 			<defindex>178</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>ヘッドフォン</item_type_name>
 			<item_name>セーフ アンド サウンド</item_name>
 			<item_description>耳をつんざく銃声と断末魔の叫びの中では、体の回転力と慣性モーメントのベクトルを計算するのは難しいはず。セーフ アンド サウンドを装着して、安全で効果的なマシンを構築しよう！</item_description>
 			<proper_name>false</proper_name>
@@ -8974,7 +8984,7 @@ Mann社 のやる気満々の
 			<name>Old Guadalajara</name>
 			<defindex>247</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>ソンブレロ</item_type_name>
 			<item_name>オールドグアダラハラ</item_name>
 			<item_description>どんな場面でもピリッとスパイスを利かせてくれるナイスな帽子。</item_description>
 			<proper_name>false</proper_name>
@@ -9540,7 +9550,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Polycount Pin</name>
 			<defindex>262</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>バッジ</item_type_name>
+			<item_type_name>コミュニティメダル</item_type_name>
 			<item_name>ポリカウントピン</item_name>
 			<item_description>ポリカウントコンテスト参加者に授与されました。</item_description>
 			<proper_name>false</proper_name>
@@ -9853,7 +9863,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Scout</name>
 			<defindex>268</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>仮面</item_type_name>
 			<item_name>スカウトマスク</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9894,7 +9904,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Sniper</name>
 			<defindex>269</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>仮面</item_type_name>
 			<item_name>スナイパーマスク</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9935,7 +9945,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Soldier</name>
 			<defindex>270</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>仮面</item_type_name>
 			<item_name>ソルジャーマスク</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9976,7 +9986,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Demoman</name>
 			<defindex>271</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>仮面</item_type_name>
 			<item_name>デモマンマスク</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10017,7 +10027,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Medic</name>
 			<defindex>272</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>仮面</item_type_name>
 			<item_name>メディックマスク</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10058,7 +10068,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Heavy</name>
 			<defindex>273</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>仮面</item_type_name>
 			<item_name>ヘビーマスク</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10099,7 +10109,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Spy</name>
 			<defindex>274</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>仮面</item_type_name>
 			<item_name>スパイマスク</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10140,7 +10150,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Engineer</name>
 			<defindex>275</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>仮面</item_type_name>
 			<item_name>エンジニアマスク</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10181,7 +10191,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Pyro</name>
 			<defindex>276</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>仮面</item_type_name>
 			<item_name>パイロマスク</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10222,7 +10232,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Halloween Mask - Saxton Hale</name>
 			<defindex>277</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>仮面</item_type_name>
 			<item_name>サクストン・ヘイルマスク</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10777,7 +10787,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Horrific Headsplitter</name>
 			<defindex>291</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>頭痛</item_type_name>
 			<item_name>Horrific Headsplitter</item_name>
 			<item_description>そういうヘッドギアを着用する際は、先入観を持たないことが一番です。</item_description>
 			<proper_name>false</proper_name>
@@ -10822,7 +10832,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Poker Visor</name>
 			<defindex>292</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>バイザー</item_type_name>
 			<item_name>Dealer&apos;s Visor</item_name>
 			<item_description>Sasha にブラフは通用しない。</item_description>
 			<proper_name>false</proper_name>
@@ -10892,6 +10902,11 @@ http://wiki.teamfortress.com/</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -11116,7 +11131,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Camera Helm</name>
 			<defindex>302</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>ヘッドギア</item_type_name>
+			<item_type_name>カメラ</item_type_name>
 			<item_name>フロントライン・フィールド・レコーダー</item_name>
 			<item_description>私は作家であり、監督であり、スターです。</item_description>
 			<proper_name>false</proper_name>
@@ -11317,7 +11332,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Scotch Bonnet</name>
 			<defindex>306</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>ヘッドギア</item_type_name>
+			<item_type_name>ヘルメット</item_type_name>
 			<item_name>スコットランド人のボンネット</item_name>
 			<item_description>あの忍者に目を奪われてはいけません！</item_description>
 			<proper_name>false</proper_name>
@@ -11961,7 +11976,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Prancer&apos;s Pride</name>
 			<defindex>318</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>鹿の角</item_type_name>
 			<item_name>Prancer&apos;s Pride</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12770,7 +12785,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>KF Pyro Tie</name>
 			<defindex>336</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>ネクタイ</item_type_name>
 			<item_name>ブローカーのネクタイ</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12904,7 +12919,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Exquisite Rack</name>
 			<defindex>339</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>装飾アイテム</item_type_name>
+			<item_type_name>鹿の角</item_type_name>
 			<item_name>Exquisite Rack</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13041,7 +13056,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Prince Tavish&apos;s Crown</name>
 			<defindex>342</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>冠</item_type_name>
 			<item_name>Prince Tavish&apos;s Crown</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -14705,7 +14720,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Reggaelator</name>
 			<defindex>390</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>髪型</item_type_name>
 			<item_name>レゲエレーター</item_name>
 			<item_description>きっと大丈夫。</item_description>
 			<proper_name>false</proper_name>
@@ -15614,7 +15629,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Benefactor&apos;s Kanmuri</name>
 			<defindex>409</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>冠</item_type_name>
 			<item_name>恩人の冠</item_name>
 			<item_description>日本の災害復旧を支援します</item_description>
 			<proper_name>false</proper_name>
@@ -15660,7 +15675,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Mangnanimous Monarch</name>
 			<defindex>410</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>冠</item_type_name>
 			<item_name>太っ腹の帝王</item_name>
 			<item_description>日本の災害復旧を支援します</item_description>
 			<proper_name>false</proper_name>
@@ -16856,7 +16871,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Lord Cockswain&apos;s Pith Helmet</name>
 			<defindex>439</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>ヘッドギア</item_type_name>
+			<item_type_name>ヘルメット</item_type_name>
 			<item_name>ロード・コックスウェインのピスヘルメット</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -18150,7 +18165,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Scout MtG Hat</name>
 			<defindex>468</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>眼鏡</item_type_name>
+			<item_type_name>ゴーグル</item_type_name>
 			<item_name>プレインズウォーカーゴーグル</item_name>
 			<item_description>マップを駆け抜けるとき、これでもう目に虫が入らない。</item_description>
 			<proper_name>true</proper_name>
@@ -20126,8 +20141,8 @@ http://wiki.teamfortress.com/</item_description>
 			<image_inventory>backpack/player/items/soldier/ro_helmet</image_inventory>
 			<min_ilevel>10</min_ilevel>
 			<max_ilevel>10</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.77decfd553bf7f92b6dee93659d74d05746bf50d.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.3cd35448abe2f1cd575ee4dcede76d2998a19fae.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.16819575fb33093467434cbf0df5a04c9775b59b.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.55d8ebcc2dd316618b5e4af0bec3a6b531b1bea3.png</image_url_large>
 			<drop_type>drop</drop_type>
 			<craft_class>hat</craft_class>
 			<craft_material_type>hat</craft_material_type>
@@ -20364,7 +20379,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Belltower Spec Ops</name>
 			<defindex>521</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>バラクラバ</item_type_name>
 			<item_name>ナノバラクラバ</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -20842,7 +20857,7 @@ Gamescom 2011</item_description>
 			<name>Sniper&apos;s Snipin&apos; Glass</name>
 			<defindex>534</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>眼鏡</item_type_name>
 			<item_name>スナイパーズ・スナイピン・グラス</item_name>
 			<item_description>DOTA 2 International Championship
 Gamescom 2011</item_description>
@@ -21270,7 +21285,7 @@ Gamescom 2011</item_description>
 			<name>Hair of the Dog</name>
 			<defindex>543</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>髪型</item_type_name>
 			<item_name>ヘア・オブ・ザ・ドッグ</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21322,7 +21337,7 @@ Gamescom 2011</item_description>
 			<name>Scottish Snarl</name>
 			<defindex>544</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>仮面</item_type_name>
 			<item_name>スコティッシュスナール</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21374,7 +21389,7 @@ Gamescom 2011</item_description>
 			<name>Pickled Paws</name>
 			<defindex>545</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>靴</item_type_name>
 			<item_name>ピクルスポー</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21478,7 +21493,7 @@ Gamescom 2011</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>ショール</item_type_name>
 			<item_name>B-アンカー！</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21530,7 +21545,7 @@ Gamescom 2011</item_description>
 			<name>Futankhamun</name>
 			<defindex>548</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>靴</item_type_name>
 			<item_name>フタンカーメン</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21582,7 +21597,7 @@ Gamescom 2011</item_description>
 			<name>Blazing Bull</name>
 			<defindex>549</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>角</item_type_name>
 			<item_name>Blazing Bull</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21634,7 +21649,7 @@ Gamescom 2011</item_description>
 			<name>Fallen Angel</name>
 			<defindex>550</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>翼</item_type_name>
 			<item_name>Fallen Angel</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21738,7 +21753,7 @@ Gamescom 2011</item_description>
 			<name>Einstein</name>
 			<defindex>552</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>髪型</item_type_name>
 			<item_name>アインシュタイン</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21790,7 +21805,7 @@ Gamescom 2011</item_description>
 			<name>Dr. Gogglestache</name>
 			<defindex>553</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>ゴーグル</item_type_name>
 			<item_name>ゴーグルスタッシュ博士</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21842,7 +21857,7 @@ Gamescom 2011</item_description>
 			<name>Emerald Jarate</name>
 			<defindex>554</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>バックパック</item_type_name>
 			<item_name>エメラルドジャラテ</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21998,7 +22013,7 @@ Gamescom 2011</item_description>
 			<name>Shoestring Budget</name>
 			<defindex>557</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>靴</item_type_name>
 			<item_name>シューストリングバジェット</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22102,7 +22117,7 @@ Gamescom 2011</item_description>
 			<name>Griffin&apos;s Gog</name>
 			<defindex>559</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>ゴーグル</item_type_name>
 			<item_name>グリフィンズゴッグ</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22310,7 +22325,7 @@ Gamescom 2011</item_description>
 			<name>Steel-Toed Stompers</name>
 			<defindex>563</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>靴</item_type_name>
 			<item_name>スチールトゥストンパー</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22414,7 +22429,7 @@ Gamescom 2011</item_description>
 			<name>Silver Bullets</name>
 			<defindex>565</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>装飾弾薬ベルト</item_type_name>
 			<item_name>シルバーブレット</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22570,7 +22585,7 @@ Gamescom 2011</item_description>
 			<name>Frontier Flyboy</name>
 			<defindex>568</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>翼</item_type_name>
 			<item_name>フロンティアフライボーイ</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22622,7 +22637,7 @@ Gamescom 2011</item_description>
 			<name>Legend of Bugfoot</name>
 			<defindex>569</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>靴</item_type_name>
 			<item_name>レジェンド・オブ・バグフット</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -23634,7 +23649,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Hairpiece</name>
 			<defindex>590</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>フェイシャルヘア</item_type_name>
+			<item_type_name>髪型</item_type_name>
 			<item_name>ブレイニアックヘアピース</item_name>
 			<item_description>数学的思考を高め、身に着ける者の感覚を鋭くすることを目指すカツラ。それが、優雅な紳士であろうと、殴られても文句の言えないような卑しき農夫であろうと、関係ありません。</item_description>
 			<proper_name>true</proper_name>
@@ -23694,7 +23709,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Goggles</name>
 			<defindex>591</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>眼鏡</item_type_name>
+			<item_type_name>ゴーグル</item_type_name>
 			<item_name>ブレイニアックゴーグル</item_name>
 			<item_description>銃身の反射から目を守ると同時に、複視、斜視、「神経性視力障がい」、若年性老眼など、さまざまな視覚の構造的欠陥を矯正する処方箋付きの射撃用ゴーグルです。</item_description>
 			<proper_name>true</proper_name>
@@ -24882,7 +24897,7 @@ Gamescom 2011</item_description>
 			<name>The Hot Dogger</name>
 			<defindex>614</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>豚肉商品</item_type_name>
 			<item_name>ホット・ドッガー</item_name>
 			<item_description>ホットドッグ工場で大爆発があったんだ！そう人に言えば、ホットドッグの専門家に見えるからみんな信じてくれますよ。</item_description>
 			<proper_name>true</proper_name>
@@ -25479,7 +25494,7 @@ Gamescom 2011</item_description>
 			<name>The Flamboyant Flamenco</name>
 			<defindex>627</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>ソンブレロ</item_type_name>
 			<item_name>華やかなフラメンコ</item_name>
 			<item_description>この帽子をかぶって敵に「死者の日」を祝わせてから、始末しよう。</item_description>
 			<proper_name>true</proper_name>
@@ -26055,7 +26070,7 @@ Gamescom 2011</item_description>
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>シャツ</item_type_name>
+			<item_type_name>Bow Tie</item_type_name>
 			<item_name>Dr. Whoa</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -26303,7 +26318,7 @@ Gamescom 2011</item_description>
 			<name>The Head Warmer</name>
 			<defindex>644</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>フード</item_type_name>
 			<item_name>ヘッドウォーマー</item_name>
 			<item_description>こ焼却炉の断熱材は頭部をちょうど105度に保ち、ゆっくりと脳を焼く帽子による幻覚を和らげます。</item_description>
 			<proper_name>true</proper_name>
@@ -26448,6 +26463,11 @@ Gamescom 2011</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -26785,7 +26805,7 @@ Gamescom 2011</item_description>
 			<name>The Bootie Time</name>
 			<defindex>653</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>衣装</item_type_name>
+			<item_type_name>ブーツ</item_type_name>
 			<item_name>ブーティータイム</item_name>
 			<item_description>お前はダッシャー！お前はダンサー！お前はプランサー！お前はヴィクセン！サンタのそりを一人で引く、セクシーな小さな男よ。</item_description>
 			<proper_name>true</proper_name>
@@ -30809,7 +30829,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Toss-Proof Towel</name>
 			<defindex>757</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>衣装</item_type_name>
+			<item_type_name>タオル</item_type_name>
 			<item_name>トスプルーフタオル</item_name>
 			<item_description>絶対にタオルを投げないように、たとえうっかりでも。タオルはしっかり近くに置いておきましょう、あなたが見ていない時に臆病者のように逃げて降参したりしないように。</item_description>
 			<proper_name>true</proper_name>
@@ -30946,7 +30966,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Front Runner</name>
 			<defindex>760</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>ヘッドバンド</item_type_name>
 			<item_name>フロントランナー</item_name>
 			<item_description>この記念のスウェットバンドは、風に揺れる汗まみれのキャンドルのように生きる英雄（私たちはヒーローという言葉を軽々しく使っているわけではありません）たちへの愛情あふれる賛辞です。</item_description>
 			<proper_name>true</proper_name>
@@ -31658,6 +31678,11 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -32122,7 +32147,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Business Casual</name>
 			<defindex>782</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>シャツ</item_type_name>
+			<item_type_name>スーツ</item_type_name>
 			<item_name>ビジネスカジュアル</item_name>
 			<item_description>前から見ればカジュアルなビジネス、後ろから見ても、もっとカジュアルなビジネス。そして、両サイドも？うん、やっぱりカジュアルなビジネス。ボタンを外したこのスーツジャケットで、全方位のカジュアルビジネスをカバーしよう。</item_description>
 			<proper_name>true</proper_name>
@@ -32235,7 +32260,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Idea Tube</name>
 			<defindex>784</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>バックパック</item_type_name>
+			<item_type_name>設計図</item_type_name>
 			<item_name>アイデアチューブ</item_name>
 			<item_description>この格好いいレザー製の筒は、日記帳のすべての面で改良されています。秘密の思いがあるなら、それを書き留めて、丸めて、この筒に詰めてください。必要な時に思い出を見つけるのもとても簡単です。筒を開ければ中のすべての思い出が現れます。丸めた紙を一つほどけば、すぐに思い出せるのです。</item_description>
 			<proper_name>true</proper_name>
@@ -32284,7 +32309,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>Robot Chicken Hat</name>
 			<defindex>785</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>上辺だけの強化</item_type_name>
 			<item_name>ロボットチキンの帽子</item_name>
 			<item_description>なぜニワトリは本当に道路を渡ったのか？車に轢かれ、狂った科学者にさらわれ、恐ろしいサイボーグに改造され、そしてあなたの頭に乗るためだったのです。だから次に誰かがあの定番のジョークを話し始めたら、こう言ってやりましょう。「それ、間違ってるぞ。俺は真実を知ってるんだ」ってな。</item_description>
 			<proper_name>false</proper_name>
@@ -33860,7 +33885,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Russian Rocketeer</name>
 			<defindex>820</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>バックパック</item_type_name>
+			<item_type_name>燃料タンク</item_type_name>
 			<item_name>ロシアンロケッティア</item_name>
 			<item_description>最新の宇宙霊長類推進技術を搭載したこのジェットパックは、サルだけでテスト済み！人間による飛行テストはほとんどおこなっていないことを強調しておきます！</item_description>
 			<proper_name>true</proper_name>
@@ -33965,7 +33990,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Pocket Purrer</name>
 			<defindex>823</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>かばん</item_type_name>
+			<item_type_name>ポケットバディ</item_type_name>
 			<item_name>ポケットパーラー</item_name>
 			<item_description>あまり知られていませんが、猫は優れたエンジニアです。次に猫を見かけたら、ぜひ聞いてみてください。猫語がわからなくても、「ニャー」は「その片持ち梁はg型ジョイストガーダーでたわんでいる」という意味です。おそらく何度も言ってくるでしょう。</item_description>
 			<proper_name>true</proper_name>
@@ -34019,7 +34044,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Koala Compact</name>
 			<defindex>824</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>かばん</item_type_name>
+			<item_type_name>ポケットバディ</item_type_name>
 			<item_name>コアラコンパクト</item_name>
 			<item_description>この小さなコアラを見た敵が恐怖に震える姿を見てください！そのおぞましいほど可愛い帽子に叫ぶ声を聞いてください！あまりのあざとい小ささに、鼻をつまんで怯えること間違いなし！※注意：あまりの恐ろしさに、あなた自身が耐えられなくなる可能性があります！</item_description>
 			<proper_name>true</proper_name>
@@ -34179,7 +34204,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Track Terrorizer</name>
 			<defindex>827</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>シャツ</item_type_name>
+			<item_type_name>ジャケット</item_type_name>
 			<item_name>トラック・テロライザー</item_name>
 			<item_description>高校時代の短い期間、スカウトは女の子をナンパするための一環として陸上部に参加していました。しかし、彼が 23 歳であり、しかもその学校に在籍していないことが判明すると、わずか3日でチームを追い出されてしまいました。</item_description>
 			<proper_name>true</proper_name>
@@ -35074,7 +35099,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Tin Pot</name>
 			<defindex>844</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>ヘルメット</item_type_name>
 			<item_name>ティンポット</item_name>
 			<item_description>このヘルメットの素晴らしいところは、弾丸を防ぐことができるという点です（そんなことはありません）！見てください – これはロボットの金属でできています！弾丸はロボットの金属を貫通できません（実際は貫通します）！このヘルメットをかぶっている間は絶対に傷つかないと言えます（絶対に傷つきます）。</item_description>
 			<proper_name>true</proper_name>
@@ -35270,7 +35295,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Tin-1000</name>
 			<defindex>848</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>ヘルメット</item_type_name>
 			<item_name>ティン-1,000</item_name>
 			<item_description>仕事中に人が邪魔をしてくる？そんな時はティン-1,000を装着し、魂のない赤いロボットの目でじっと見つめてみよう。彼らは恐怖で逃げ出すだろう。フレンドを減らす最高の方法だ！</item_description>
 			<proper_name>true</proper_name>
@@ -35497,7 +35522,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>Area 451</name>
 			<defindex>854</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>仮面</item_type_name>
 			<item_name>エリア451</item_name>
 			<item_description>もしエイリアンが Badlandsを侵略し、特殊なエイリアンパワーでみんなの頭をエイリアンの頭のように変えてしまったら、これがパイロの姿をサイエンス的に正確に再現したものです。他のTFチームメンバーでも同様のモックアップを試みましたが、ヘビーの1つを完成したら、泣き続けたり吐き続けたりして、それからは全く手をつけられていません。</item_description>
 			<proper_name>false</proper_name>
@@ -35878,6 +35903,11 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -36516,7 +36546,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Foppish Physician</name>
 			<defindex>878</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>衣装</item_type_name>
+			<item_type_name>ユニフォーム</item_type_name>
 			<item_name>キザな医師</item_name>
 			<item_description>頭蓋骨に穴を開けて病の霊を逃がしたり、患者に大量のヒルをくっつけ、大量の血を抜かせてから怪しい手足を切断する。そんなことをしても、この上品なフリル付きシャツとコートを着ていれば、患者はここが危険なほど狂気に満ちた18世紀の医療の正しい場所だと安心するでしょう。</item_description>
 			<proper_name>true</proper_name>
@@ -36573,7 +36603,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Distinguished Rogue</name>
 			<defindex>879</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>衣装</item_type_name>
+			<item_type_name>ユニフォーム</item_type_name>
 			<item_name>気品のある悪党</item_name>
 			<item_description>このコートは、あなたを洗練されたスパイの紳士に見せるのに大活躍です。他に何も身につける必要はありません。次に華やかなガラパーティーに、コートだけをまとって全裸で出席したら、みんなの視線があなたに釘付けになることでしょう。羨ましいですね。え、あの警察を呼んでいる男？彼も羨ましがってますよ、間違いなく。</item_description>
 			<proper_name>true</proper_name>
@@ -38236,7 +38266,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Scarecrow</name>
 			<defindex>919</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>コスチュームピース</item_type_name>
 			<item_name>かかし</item_name>
 			<item_description>かかしが欲しいけど木材や藁が足りない？ならスパイを捕まえて、口を縫い閉じて、目にはボタンを付けてトウモロコシ畑に立たせてみよう。きっと気にしないさ。みんなトウモロコシは好きだからね。</item_description>
 			<proper_name>true</proper_name>
@@ -38328,7 +38358,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Executioner</name>
 			<defindex>921</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>フード</item_type_name>
 			<item_name>死刑執行人</item_name>
 			<item_description>処刑人の仕事は、ただ人を殺すことだけじゃありません。時には、殺す前にじっくり拷問して楽しむこともあるのです。アドバイスを言うとしたら、ちょっとした遊び心で、相手が「合言葉」を叫ぶまで拷問してみては？（ヒント：その合言葉は「自由」つまりフリーダムです。）</item_description>
 			<proper_name>true</proper_name>
@@ -38580,7 +38610,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Zipperface</name>
 			<defindex>926</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>傷</item_type_name>
 			<item_name>ジッパーフェイス</item_name>
 			<item_description>「パパ、パパの頭蓋骨ってどんな形してるの？」「このバカ顔のせいで、永遠にわからないね。」ジッパーをジジーっと開けちゃいました！もう二度と子供たちの前で間抜けな顔をさらすことはありません！</item_description>
 			<proper_name>true</proper_name>
@@ -38825,7 +38855,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Grand Duchess Fairy Wings</name>
 			<defindex>931</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>翼</item_type_name>
 			<item_name>大公妃のフェアリーウィング</item_name>
 			<item_description>大公妃Anastasia Nikolaevna の生涯を称える、厳粛な歴史的衣装です。彼女が百フィートの高さを誇るガムドロップの玉座に座り、ロシアを統治していた際に身に着けていたフェアリーウィングのレプリカをお楽しみください。</item_description>
 			<proper_name>true</proper_name>
@@ -38875,7 +38905,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Grand Duchess Tiara</name>
 			<defindex>932</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>コスチュームピース</item_type_name>
+			<item_type_name>冠</item_type_name>
 			<item_name>大公妃のティアラ</item_name>
 			<item_description>大公妃アナスタシア・ニコラエヴナの生涯を称える、厳粛な歴史的衣装です。彼女が百フィートの高さを誇るガムドロップの玉座に座り、ロシアを統治していた際に身に着けていたティアラのレプリカをお楽しみください。</item_description>
 			<proper_name>true</proper_name>
@@ -39119,7 +39149,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Wraith Wrap</name>
 			<defindex>937</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>衣装</item_type_name>
+			<item_type_name>フード</item_type_name>
 			<item_name>レイスラップ</item_name>
 			<item_description>小人から指輪を盗むときに匿名性を保つのにぴったりのアクセサリー。</item_description>
 			<proper_name>true</proper_name>
@@ -39166,7 +39196,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Coffin Kit</name>
 			<defindex>938</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>バックパック</item_type_name>
+			<item_type_name>棺</item_type_name>
 			<item_name>棺桶キット</item_name>
 			<item_description>他のサバイバルパックとは異なり、この便利な応急処置キットは、あなたが生き延びる状況にある瞬間、すでに死ぬ運命にあると正しく見越しています。リップコードを引くだけで、ミニサイズの棺が標準サイズの遺体用棺に膨らみ、そのまま中に入って死ぬことができます。</item_description>
 			<proper_name>true</proper_name>
@@ -39548,7 +39578,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Siberian Sophisticate</name>
 			<defindex>946</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>シャツ</item_type_name>
+			<item_type_name>スーツ</item_type_name>
 			<item_name>シベリアン・ソフィスティケート</item_name>
 			<item_description>シャツとネクタイは敵に「真面目なビジネスマンだ」と知らせます。だが半袖ベストは、「腕の筋肉が大きすぎてジャケットが着られないタイプのビジネスマン」だと知らせます。</item_description>
 			<proper_name>true</proper_name>
@@ -40988,7 +41018,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>Der Wintermantel</name>
 			<defindex>978</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>衣装</item_type_name>
+			<item_type_name>コート</item_type_name>
 			<item_name>デア・ウィンターマンテル</item_name>
 			<item_description>このファー付きコート/セーターのセットは、Mann社の保証付き。弊社製品はすべてそうですが、この商品製造中に絶滅した絶滅危惧種が少なくとも3種はいます。※ファーは合成素材です。</item_description>
 			<proper_name>false</proper_name>
@@ -41150,7 +41180,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Cold Killer</name>
 			<defindex>981</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>フード</item_type_name>
 			<item_name>コールドキラー</item_name>
 			<item_description>コールドキラーと共に冬の影に溶け込もう。白、赤、茶色、カーキだったらの話ですが。</item_description>
 			<proper_name>true</proper_name>
@@ -41431,7 +41461,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Mutton Mann</name>
 			<defindex>986</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>髪型</item_type_name>
+			<item_type_name>フェイシャルヘア</item_type_name>
 			<item_name>マトン・マン</item_name>
 			<item_description>19世紀のもみあげファッションの最先端で楽しもう。艶やかで顔にピッタリはりつくマトンチョップとともに。肉はないけど、筋肉はありますよ。レディたち。</item_description>
 			<proper_name>true</proper_name>
@@ -41780,7 +41810,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>Antlers</name>
 			<defindex>993</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>装飾アイテム</item_type_name>
+			<item_type_name>鹿の角</item_type_name>
 			<item_name>アントラーズ</item_name>
 			<item_description>このホリデーシーズン、相手に「これはかわいい小さな鹿か、それとも—」と考える間にためらいの贈り物を。ドッカーン！はい、終了。</item_description>
 			<proper_name>false</proper_name>
@@ -43157,7 +43187,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Pounding Father</name>
 			<defindex>1018</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>髪型</item_type_name>
 			<item_name>パウンディングファーザー</item_name>
 			<item_description>ヘビーは嘘をつかない。ヘビーはアメリカ合衆国初代大統領だ。チビノベビーマンたちを粉砕してな。</item_description>
 			<proper_name>true</proper_name>
@@ -43783,7 +43813,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Necronomicrown</name>
 			<defindex>1031</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>冠</item_type_name>
 			<item_name>ネクロノミクラウン</item_name>
 			<item_description>すべての一卵性双生児と同じように、あなたはきょうだいの首にできた嚢胞から生まれ、邪悪な頭として成長し、ついには自分自身とまったく同じ体で双子を脱ぎ捨てました。今ではお互いを見分けることもできません！
 そんな混乱を解消するために、この識別用悪魔のスカルキャップをどうぞ。</item_description>
@@ -44085,7 +44115,7 @@ Alt-Fire：炎上中の敵や発射物を押しかえしたり、炎上中の味
 			<name>The Breather Bag</name>
 			<defindex>1038</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>仮面</item_type_name>
 			<item_name>ブリーザーバッグ</item_name>
 			<item_description>ゴミ袋が発明されて以来、人類はそれを頭からかぶりたいという欲望を抱いてきました。
 しかしこれまでは、そんなことをすれば即窒息死——それが常識でした。
@@ -44189,7 +44219,7 @@ FaceBagHole社の天才たちのおかげで、もうどちらかを選ぶ必要
 			<name>The Bacteria Blocker</name>
 			<defindex>1040</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>フード</item_type_name>
 			<item_name>バクテリアブロッカー</item_name>
 			<item_description>人間の顔は、自然界のゴミ箱です。
 唾液（キス）、油（エンジン修理）、半分噛んだ牛肉の塊（食事）、毒（王の毒味）──そんなものすべてが、平均的な顔──つまりあなたの顔に付着しています。
@@ -45155,7 +45185,7 @@ FaceBagHole社の天才たちのおかげで、もうどちらかを選ぶ必要
 			<name>The War on Smissmas Battle Socks</name>
 			<defindex>1074</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>装飾爆弾</item_type_name>
+			<item_type_name>ソックス</item_type_name>
 			<item_name>ウォー・オン・スミスマス・バトルソックス</item_name>
 			<item_description>Steam Holiday Sale 2013 バッジを作成すると獲得できます。</item_description>
 			<proper_name>true</proper_name>
@@ -45207,7 +45237,7 @@ FaceBagHole社の天才たちのおかげで、もうどちらかを選ぶ必要
 			<name>The Sack Fulla Smissmas</name>
 			<defindex>1075</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>バックパック</item_type_name>
+			<item_type_name>ストッキング</item_type_name>
 			<item_name>サック・フル・スミスマス</item_name>
 			<item_description>Steam Holiday Sale 2013 バッジを作成すると獲得できます。</item_description>
 			<proper_name>true</proper_name>
@@ -46010,6 +46040,11 @@ FaceBagHole社の天才たちのおかげで、もうどちらかを選ぶ必要
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
 				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 			</attributes>
 		</item>
 		<item>
@@ -46216,7 +46251,7 @@ FaceBagHole社の天才たちのおかげで、もうどちらかを選ぶ必要
 			<name>The Criminal Cloak</name>
 			<defindex>1094</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>ケープ</item_type_name>
+			<item_type_name>クローク</item_type_name>
 			<item_name>クリミナル・クローク</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -47836,6 +47871,11 @@ TF2ムービー『Expiration Date』にインスパイアされました</item_d
 				</style>
 			</styles>
 			<attributes>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 				<attribute>
 					<name>display duck leaderboard</name>
 					<class>display_duck_leaderboard</class>

@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -2866,7 +2866,7 @@ Y sirve para calentar la sopa.</item_description>
 			<name>Respectless Rubber Glove</name>
 			<defindex>102</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Guante</item_type_name>
 			<item_name>Guante de Goma Irreverente</item_name>
 			<item_description>No importa si te respetan o no cuando están en llamas.</item_description>
 			<proper_name>false</proper_name>
@@ -2914,7 +2914,7 @@ Y sirve para calentar la sopa.</item_description>
 			<name>Camera Beard</name>
 			<defindex>103</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Vello Facial</item_type_name>
+			<item_type_name>Cámara</item_type_name>
 			<item_name>Barba con Cámara</item_name>
 			<item_description>No te molesta si leo este documento supersecreto con mi barba, ¿verdad?</item_description>
 			<proper_name>false</proper_name>
@@ -2962,7 +2962,7 @@ Y sirve para calentar la sopa.</item_description>
 			<name>Otolaryngologist&apos;s Mirror</name>
 			<defindex>104</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Espejo Frontal</item_type_name>
 			<item_name>Espejo de Otorrinolaringólogo</item_name>
 			<item_description>Nosotros tampoco sabemos cómo se pronuncia.</item_description>
 			<proper_name>false</proper_name>
@@ -4987,7 +4987,7 @@ Las armas centinelas estarán inactivas durante 3 segundos tras la desactivació
 			<name>Engineer Welding Mask</name>
 			<defindex>148</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Máscara</item_type_name>
+			<item_type_name>Escudo</item_type_name>
 			<item_name>Protector Llameante</item_name>
 			<item_description>Imita burlonamente al sol con regueros de llamas. Haz que los rayos UV reboten inocuamente lejos de tus pupilas.</item_description>
 			<proper_name>false</proper_name>
@@ -5481,6 +5481,11 @@ Disparo secundario: comparte la chocolatina con un amigo (botiquín pequeño)</i
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -5591,6 +5596,11 @@ Disparo secundario: comparte la chocolatina con un amigo (botiquín pequeño)</i
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -6072,7 +6082,7 @@ Esta es una burla para dos jugadores. Pulsa la tecla de burla para activarla.</i
 			<name>Scout Whoopee Cap</name>
 			<defindex>174</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Corona</item_type_name>
 			<item_name>Corona de Yupi</item_name>
 			<item_description>Habría que ser un auténtico tarugo para no darse cuenta de que este gorro es el no va más de la moda para los jóvenes de buen gusto.</item_description>
 			<proper_name>false</proper_name>
@@ -6215,7 +6225,7 @@ Esta es una burla para dos jugadores. Pulsa la tecla de burla para activarla.</i
 			<name>Engineer Earmuffs</name>
 			<defindex>178</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Auriculares</item_type_name>
 			<item_name>Cascos Protectores</item_name>
 			<item_description>Resulta complejo calcular el par de fuerzas externo total del impulso vectorial al que se ve sometido un cuerpo en movimiento rotacional mientras te rodea una algarabía de tiros y destrucción. Construye una máquina más grande y mejor con el silencio garantizado de los auriculares.</item_description>
 			<proper_name>false</proper_name>
@@ -8972,7 +8982,7 @@ Gana duelos para subir su nivel.</item_description>
 			<name>Old Guadalajara</name>
 			<defindex>247</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Sombrero Mexicano</item_type_name>
 			<item_name>Viejo Guadalajara</item_name>
 			<item_description>Un sombrero que añade picante a cualquier ocasión.</item_description>
 			<proper_name>false</proper_name>
@@ -9538,7 +9548,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Polycount Pin</name>
 			<defindex>262</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Insignia</item_type_name>
+			<item_type_name>Medalla de la Comunidad</item_type_name>
 			<item_name>Pin de Polycount</item_name>
 			<item_description>Otorgado a los participantes del concurso Polycount.</item_description>
 			<proper_name>false</proper_name>
@@ -9851,7 +9861,7 @@ a aquellos que habitan la Intuertal.</item_description>
 			<name>Halloween Mask - Scout</name>
 			<defindex>268</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara del Scout</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9892,7 +9902,7 @@ a aquellos que habitan la Intuertal.</item_description>
 			<name>Halloween Mask - Sniper</name>
 			<defindex>269</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara del Sniper</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9933,7 +9943,7 @@ a aquellos que habitan la Intuertal.</item_description>
 			<name>Halloween Mask - Soldier</name>
 			<defindex>270</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara del Soldier</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9974,7 +9984,7 @@ a aquellos que habitan la Intuertal.</item_description>
 			<name>Halloween Mask - Demoman</name>
 			<defindex>271</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara del Demoman</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10015,7 +10025,7 @@ a aquellos que habitan la Intuertal.</item_description>
 			<name>Halloween Mask - Medic</name>
 			<defindex>272</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara del Medic</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10056,7 +10066,7 @@ a aquellos que habitan la Intuertal.</item_description>
 			<name>Halloween Mask - Heavy</name>
 			<defindex>273</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara del Heavy</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10097,7 +10107,7 @@ a aquellos que habitan la Intuertal.</item_description>
 			<name>Halloween Mask - Spy</name>
 			<defindex>274</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara del Spy</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10138,7 +10148,7 @@ a aquellos que habitan la Intuertal.</item_description>
 			<name>Halloween Mask - Engineer</name>
 			<defindex>275</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara del Engineer</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10179,7 +10189,7 @@ a aquellos que habitan la Intuertal.</item_description>
 			<name>Halloween Mask - Pyro</name>
 			<defindex>276</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara del Pyro</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10220,7 +10230,7 @@ a aquellos que habitan la Intuertal.</item_description>
 			<name>Halloween Mask - Saxton Hale</name>
 			<defindex>277</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Máscara de Saxton Hale</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10775,7 +10785,7 @@ a aquellos que habitan la Intuertal.</item_description>
 			<name>Horrific Headsplitter</name>
 			<defindex>291</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Dolor de Cabeza</item_type_name>
 			<item_name>Degollador Espantoso</item_name>
 			<item_description>Cuando llevas un sombrero así, es mejor tener una mente abierta.</item_description>
 			<proper_name>false</proper_name>
@@ -10820,7 +10830,7 @@ a aquellos que habitan la Intuertal.</item_description>
 			<name>Poker Visor</name>
 			<defindex>292</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Pantalla Protectora</item_type_name>
 			<item_name>Visera de Crupier</item_name>
 			<item_description>No intentes tirarte un farol con Sasha.</item_description>
 			<proper_name>false</proper_name>
@@ -10890,6 +10900,11 @@ a aquellos que habitan la Intuertal.</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -11114,7 +11129,7 @@ a aquellos que habitan la Intuertal.</item_description>
 			<name>Camera Helm</name>
 			<defindex>302</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Tocado</item_type_name>
+			<item_type_name>Cámara</item_type_name>
 			<item_name>Grabadora del Frente de Batalla</item_name>
 			<item_description>Soy el guionista, el director y la estrella.</item_description>
 			<proper_name>false</proper_name>
@@ -11315,7 +11330,7 @@ Esta arma se recarga automáticamente cuando no está activa</item_description>
 			<name>Scotch Bonnet</name>
 			<defindex>306</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Tocado</item_type_name>
+			<item_type_name>Casco</item_type_name>
 			<item_name>Casco Antidisturbios</item_name>
 			<item_description>¡No dejes que esos idiotas te quiten el ojo bueno!</item_description>
 			<proper_name>false</proper_name>
@@ -11958,7 +11973,7 @@ Disparo secundario: compartir con un amigo (botiquín mediano)
 			<name>Prancer&apos;s Pride</name>
 			<defindex>318</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Cornamenta</item_type_name>
 			<item_name>Orgullo del Saltarín</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12767,7 +12782,7 @@ Disparo secundario: compartir con un amigo (botiquín mediano)
 			<name>KF Pyro Tie</name>
 			<defindex>336</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Corbata</item_type_name>
 			<item_name>Corbata de Corredor de Bolsa</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12901,7 +12916,7 @@ Disparo secundario: compartir con un amigo (botiquín mediano)
 			<name>Exquisite Rack</name>
 			<defindex>339</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Artículo Cosmético</item_type_name>
+			<item_type_name>Cornamenta</item_type_name>
 			<item_name>Cornamenta Distinguida</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13038,7 +13053,7 @@ Disparo secundario: compartir con un amigo (botiquín mediano)
 			<name>Prince Tavish&apos;s Crown</name>
 			<defindex>342</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Corona</item_type_name>
 			<item_name>Corona del Príncipe Tavish</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -14703,7 +14718,7 @@ el otro en todo lo demás.</item_description>
 			<name>Reggaelator</name>
 			<defindex>390</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Cabello</item_type_name>
 			<item_name>Rastas de Bomb Marley</item_name>
 			<item_description>Todo va a salir bien.</item_description>
 			<proper_name>false</proper_name>
@@ -15612,7 +15627,7 @@ Consigue un golpe crítico cuerpo a cuerpo tras impactar contra un enemigo a dis
 			<name>Benefactor&apos;s Kanmuri</name>
 			<defindex>409</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Corona</item_type_name>
 			<item_name>Kanmuri del Benefactor</item_name>
 			<item_description>Una muestra de ayuda para el desastre de Japón</item_description>
 			<proper_name>false</proper_name>
@@ -15658,7 +15673,7 @@ Consigue un golpe crítico cuerpo a cuerpo tras impactar contra un enemigo a dis
 			<name>Mangnanimous Monarch</name>
 			<defindex>410</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Corona</item_type_name>
 			<item_name>Monarca Magnánimo</item_name>
 			<item_description>Una muestra de ayuda para el desastre de Japón</item_description>
 			<proper_name>false</proper_name>
@@ -16853,7 +16868,7 @@ Equipa este artículo en un espacio de burla. Actívalo para mostrar a tus víct
 			<name>Lord Cockswain&apos;s Pith Helmet</name>
 			<defindex>439</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Tocado</item_type_name>
+			<item_type_name>Casco</item_type_name>
 			<item_name>Salacot de Lord Cockswain</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -20123,8 +20138,8 @@ con cada decapitación.</item_description>
 			<image_inventory>backpack/player/items/soldier/ro_helmet</image_inventory>
 			<min_ilevel>10</min_ilevel>
 			<max_ilevel>10</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.77decfd553bf7f92b6dee93659d74d05746bf50d.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.3cd35448abe2f1cd575ee4dcede76d2998a19fae.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.16819575fb33093467434cbf0df5a04c9775b59b.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.55d8ebcc2dd316618b5e4af0bec3a6b531b1bea3.png</image_url_large>
 			<drop_type>drop</drop_type>
 			<craft_class>hat</craft_class>
 			<craft_material_type>hat</craft_material_type>
@@ -20361,7 +20376,7 @@ con cada decapitación.</item_description>
 			<name>Belltower Spec Ops</name>
 			<defindex>521</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Pasamontañas</item_type_name>
 			<item_name>El Nanopasamontañas</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -20839,7 +20854,7 @@ Gamescom 2011</item_description>
 			<name>Sniper&apos;s Snipin&apos; Glass</name>
 			<defindex>534</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Gafas</item_type_name>
 			<item_name>Lentes de Francotirador de Sniper</item_name>
 			<item_description>Campeonato Internacional de DOTA 2
 Gamescom 2011</item_description>
@@ -21267,7 +21282,7 @@ Gamescom 2011</item_description>
 			<name>Hair of the Dog</name>
 			<defindex>543</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Cabello</item_type_name>
 			<item_name>La Melena de la Bestia</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21319,7 +21334,7 @@ Gamescom 2011</item_description>
 			<name>Scottish Snarl</name>
 			<defindex>544</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>El Alarido Escocés</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21371,7 +21386,7 @@ Gamescom 2011</item_description>
 			<name>Pickled Paws</name>
 			<defindex>545</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Zapatos</item_type_name>
 			<item_name>Las Garras Desgarradoras</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21475,7 +21490,7 @@ Gamescom 2011</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Fular</item_type_name>
 			<item_name>¡B-anj!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21527,7 +21542,7 @@ Gamescom 2011</item_description>
 			<name>Futankhamun</name>
 			<defindex>548</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Zapatos</item_type_name>
 			<item_name>El Pietankamón</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21579,7 +21594,7 @@ Gamescom 2011</item_description>
 			<name>Blazing Bull</name>
 			<defindex>549</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Cuernos</item_type_name>
 			<item_name>El Toro Ardiente</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21631,7 +21646,7 @@ Gamescom 2011</item_description>
 			<name>Fallen Angel</name>
 			<defindex>550</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Alas</item_type_name>
 			<item_name>El Ángel Caído</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21735,7 +21750,7 @@ Gamescom 2011</item_description>
 			<name>Einstein</name>
 			<defindex>552</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Cabello</item_type_name>
 			<item_name>El Einstein</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21787,7 +21802,7 @@ Gamescom 2011</item_description>
 			<name>Dr. Gogglestache</name>
 			<defindex>553</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Gafas</item_type_name>
 			<item_name>Dr. Gafastacho</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21839,7 +21854,7 @@ Gamescom 2011</item_description>
 			<name>Emerald Jarate</name>
 			<defindex>554</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Mochila</item_type_name>
 			<item_name>El Fraskungfú Esmeralda</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21995,7 +22010,7 @@ Gamescom 2011</item_description>
 			<name>Shoestring Budget</name>
 			<defindex>557</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Zapatos</item_type_name>
 			<item_name>El Calzado Económico</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22099,7 +22114,7 @@ Gamescom 2011</item_description>
 			<name>Griffin&apos;s Gog</name>
 			<defindex>559</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Gafas</item_type_name>
 			<item_name>Gafas de Griffin</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22307,7 +22322,7 @@ Gamescom 2011</item_description>
 			<name>Steel-Toed Stompers</name>
 			<defindex>563</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Zapatos</item_type_name>
 			<item_name>Las Apisonadoras con Puntera de Acero</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22411,7 +22426,7 @@ Gamescom 2011</item_description>
 			<name>Silver Bullets</name>
 			<defindex>565</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Balas Decorativas</item_type_name>
 			<item_name>Balas de Plata</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22567,7 +22582,7 @@ Gamescom 2011</item_description>
 			<name>Frontier Flyboy</name>
 			<defindex>568</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Alas</item_type_name>
 			<item_name>El Díptero de la Frontera</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22619,7 +22634,7 @@ Gamescom 2011</item_description>
 			<name>Legend of Bugfoot</name>
 			<defindex>569</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Zapatos</item_type_name>
 			<item_name>La Leyenda de Bugfoot</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -23631,7 +23646,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Hairpiece</name>
 			<defindex>590</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Vello Facial</item_type_name>
+			<item_type_name>Cabello</item_type_name>
 			<item_name>La Peluca del Cerebrito</item_name>
 			<item_description>Un peluquín potenciador de la habilidad para las matemáticas cuyo fin es avivar los sentidos de cualquier alma, ya sea un ocioso caballero merecedor de tal honor, o un repugnante plebeyo a quien darle una paliza no sería injustificado.</item_description>
 			<proper_name>true</proper_name>
@@ -24879,7 +24894,7 @@ Este paquete contiene una muestra gratuita de nuestro catálogo otoñal y puede 
 			<name>The Hot Dogger</name>
 			<defindex>614</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Producto Porcino</item_type_name>
 			<item_name>El Perrito Caliente</item_name>
 			<item_description>¡Ha habido una terrible explosión en la fábrica de perritos calientes! Eso es lo que le puedes decir a la gente, y te creerán porque pareces un experto en perritos calientes.</item_description>
 			<proper_name>true</proper_name>
@@ -25476,7 +25491,7 @@ Se pueden aplicar adhesivos personalizados a este artículo.</item_description>
 			<name>The Flamboyant Flamenco</name>
 			<defindex>627</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Sombrero Mexicano</item_type_name>
 			<item_name>El Flamenco Flamante</item_name>
 			<item_description>Ayuda a tus enemigos a celebrar el Día de los Muertos llevando este sombrero y matándolos.</item_description>
 			<proper_name>true</proper_name>
@@ -26052,7 +26067,7 @@ Se pueden aplicar adhesivos personalizados a este artículo.</item_description>
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Camisa</item_type_name>
+			<item_type_name>Bow Tie</item_type_name>
 			<item_name>Dr. Whoa</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -26300,7 +26315,7 @@ Se pueden aplicar adhesivos personalizados a este artículo.</item_description>
 			<name>The Head Warmer</name>
 			<defindex>644</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Capucha</item_type_name>
 			<item_name>El Calientacabezas</item_name>
 			<item_description>Este aislador térmico mantiene tu cabeza a unos perfectos 105 grados, mientras oculta las alucinaciones provocadas por llevar una capucha que te está asando lentamente el cerebro.</item_description>
 			<proper_name>true</proper_name>
@@ -26445,6 +26460,11 @@ Se pueden aplicar adhesivos personalizados a este artículo.</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -26782,7 +26802,7 @@ Se pueden aplicar adhesivos personalizados a este artículo.</item_description>
 			<name>The Bootie Time</name>
 			<defindex>653</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorios</item_type_name>
+			<item_type_name>Botas</item_type_name>
 			<item_name>El Atuendo de Elfo</item_name>
 			<item_description>¡Vondín! ¡Danzarín! ¡Pompón! ¡JUGUETÓN! Tira del trineo de Papá Noel tú solo, pequeño hombre sexy.</item_description>
 			<proper_name>true</proper_name>
@@ -30806,7 +30826,7 @@ Rodarán cabezas.</item_description>
 			<name>The Toss-Proof Towel</name>
 			<defindex>757</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorios</item_type_name>
+			<item_type_name>Toalla</item_type_name>
 			<item_name>Toalla Antiarrojable</item_name>
 			<item_description>Asegúrate de que nunca tiras la toalla, ni siquiera por accidente, manteniéndola bien cerquita, donde no pueda huir y rendirse como una cobarde en cuanto dejes de mirar.</item_description>
 			<proper_name>true</proper_name>
@@ -30943,7 +30963,7 @@ Rodarán cabezas.</item_description>
 			<name>The Front Runner</name>
 			<defindex>760</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Bandana</item_type_name>
 			<item_name>El Corredor de Fondo</item_name>
 			<item_description>Esta conmemorativa cinta de pelo es un cariñoso tributo a los héroes (y no usamos esta palabra a la ligera) que viven sus vidas como sudorosas velas al viento.</item_description>
 			<proper_name>true</proper_name>
@@ -31655,6 +31675,11 @@ Rodarán cabezas.</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -32119,7 +32144,7 @@ Rodarán cabezas.</item_description>
 			<name>The Business Casual</name>
 			<defindex>782</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Camisa</item_type_name>
+			<item_type_name>Traje</item_type_name>
 			<item_name>El Uniforme Informal</item_name>
 			<item_description>Uniforme casual por delante, más uniforme casual por detrás. Ahora mira los lados. Sí, uniforme casual por los lados también. Cubre todas las bases del uniforme casual con esta chaqueta sin botones.</item_description>
 			<proper_name>true</proper_name>
@@ -32232,7 +32257,7 @@ Rodarán cabezas.</item_description>
 			<name>The Idea Tube</name>
 			<defindex>784</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Mochila</item_type_name>
+			<item_type_name>Planos</item_type_name>
 			<item_name>El Tubo de las Ideas</item_name>
 			<item_description>Este bonito cilindro de cuero mejora tu día a día en todos los sentidos. ¿Tienes algún pensamiento secreto? Escríbelo, arruga el papel y mételo en el tubo. También es increíblemente fácil encontrar una idea cuando la necesitas. Simplemente vacía el tubo y ahí están todas. Solo tienes que desarrugarla para recordarla.</item_description>
 			<proper_name>true</proper_name>
@@ -32281,7 +32306,7 @@ Rodarán cabezas.</item_description>
 			<name>Robot Chicken Hat</name>
 			<defindex>785</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Aumento Decorativo</item_type_name>
 			<item_name>Sombrero de Robot Chicken</item_name>
 			<item_description>¿Por qué cruzó la gallina la carretera REALMENTE? Para que la atropellara un coche, se la llevara un científico loco y la transformara en un terrorífico androide que puedes llevar en tu cabeza. Así que la próxima vez que oigas a alguien contando este chiste, haz callar a ese cantamañanas, porque tú tienes los HECHOS.</item_description>
 			<proper_name>false</proper_name>
@@ -33856,7 +33881,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Russian Rocketeer</name>
 			<defindex>820</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Mochila</item_type_name>
+			<item_type_name>Tanque de Combustible</item_type_name>
 			<item_name>El Cohetero Ruso</item_name>
 			<item_description>Lo último en propulsión de astro-primates. ¡Este jetpack ha sido probado exclusivamente por monos! ¡No podemos hacer suficiente hincapié en cuán pocas pruebas de vuelo con humanos hemos realizado con este producto!</item_description>
 			<proper_name>true</proper_name>
@@ -33961,7 +33986,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Pocket Purrer</name>
 			<defindex>823</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bolsa</item_type_name>
+			<item_type_name>Colega de Bolsillo</item_type_name>
 			<item_name>El Felino Fiel</item_name>
 			<item_description>Hecho poco conocido: Los gatos son unos ingenieros fantásticos. Adelante, pregúntale la próxima vez que veas uno. En caso de que no hables felino, &quot;miau&quot; significa &quot;esa viga voladiza está desviada con respecto a la vigueta maestra de tipo G&quot;. Probablemente diga eso un montón.</item_description>
 			<proper_name>true</proper_name>
@@ -34015,7 +34040,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Koala Compact</name>
 			<defindex>824</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bolsa</item_type_name>
+			<item_type_name>Colega de Bolsillo</item_type_name>
 			<item_name>El Koala Compacto</item_name>
 			<item_description>¡Observa cómo tus enemigos tiemblan de terror al ver este diminuto koala! ¡Oye sus gritos ante su horripilante sombrerito! ¡Huele cómo les flaquean las piernas ante lo enrevesadamente pequeño que es! Advertencia: Puede que ni siquiera tú seas capaz de resistir el terror.</item_description>
 			<proper_name>true</proper_name>
@@ -34175,7 +34200,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Track Terrorizer</name>
 			<defindex>827</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Camisa</item_type_name>
+			<item_type_name>Chaqueta</item_type_name>
 			<item_name>La Chaqueta de Chándal del Chulito</item_name>
 			<item_description>Durante una breve temporada en el instituto, el Scout se unió al equipo de atletismo en uno de sus muchos planes para ligar con chicas. Le echaron del equipo a los tres días, cuando se dieron cuenta de que tenía 23 años y ni siquiera era de su instituto.</item_description>
 			<proper_name>true</proper_name>
@@ -35070,7 +35095,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Tin Pot</name>
 			<defindex>844</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Casco</item_type_name>
 			<item_name>El Cazo de Hojalata</item_name>
 			<item_description>Lo mejor de este casco es que puede detener las balas (no, no puede). Míralo, ¡está hecho de metal de robot! ¡Las balas no pueden atravesar el metal de robot! (definitivamente pueden). Realmente no hay manera de que resultes herido llevando este casco (por supuesto que sí).</item_description>
 			<proper_name>true</proper_name>
@@ -35266,7 +35291,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Tin-1000</name>
 			<defindex>848</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Casco</item_type_name>
 			<item_name>La Lata-1000</item_name>
 			<item_description>¿Te molesta la gente mientras intentas trabajar? Ponte la Lata-1000, quédate mirándoles impávidamente con tus rojos y vacíos ojos robóticos y mira cómo retroceden acobardados. Es una buena manera de estrechar tu círculo de amigos, ¡y rápido!</item_description>
 			<proper_name>true</proper_name>
@@ -35493,7 +35518,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>Area 451</name>
 			<defindex>854</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>Área 451</item_name>
 			<item_description>Si alguna vez los alienígenas invadieran Badlands y usaran sus poderes especiales de alien para convertir todas nuestras cabezas en cabezas de alienígenas, esta es una representación científicamente precisa del aspecto que tendría el Pyro. Intentamos hacer representaciones similares del resto del equipo de TF, pero terminamos la del Heavy y no podemos hacer las otras porque todavía no hemos parado de llorar y vomitar.</item_description>
 			<proper_name>false</proper_name>
@@ -35874,6 +35899,11 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -36512,7 +36542,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Foppish Physician</name>
 			<defindex>878</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorios</item_type_name>
+			<item_type_name>Uniforme</item_type_name>
 			<item_name>El Galeno Engalanado</item_name>
 			<item_description>Ya sea que estés trepanando un cráneo para dejar salir los espíritus de la enfermedad o colocando suficientes sanguijuelas sobre un paciente como para que se desmaye por la pérdida de sangre antes de que le cortes cualquier miembro de aspecto sospechoso, esta camisa y este abrigo de atildado cuello harán saber a tus pacientes que han venido al lugar adecuado a por su dosis de medicina peligrosamente demencial del siglo XVIII.</item_description>
 			<proper_name>true</proper_name>
@@ -36569,7 +36599,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Distinguished Rogue</name>
 			<defindex>879</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorios</item_type_name>
+			<item_type_name>Uniforme</item_type_name>
 			<item_name>El Truhán Distinguido</item_name>
 			<item_description>Esta chaqueta hace tanto por ti en cuanto a parecer un sofisticado hombre de espionaje que no necesitarás ponerte nada más. Observa cómo se giran todas esas cabezas la próxima vez que asistas a una cena de gala completamente desnudo salvo por la chaqueta. Qué mala es la envidia. ¿Y qué hay de ese tipo que avisa a la policía? ¿ÉL también es un envidioso? Pues claro que sí.</item_description>
 			<proper_name>true</proper_name>
@@ -38232,7 +38262,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Scarecrow</name>
 			<defindex>919</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Accesorio de Disfraz</item_type_name>
 			<item_name>El Espantapájaros</item_name>
 			<item_description>¿Necesitas un espantapájaros pero te falta madera y paja? ¿Por qué no capturar al Spy, coserle la boca, ponerle botones en los ojos y plantarle en el campo? Probablemente no le importe, a todo el mundo le gusta el maíz.</item_description>
 			<proper_name>true</proper_name>
@@ -38324,7 +38354,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Executioner</name>
 			<defindex>921</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Capucha</item_type_name>
 			<item_name>El Verdugo</item_name>
 			<item_description>Ser verdugo es mucho más que matar gente. A veces tienes que torturarlos antes. Consejo: Para hacerlo interesante, ¿por qué no torturar a alguien hasta que grite la palabra secreta? (Pista: La palabra secreta es &quot;Libertad&quot;).</item_description>
 			<proper_name>true</proper_name>
@@ -38576,7 +38606,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Zipperface</name>
 			<defindex>926</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Desgarramiento</item_type_name>
 			<item_name>La Caramallera</item_name>
 			<item_description>&apos;Papi, ¿qué aspecto tiene tu calavera?&apos; &apos;Supongo que nunca lo sabremos, gracias a mi estúpida cara.&apos; ¡Zasca! ¡Caramallera! ¡Nunca más vuelvas a quedar como un idiota delante de tus hijos!</item_description>
 			<proper_name>true</proper_name>
@@ -38821,7 +38851,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Grand Duchess Fairy Wings</name>
 			<defindex>931</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Alas</item_type_name>
 			<item_name>Las Alas de Hada de la Gran Duquesa</item_name>
 			<item_description>Celebra la vida de la Gran Duquesa Anastasia Nikolaevna con este sobrio traje histórico. Disfruta de esta réplica de las alas de hada que llevó cuando gobernaba Rusia desde su trono de gominolas de 30 metros de altura.</item_description>
 			<proper_name>true</proper_name>
@@ -38871,7 +38901,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Grand Duchess Tiara</name>
 			<defindex>932</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Corona</item_type_name>
 			<item_name>La Tiara de la Gran Duquesa</item_name>
 			<item_description>Celebra la vida de la Gran Duquesa Anastasia Nikolaevna con este sobrio traje histórico. Disfruta de esta réplica de la tiara que llevó cuando gobernaba Rusia desde su trono de gominolas de 30 metros de altura.</item_description>
 			<proper_name>true</proper_name>
@@ -39115,7 +39145,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Wraith Wrap</name>
 			<defindex>937</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorios</item_type_name>
+			<item_type_name>Capucha</item_type_name>
 			<item_name>La Capucha del Más Allá</item_name>
 			<item_description>El complemento perfecto para mantener el anonimato mientras robas anillos a enanos.</item_description>
 			<proper_name>true</proper_name>
@@ -39162,7 +39192,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Coffin Kit</name>
 			<defindex>938</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Mochila</item_type_name>
+			<item_type_name>Ataúd</item_type_name>
 			<item_name>El Ataúd de Emergencia</item_name>
 			<item_description>A diferencia de otros equipos de supervivencia, este práctico kit de últimos auxilios supone acertadamente que en el momento en que te encuentres en una situación complicada vas a palmar. Solo tira de la anilla para hacer que el ataúd en miniatura se convierta en uno de tamaño cadáver estándar y poder caerte dentro al morir.</item_description>
 			<proper_name>true</proper_name>
@@ -39544,7 +39574,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Siberian Sophisticate</name>
 			<defindex>946</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Camisa</item_type_name>
+			<item_type_name>Traje</item_type_name>
 			<item_name>El Siberiano Sofisticado</item_name>
 			<item_description>La camisa y la corbata muestran a los enemigos que eres un tipo que se toma en serio los negocios. Pero el chaleco corto indica que eres la clase de hombre de negocios que no es capaz de encontrar una chaqueta de traje que le tape el pistolón.</item_description>
 			<proper_name>true</proper_name>
@@ -40984,7 +41014,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>Der Wintermantel</name>
 			<defindex>978</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorios</item_type_name>
+			<item_type_name>Abrigo</item_type_name>
 			<item_name>La Bata Invernal</item_name>
 			<item_description>Esta combinación de abrigo y jersey forrada de piel viene con la garantía de Mann Co. que, como todos nuestros productos, al menos tres especies protegidas se extinguieron durante la fabricación de esta prenda. Nota: la piel es sintética.</item_description>
 			<proper_name>false</proper_name>
@@ -41146,7 +41176,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Cold Killer</name>
 			<defindex>981</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Capucha</item_type_name>
 			<item_name>El Frío Asesino</item_name>
 			<item_description>Mézclate en las sombras invernales con El Frío Asesino, asumiendo que las sombras sean una mezcla de blanco, rojo y caqui.</item_description>
 			<proper_name>true</proper_name>
@@ -41427,7 +41457,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>The Mutton Mann</name>
 			<defindex>986</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Cabello</item_type_name>
+			<item_type_name>Vello Facial</item_type_name>
 			<item_name>Las Patillas Señoriales</item_name>
 			<item_description>Disfruta de la moda más puntera en vello facial del siglo XIX con estas lustrosas y enormes patillas. No se preocupen, señoritas, hay para todas.</item_description>
 			<proper_name>true</proper_name>
@@ -41776,7 +41806,7 @@ Disparo secundario: lanza una ráfaga de aire comprimido que empuja a los enemig
 			<name>Antlers</name>
 			<defindex>993</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Artículo Cosmético</item_type_name>
+			<item_type_name>Cornamenta</item_type_name>
 			<item_name>Cornamenta</item_name>
 			<item_description>Otorga a tus oponentes el beneficio de la duda durante esta festividad navideña cuando se paren a pensar &quot;¿Es eso un pequeño y bonito ciervo o es...&quot; ¡BAM! Muerto.</item_description>
 			<proper_name>false</proper_name>
@@ -43152,7 +43182,7 @@ Disparo secundario: comparte un Focata con un amigo (botiquín mediano)</item_de
 			<name>The Pounding Father</name>
 			<defindex>1018</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Cabello</item_type_name>
 			<item_name>El Padre Zurrador</item_name>
 			<item_description>Heavy no poder mentir. Heavy ser primer Presidente de los Estados Unidos. En machacar pequeños bebés.</item_description>
 			<proper_name>true</proper_name>
@@ -43778,7 +43808,7 @@ Disparo secundario: comparte un Focata con un amigo (botiquín mediano)</item_de
 			<name>The Necronomicrown</name>
 			<defindex>1031</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Corona</item_type_name>
 			<item_name>La Necronomicorona</item_name>
 			<item_description>Como todos los gemelos idénticos, naciste a partir de un quiste en el cuello de tu hermano, te convertiste en una cabeza maligna y finalmente te desprendiste de él convertido en su propio clon. ¡Ahora no se os puede distinguir al uno del otro! Ayúdales a salir de dudas con este característico y demoníaco casco.</item_description>
 			<proper_name>true</proper_name>
@@ -44079,7 +44109,7 @@ Disparo secundario: comparte un Focata con un amigo (botiquín mediano)</item_de
 			<name>The Breather Bag</name>
 			<defindex>1038</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Máscara</item_type_name>
 			<item_name>La Bolsa de Respiración</item_name>
 			<item_description>Desde la invención de la bolsa de basura, la humanidad ha anhelado ponerla sobre sus cabezas. Hasta ahora, esto generalmente significaba asfixia inmediata. ¡HASTA AHORA! ¿Bolsa de plástico en tu cabeza? ¿Aire que respirar? Gracias a los genios de la corporación AgujeroBolsaCara, no te verás obligado a elegir.</item_description>
 			<proper_name>true</proper_name>
@@ -44176,7 +44206,7 @@ Disparo secundario: comparte un Focata con un amigo (botiquín mediano)</item_de
 			<name>The Bacteria Blocker</name>
 			<defindex>1040</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Capucha</item_type_name>
 			<item_name>La Capucha Antibacterias</item_name>
 			<item_description>La cara humana es un cubo de basura natural. Desde la saliva de los morreos o la grasa de arreglar los motores, pasando por los tropezones de carne mal masticada, e incluso veneno si eres un catador de comida para la realeza. Todo esto puede encontrarse en cierta medida en tu cara. Mantenla ligeramente menos sucia con La Capucha Antibacterias.</item_description>
 			<proper_name>true</proper_name>
@@ -45139,7 +45169,7 @@ Equípatela para empezar a recoger y conjurar hechizos.</item_description>
 			<name>The War on Smissmas Battle Socks</name>
 			<defindex>1074</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bombas Decorativas</item_type_name>
+			<item_type_name>Calcetines</item_type_name>
 			<item_name>Los Calcetines de Combate de la Guerra Navideña</item_name>
 			<item_description>Otorgados por fabricar la insignia de las rebajas de fin de año de Steam 2013.</item_description>
 			<proper_name>true</proper_name>
@@ -45191,7 +45221,7 @@ Equípatela para empezar a recoger y conjurar hechizos.</item_description>
 			<name>The Sack Fulla Smissmas</name>
 			<defindex>1075</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Mochila</item_type_name>
+			<item_type_name>Calcetín</item_type_name>
 			<item_name>El Saco Petao de Navidad</item_name>
 			<item_description>Otorgado por fabricar la insignia de las rebajas de fin de año de Steam 2013.</item_description>
 			<proper_name>true</proper_name>
@@ -45992,6 +46022,11 @@ Las armas centinelas estarán inactivas durante 3 segundos tras la desactivació
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
 				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 			</attributes>
 		</item>
 		<item>
@@ -46196,7 +46231,7 @@ Las armas centinelas estarán inactivas durante 3 segundos tras la desactivació
 			<name>The Criminal Cloak</name>
 			<defindex>1094</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Capa</item_type_name>
+			<item_type_name>Manto</item_type_name>
 			<item_name>La Capa del Criminal</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -47817,6 +47852,11 @@ Un mayor nivel significa mayor posibilidad de encontrar patos.</item_description
 				</style>
 			</styles>
 			<attributes>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 				<attribute>
 					<name>display duck leaderboard</name>
 					<class>display_duck_leaderboard</class>

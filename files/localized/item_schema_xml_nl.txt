@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -2866,7 +2866,7 @@ Verwarmt ook soep.</item_description>
 			<name>Respectless Rubber Glove</name>
 			<defindex>102</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Handschoen</item_type_name>
 			<item_name>Respectloze Rubberen Handschoen</item_name>
 			<item_description>Het maakt niet uit hoezeer mensen je respecteren als je in de hens staat.</item_description>
 			<proper_name>false</proper_name>
@@ -2914,7 +2914,7 @@ Verwarmt ook soep.</item_description>
 			<name>Camera Beard</name>
 			<defindex>103</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Gezichtshaar</item_type_name>
+			<item_type_name>Camera</item_type_name>
 			<item_name>Camerabaard</item_name>
 			<item_description>Je vindt het toch niet erg als ik dit supergeheime document met mijn baard lees, of wel?</item_description>
 			<proper_name>false</proper_name>
@@ -2962,7 +2962,7 @@ Verwarmt ook soep.</item_description>
 			<name>Otolaryngologist&apos;s Mirror</name>
 			<defindex>104</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Hoofdspiegel</item_type_name>
 			<item_name>Otorinolaryngologenspiegel</item_name>
 			<item_description>Wij kunnen het ook niet uitspreken.</item_description>
 			<proper_name>false</proper_name>
@@ -3653,9 +3653,9 @@ Hij is zijn hoofd kwijt.</item_description>
 			<defindex>122</defindex>
 			<item_class>tf_wearable</item_class>
 			<item_type_name>CheatDetector</item_type_name>
-			<item_name>Your account has been flagged for circumventing the item distribution system. We have removed the items that were illegally obtained.
+			<item_name>Er is gesignaleerd dat met jouw account het distributiesysteem voor voorwerpen is omzeild. We hebben de voorwerpen die illegaal zijn verkregen, verwijderd.
 
-Future violations will result in the loss of all your items.</item_name>
+Bij verdere overtredingen verlies je al je voorwerpen.</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
 			<model_player></model_player>
@@ -3699,9 +3699,9 @@ Future violations will result in the loss of all your items.</item_name>
 			<defindex>123</defindex>
 			<item_class>tf_wearable</item_class>
 			<item_type_name>CheatDetector</item_type_name>
-			<item_name>Your account has been flagged for circumventing the item distribution system. We have removed all items in your inventory.
+			<item_name>Er is gesignaleerd dat met jouw account het distributiesysteem voor voorwerpen is omzeild. We hebben alle voorwerpen uit je voorraad verwijderd.
 
-Future violations may result in your account being disabled.</item_name>
+Bij verdere overtredingen wordt je account mogelijk geblokkeerd.</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
 			<model_player></model_player>
@@ -4987,7 +4987,7 @@ Sentry&apos;s zijn 3 seconden nadat ze niet meer bestuurd worden uitgeschakeld.<
 			<name>Engineer Welding Mask</name>
 			<defindex>148</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Masker</item_type_name>
+			<item_type_name>Schild</item_type_name>
 			<item_name>Laskap</item_name>
 			<item_description>Trek een neus naar de zon met een vlammenstroom wanneer de uv-stralen van je oogballen afstuiteren zonder schade aan te richten.</item_description>
 			<proper_name>false</proper_name>
@@ -5458,7 +5458,7 @@ Alt-vuur: Chocolade delen met een vriend (Kleine medikit)</item_description>
 			<item_class>tf_weapon_pistol</item_class>
 			<item_type_name>Pistool</item_type_name>
 			<item_name>De Lugermorph</item_name>
-			<item_description>The ultimate in semi-concealed weaponry. There&apos;s no question you need this gun, the only question is: where will you keep it?</item_description>
+			<item_description>Het ultieme in deels verborgen wapens. De vraag is niet of je dit wapen nodig hebt, maar waar je het verborgen houdt.</item_description>
 			<proper_name>true</proper_name>
 			<item_slot>secondary</item_slot>
 			<model_player>models/workshop/weapons/c_models/c_ttg_max_gun/c_ttg_max_gun.mdl</model_player>
@@ -5481,6 +5481,11 @@ Alt-vuur: Chocolade delen met een vriend (Kleine medikit)</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -5492,7 +5497,7 @@ Alt-vuur: Chocolade delen met een vriend (Kleine medikit)</item_description>
 			<item_class>tf_weapon_revolver</item_class>
 			<item_type_name>Revolver</item_type_name>
 			<item_name>De Grote Dood</item_name>
-			<item_description>Combines style with stopping power. Long exclusive to Freelance Police, now available for other blood-thirsty mercenaries.</item_description>
+			<item_description>Combineert stijl met kracht. Lang slechts beschikbaar voor privédetectives, maar nu ook beschikbaar voor andere bloeddorstige huurlingen.</item_description>
 			<proper_name>true</proper_name>
 			<item_slot>secondary</item_slot>
 			<model_player>models/workshop/weapons/c_models/c_ttg_sam_gun/c_ttg_sam_gun.mdl</model_player>
@@ -5525,7 +5530,7 @@ Alt-vuur: Chocolade delen met een vriend (Kleine medikit)</item_description>
 			<item_class>tf_wearable</item_class>
 			<item_type_name>Hoed</item_type_name>
 			<item_name>Max&apos; Afgehakte Hoofd</item_name>
-			<item_description>Expertly crafted headwear from cruelty-free farms in the Philippines. Hollowed-out skull casing wicks moisture away when in the heat of battle.</item_description>
+			<item_description>Deskundig gemaakt hoofddeksel afkomstig van diervriendelijke Filipijnse boerderijen. Het uitgeholde schedelomhulsel zorgt dat je hoofd in het heetst van de strijd droog blijft.</item_description>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
 			<model_player>models/player/items/Scout/Scout_ttg_max.mdl</model_player>
@@ -5591,6 +5596,11 @@ Alt-vuur: Chocolade delen met een vriend (Kleine medikit)</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -6072,7 +6082,7 @@ Dit is een partnerbespotting. Druk op de bespottingsknop om te starten of te sto
 			<name>Scout Whoopee Cap</name>
 			<defindex>174</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Kroon</item_type_name>
 			<item_name>Kroontjespet</item_name>
 			<item_description>Je moet echt een holbewoner zijn als je niet begrijpt dat deze pet het toppunt van stijl is voor de kritische tiener.</item_description>
 			<proper_name>false</proper_name>
@@ -6215,7 +6225,7 @@ Dit is een partnerbespotting. Druk op de bespottingsknop om te starten of te sto
 			<name>Engineer Earmuffs</name>
 			<defindex>178</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Koptelefoon</item_type_name>
 			<item_name>Veilig en Wel</item_name>
 			<item_description>Het wordt steeds moeilijker om de totale hoeveelheid draaibewegingen van een lichaam te berekenen als je door wapengekletter en rochelende doodsgeluiden wordt afgeleid. Bouw een betere en veiligere machine met de stilte van de Veilig en Wel!</item_description>
 			<proper_name>false</proper_name>
@@ -8976,7 +8986,7 @@ Verhoog het level door meer duels te winnen!</item_description>
 			<name>Old Guadalajara</name>
 			<defindex>247</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Sombrero</item_type_name>
 			<item_name>Oude Guadalajara</item_name>
 			<item_description>Deze hoed geeft elke situatie extra pit.</item_description>
 			<proper_name>false</proper_name>
@@ -9542,7 +9552,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Polycount Pin</name>
 			<defindex>262</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Badge</item_type_name>
+			<item_type_name>Community-medaille</item_type_name>
 			<item_name>Polycount-speld</item_name>
 			<item_description>Uitgereikt aan deelnemers van de Polycount-wedstrijd.</item_description>
 			<proper_name>false</proper_name>
@@ -9855,7 +9865,7 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 			<name>Halloween Mask - Scout</name>
 			<defindex>268</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Masker</item_type_name>
 			<item_name>Scoutmasker</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9896,7 +9906,7 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 			<name>Halloween Mask - Sniper</name>
 			<defindex>269</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Masker</item_type_name>
 			<item_name>Snipermasker</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9937,7 +9947,7 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 			<name>Halloween Mask - Soldier</name>
 			<defindex>270</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Masker</item_type_name>
 			<item_name>Soldiermasker</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9978,7 +9988,7 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 			<name>Halloween Mask - Demoman</name>
 			<defindex>271</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Masker</item_type_name>
 			<item_name>Demomanmasker</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10019,7 +10029,7 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 			<name>Halloween Mask - Medic</name>
 			<defindex>272</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Masker</item_type_name>
 			<item_name>Medicmasker</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10060,7 +10070,7 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 			<name>Halloween Mask - Heavy</name>
 			<defindex>273</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Masker</item_type_name>
 			<item_name>Heavymasker</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10101,7 +10111,7 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 			<name>Halloween Mask - Spy</name>
 			<defindex>274</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Masker</item_type_name>
 			<item_name>Spymasker</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10142,7 +10152,7 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 			<name>Halloween Mask - Engineer</name>
 			<defindex>275</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Masker</item_type_name>
 			<item_name>Engineermasker</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10183,7 +10193,7 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 			<name>Halloween Mask - Pyro</name>
 			<defindex>276</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Masker</item_type_name>
 			<item_name>Pyromasker</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10224,7 +10234,7 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 			<name>Halloween Mask - Saxton Hale</name>
 			<defindex>277</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Masker</item_type_name>
 			<item_name>Saxton Hale-masker</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10779,7 +10789,7 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 			<name>Horrific Headsplitter</name>
 			<defindex>291</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Hoofdpijn</item_type_name>
 			<item_name>Gruwelijke Hoofdsplijter</item_name>
 			<item_description>Wanneer je zo&apos;n hoofddeksel draagt, kan je het beste voor alles open staan.</item_description>
 			<proper_name>false</proper_name>
@@ -10824,7 +10834,7 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 			<name>Poker Visor</name>
 			<defindex>292</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Vizier</item_type_name>
 			<item_name>Zonneklep van de Deler</item_name>
 			<item_description>Probeer Sasha niet te overbluffen.</item_description>
 			<proper_name>false</proper_name>
@@ -10871,7 +10881,7 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 			<item_class>tf_weapon_pistol</item_class>
 			<item_type_name>Pistool</item_type_name>
 			<item_name>De Lugermorph</item_name>
-			<item_description>The ultimate in semi-concealed weaponry. There&apos;s no question you need this gun, the only question is: where will you keep it?</item_description>
+			<item_description>Het ultieme in deels verborgen wapens. De vraag is niet of je dit wapen nodig hebt, maar waar je het verborgen houdt.</item_description>
 			<proper_name>true</proper_name>
 			<item_slot>secondary</item_slot>
 			<model_player>models/workshop/weapons/c_models/c_ttg_max_gun/c_ttg_max_gun.mdl</model_player>
@@ -10894,6 +10904,11 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -11118,7 +11133,7 @@ diegenen die zich in de Ooglander bevinden.</item_description>
 			<name>Camera Helm</name>
 			<defindex>302</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoeden</item_type_name>
+			<item_type_name>Camera</item_type_name>
 			<item_name>Veldcamera</item_name>
 			<item_description>Ik ben de schrijver, de regisseur, en de ster.</item_description>
 			<proper_name>false</proper_name>
@@ -11319,7 +11334,7 @@ Dit wapen zal automatisch herladen terwijl het niet in gebruik is</item_descript
 			<name>Scotch Bonnet</name>
 			<defindex>306</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoeden</item_type_name>
+			<item_type_name>Helm</item_type_name>
 			<item_name>Schotse Beschermkap</item_name>
 			<item_description>Laat die idioten je je goede oog niet afnemen!</item_description>
 			<proper_name>false</proper_name>
@@ -11962,7 +11977,7 @@ Wie heeft er nou brood nodig?</item_description>
 			<name>Prancer&apos;s Pride</name>
 			<defindex>318</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Gewei</item_type_name>
 			<item_name>Huppelaars Trots</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12771,7 +12786,7 @@ Wie heeft er nou brood nodig?</item_description>
 			<name>KF Pyro Tie</name>
 			<defindex>336</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Stropdas</item_type_name>
 			<item_name>Beursmakers Sjaal</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12905,7 +12920,7 @@ Wie heeft er nou brood nodig?</item_description>
 			<name>Exquisite Rack</name>
 			<defindex>339</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Cosmetisch voorwerp</item_type_name>
+			<item_type_name>Gewei</item_type_name>
 			<item_name>Uitmuntend Rek</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13042,7 +13057,7 @@ Wie heeft er nou brood nodig?</item_description>
 			<name>Prince Tavish&apos;s Crown</name>
 			<defindex>342</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Kroon</item_type_name>
 			<item_name>Prins Tavishs Kroon</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13321,7 +13336,7 @@ Wie heeft er nou brood nodig?</item_description>
 			<item_class>tf_weapon_fireaxe</item_class>
 			<item_type_name>RIFT-vuurbijl</item_type_name>
 			<item_name>Geslepen Vulkaanfragment</item_name>
-			<item_description>Improves upon Mother Nature&apos;s original design for volcanos by increasing portability. Modern science is unable to explain exactly where the lava is coming from.</item_description>
+			<item_description>Verbetert Moeder Natuurs originele ontwerp voor vulkanen door de draagbaarheid te vergroten. De moderne wetenschap kan niet verklaren waar de lava precies vandaan komt.</item_description>
 			<proper_name>false</proper_name>
 			<item_slot>melee</item_slot>
 			<model_player>models/workshop/weapons/c_models/c_rift_fire_axe/c_rift_fire_axe.mdl</model_player>
@@ -14707,7 +14722,7 @@ en het andere op de rest.</item_description>
 			<name>Reggaelator</name>
 			<defindex>390</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Haar</item_type_name>
 			<item_name>Reggaelator</item_name>
 			<item_description>Alles komt helemaal goed.</item_description>
 			<proper_name>false</proper_name>
@@ -15494,8 +15509,8 @@ en het andere op de rest.</item_description>
 			<item_class>tf_wearable_demoshield</item_class>
 			<item_type_name>Schild</item_type_name>
 			<item_name>Het Schitterende Scherm</item_name>
-			<item_description>Alt-Fire: Charge toward your enemies and remove debuffs.
-Gain a critical melee strike after impacting an enemy at distance.</item_description>
+			<item_description>Alt-vuur: Storm op je vijanden af en verwijder debuffs.
+Als je een vijand op lange afstand raakt, deel je een meleevoltreffer uit.</item_description>
 			<proper_name>true</proper_name>
 			<item_slot>secondary</item_slot>
 			<model_player>models/workshop/weapons/c_models/c_persian_shield/c_persian_shield.mdl</model_player>
@@ -15616,7 +15631,7 @@ Gain a critical melee strike after impacting an enemy at distance.</item_descrip
 			<name>Benefactor&apos;s Kanmuri</name>
 			<defindex>409</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Kroon</item_type_name>
 			<item_name>Weldoeners Kanmuri</item_name>
 			<item_description>Ondersteunt de noodhulp bij de ramp in Japan</item_description>
 			<proper_name>false</proper_name>
@@ -15662,7 +15677,7 @@ Gain a critical melee strike after impacting an enemy at distance.</item_descrip
 			<name>Mangnanimous Monarch</name>
 			<defindex>410</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Kroon</item_type_name>
 			<item_name>Grootmoedige Monarch</item_name>
 			<item_description>Ondersteunt de noodhulp bij de ramp in Japan</item_description>
 			<proper_name>false</proper_name>
@@ -16821,8 +16836,8 @@ Vossler Industries Natuurlijk Kunstmatig-Visachtig Voedselproduct</item_descript
 			<item_class>no_entity</item_class>
 			<item_type_name>Speciale bespotting</item_type_name>
 			<item_name>Bespotting: De Visie van de Regisseur</item_name>
-			<item_description>All Class Taunt
-Equip this item in a Taunt Slot. Activate to tell your victims you are making a Replay of their pathetic demise to share with everyone.</item_description>
+			<item_description>Bespotting voor alle klassen
+Plaats dit voorwerp in een bespottingsvak. Activeer het om je slachtoffers duidelijk te maken dat je een herhaling maakt van hun gê­nan­te afgang die je met iedereen gaat delen.</item_description>
 			<proper_name>false</proper_name>
 			<item_slot>taunt</item_slot>
 			<model_player>null</model_player>
@@ -16858,7 +16873,7 @@ Equip this item in a Taunt Slot. Activate to tell your victims you are making a 
 			<name>Lord Cockswain&apos;s Pith Helmet</name>
 			<defindex>439</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoeden</item_type_name>
+			<item_type_name>Helm</item_type_name>
 			<item_name>Lord Cockswains Merghelm</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -20128,8 +20143,8 @@ OH GOD HET ZIT AAN Z&apos;N HOOFD VASTGESCHROEFD!</item_description>
 			<image_inventory>backpack/player/items/soldier/ro_helmet</image_inventory>
 			<min_ilevel>10</min_ilevel>
 			<max_ilevel>10</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.77decfd553bf7f92b6dee93659d74d05746bf50d.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.3cd35448abe2f1cd575ee4dcede76d2998a19fae.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.16819575fb33093467434cbf0df5a04c9775b59b.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.55d8ebcc2dd316618b5e4af0bec3a6b531b1bea3.png</image_url_large>
 			<drop_type>drop</drop_type>
 			<craft_class>hat</craft_class>
 			<craft_material_type>hat</craft_material_type>
@@ -20366,7 +20381,7 @@ OH GOD HET ZIT AAN Z&apos;N HOOFD VASTGESCHROEFD!</item_description>
 			<name>Belltower Spec Ops</name>
 			<defindex>521</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Bivakmuts</item_type_name>
 			<item_name>De Nanobalaclava</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -20844,7 +20859,7 @@ Gamescom 2011</item_description>
 			<name>Sniper&apos;s Snipin&apos; Glass</name>
 			<defindex>534</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Bril</item_type_name>
 			<item_name>Snipers Sluipschutterskijker</item_name>
 			<item_description>DOTA 2 International-kampioenschap
 Gamescom 2011</item_description>
@@ -21272,7 +21287,7 @@ Gamescom 2011</item_description>
 			<name>Hair of the Dog</name>
 			<defindex>543</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Haar</item_type_name>
 			<item_name>Het Haar van de Hond</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21324,7 +21339,7 @@ Gamescom 2011</item_description>
 			<name>Scottish Snarl</name>
 			<defindex>544</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Masker</item_type_name>
 			<item_name>De Schotse Snauw</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21376,7 +21391,7 @@ Gamescom 2011</item_description>
 			<name>Pickled Paws</name>
 			<defindex>545</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Schoenen</item_type_name>
 			<item_name>De Gepekelde Poten</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21480,7 +21495,7 @@ Gamescom 2011</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Omslagdoek</item_type_name>
 			<item_name>B-ankh!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21532,7 +21547,7 @@ Gamescom 2011</item_description>
 			<name>Futankhamun</name>
 			<defindex>548</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Schoenen</item_type_name>
 			<item_name>De Futankhamun</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21584,7 +21599,7 @@ Gamescom 2011</item_description>
 			<name>Blazing Bull</name>
 			<defindex>549</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Hoorns</item_type_name>
 			<item_name>De Brandende Bul</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21636,7 +21651,7 @@ Gamescom 2011</item_description>
 			<name>Fallen Angel</name>
 			<defindex>550</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Vleugels</item_type_name>
 			<item_name>De Gevallen Engel</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21740,7 +21755,7 @@ Gamescom 2011</item_description>
 			<name>Einstein</name>
 			<defindex>552</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Haar</item_type_name>
 			<item_name>De Einstein</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21792,7 +21807,7 @@ Gamescom 2011</item_description>
 			<name>Dr. Gogglestache</name>
 			<defindex>553</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Bril</item_type_name>
 			<item_name>Dr. Kijkersnor</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21844,7 +21859,7 @@ Gamescom 2011</item_description>
 			<name>Emerald Jarate</name>
 			<defindex>554</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Rugzak</item_type_name>
 			<item_name>De Smaragdenjarate</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22000,7 +22015,7 @@ Gamescom 2011</item_description>
 			<name>Shoestring Budget</name>
 			<defindex>557</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Schoenen</item_type_name>
 			<item_name>Het Veterbudget</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22104,7 +22119,7 @@ Gamescom 2011</item_description>
 			<name>Griffin&apos;s Gog</name>
 			<defindex>559</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Bril</item_type_name>
 			<item_name>Griffins Kijker</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22312,7 +22327,7 @@ Gamescom 2011</item_description>
 			<name>Steel-Toed Stompers</name>
 			<defindex>563</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Schoenen</item_type_name>
 			<item_name>De Stalen Neuzenstampers</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22416,7 +22431,7 @@ Gamescom 2011</item_description>
 			<name>Silver Bullets</name>
 			<defindex>565</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Decoratieve Kogels</item_type_name>
 			<item_name>Zilveren Kogels</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22572,7 +22587,7 @@ Gamescom 2011</item_description>
 			<name>Frontier Flyboy</name>
 			<defindex>568</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Vleugels</item_type_name>
 			<item_name>De Grensvlieger</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22624,7 +22639,7 @@ Gamescom 2011</item_description>
 			<name>Legend of Bugfoot</name>
 			<defindex>569</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Schoenen</item_type_name>
 			<item_name>De Legende van Bugfoot</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -23636,7 +23651,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Hairpiece</name>
 			<defindex>590</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Gezichtshaar</item_type_name>
+			<item_type_name>Haar</item_type_name>
 			<item_name>De Slimmerikentoupet</item_name>
 			<item_description>Een wiskunde-verbeterende toupet die streeft om de zintuigen van elke ziel te verhogen, of het nou een rustige heer is die zoiets verdient of het een walgelijke teler van de aarde is voor wie een pak slaag niet onrechtvaardigd zou zijn.</item_description>
 			<proper_name>true</proper_name>
@@ -24884,7 +24899,7 @@ Dit bevat een gratis monster van onze herfstcollectie en kan worden geopend vanu
 			<name>The Hot Dogger</name>
 			<defindex>614</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Vleesproduct</item_type_name>
 			<item_name>De Hotdogger</item_name>
 			<item_description>Er was een vreselijke explosie bij de hotdogfabriek! Dat is wat je mensen kunt vertellen, en zij zullen je geloven omdat je eruit zult zien als een hotdogexpert.</item_description>
 			<proper_name>true</proper_name>
@@ -25481,7 +25496,7 @@ Zelfgekozen decals kunnen op dit voorwerp gebruikt worden.</item_description>
 			<name>The Flamboyant Flamenco</name>
 			<defindex>627</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Sombrero</item_type_name>
 			<item_name>De Flamboyante Flamenco</item_name>
 			<item_description>Help je vijanden de Dag van de Doden te vieren door deze hoed te dragen en ze dan te doden.</item_description>
 			<proper_name>true</proper_name>
@@ -26057,7 +26072,7 @@ Zelfgekozen decals kunnen op dit voorwerp gebruikt worden.</item_description>
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Shirt</item_type_name>
+			<item_type_name>Bow Tie</item_type_name>
 			<item_name>Dr. Whoa</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -26305,7 +26320,7 @@ Zelfgekozen decals kunnen op dit voorwerp gebruikt worden.</item_description>
 			<name>The Head Warmer</name>
 			<defindex>644</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Kap</item_type_name>
 			<item_name>De Kopwarmer</item_name>
 			<item_description>De isolator van deze verbrandingsoven houdt je hoofd op een perfecte 40 graden, terwijl het de hallucinaties, die je krijgt door een hoed te dragen die langzaam je hersenen kookt, dempt.</item_description>
 			<proper_name>true</proper_name>
@@ -26450,6 +26465,11 @@ Zelfgekozen decals kunnen op dit voorwerp gebruikt worden.</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -26788,7 +26808,7 @@ Zelfgekozen decals kunnen op dit voorwerp gebruikt worden.</item_description>
 			<name>The Bootie Time</name>
 			<defindex>653</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kleding</item_type_name>
+			<item_type_name>Laarzen</item_type_name>
 			<item_name>De Voetjestijd</item_name>
 			<item_description>Jij dasher! Jij dancer! Jij prancer! Jij VIXEN! Trek de slee van de Kerstman helemaal alleen, jij kleine sexy man.</item_description>
 			<proper_name>true</proper_name>
@@ -30812,7 +30832,7 @@ Hier gaan koppen rollen.</item_description>
 			<name>The Toss-Proof Towel</name>
 			<defindex>757</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kleding</item_type_name>
+			<item_type_name>Handdoek</item_type_name>
 			<item_name>De Trainingshanddoek</item_name>
 			<item_description>Zorg ervoor dat je nooit de handdoek in de ring gooit, zelfs per ongeluk, door &apos;m lekker dicht bij je te houden, zodat ie niet als een angsthaas weg kan rennen om zich over te geven wanneer je niet oplet.</item_description>
 			<proper_name>true</proper_name>
@@ -30949,7 +30969,7 @@ Hier gaan koppen rollen.</item_description>
 			<name>The Front Runner</name>
 			<defindex>760</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Hoofdband</item_type_name>
 			<item_name>De Voorloper</item_name>
 			<item_description>Deze herdenkingszweetband is een liefhebbend eerbetoon aan de helden – en we gebruiken dat woord niet zomaar – die hun levens leefden als zwetende kaarsen in de wind.</item_description>
 			<proper_name>true</proper_name>
@@ -31661,6 +31681,11 @@ Hier gaan koppen rollen.</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -32125,7 +32150,7 @@ Hier gaan koppen rollen.</item_description>
 			<name>The Business Casual</name>
 			<defindex>782</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Shirt</item_type_name>
+			<item_type_name>Pak</item_type_name>
 			<item_name>De Kantoorkledij</item_name>
 			<item_description>Het is aan de voorkant formeel zakelijk, en aan de achterkant is het ook formeel zakelijk. Kijk nu naar de zijkanten. Jawel. Daar is het ook formeel zakelijk. Zorg voor alle formeel zakelijke zaken met dit knooploze jasje.</item_description>
 			<proper_name>true</proper_name>
@@ -32238,7 +32263,7 @@ Hier gaan koppen rollen.</item_description>
 			<name>The Idea Tube</name>
 			<defindex>784</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Rugzak</item_type_name>
+			<item_type_name>Blauwdrukken</item_type_name>
 			<item_name>De Ideeëntube</item_name>
 			<item_description>Deze beeldschone leren cilinder is op elke manier beter dan het dagboek. Heb je geheime gedachten? Schrijf ze op, prop ze in elkaar, en steek ze in de tube. Het is ook ongelooflijk makkelijk om een gedachte te vinden wanneer je &apos;m nodig hebt. Gewoon de tube leegmaken en daar zijn ze allemaal. Er staat dan maar één simpele ontpropping tussen jou en het herinneren van die gedachte.</item_description>
 			<proper_name>true</proper_name>
@@ -32287,7 +32312,7 @@ Hier gaan koppen rollen.</item_description>
 			<name>Robot Chicken Hat</name>
 			<defindex>785</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Cosmetische augmentatie</item_type_name>
 			<item_name>Robot Chicken-hoed</item_name>
 			<item_description>Waarom stak de kip ECHT de weg over? Om door een auto geraakt te worden, door een gekke geleerde ontvoerd te worden en in een angstaanjagende cyborg die je op je hoofd kan dragen gestransformeerd te worden. Dus wanneer je de volgende keer die grap hoort, vertel die grappenmaker dan de waarheid - jij hebt hier de FEITEN.</item_description>
 			<proper_name>false</proper_name>
@@ -33862,7 +33887,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Russian Rocketeer</name>
 			<defindex>820</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Rugzak</item_type_name>
+			<item_type_name>Benzinetank</item_type_name>
 			<item_name>De Russische Raketheld</item_name>
 			<item_description>Het nieuwste van het nieuwste in ruimteprimaten-voortstuwing. Deze jetpack is exclusief door apen getest! We kunnen niet genoeg benadrukken hoe weinig menselijke vliegtests we hebben uitgevoerd met dit product!</item_description>
 			<proper_name>true</proper_name>
@@ -33967,7 +33992,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Pocket Purrer</name>
 			<defindex>823</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Buidel</item_type_name>
+			<item_type_name>Zakmaatje</item_type_name>
 			<item_name>De Mini-Miauwer</item_name>
 			<item_description>Onbekend feitje: katten zijn fantastische ingenieurs. Vraag er maar over de volgende keer dat je er eentje ziet. Als je geen kats spreekt, &quot;miauw&quot; betekent &quot;die console is afgebogen over die dwarsbalk van type G&quot;. Het zal dat waarschijnlijk erg vaak zeggen.</item_description>
 			<proper_name>true</proper_name>
@@ -34021,7 +34046,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Koala Compact</name>
 			<defindex>824</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Buidel</item_type_name>
+			<item_type_name>Zakmaatje</item_type_name>
 			<item_name>De Compacte Koala</item_name>
 			<item_description>Kijk toe terwijl je vijanden in elkaar krimpen van angst wanneer ze deze kleine koala zien! Hoor ze gillen om zijn huiveringwekkende kleine hoed! Ruik ze bibberen over hoe onmogelijk klein hij is! Waarschuwing: Je zult misschien zelf de angst niet aankunnen!</item_description>
 			<proper_name>true</proper_name>
@@ -34181,7 +34206,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Track Terrorizer</name>
 			<defindex>827</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Shirt</item_type_name>
+			<item_type_name>Jas</item_type_name>
 			<item_name>De Baanterrorist</item_name>
 			<item_description>Tijdens een korte periode op de middelbare school sloot de Scout zich aan bij het atletische team, als deel van een van zijn vele plannen om meisjes te versieren. Hij werd na drie dagen uit het team geschopt toen iedereen zich realiseerde dat hij 23 jaar oud was en ook niet op hun school zat.</item_description>
 			<proper_name>true</proper_name>
@@ -35076,7 +35101,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Tin Pot</name>
 			<defindex>844</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Helm</item_type_name>
 			<item_name>De Tinnen Pot</item_name>
 			<item_description>Het geweldige aan deze helm is dat ie kogels tegenhoudt (nietes)! Kijk er eens naar - het is gemaakt van robotmetaal! Kogels kunnen niet door robotmetaal heengaan (echt wel)! Er is geen enkele manier waarop je letsel kunt ontvangen terwijl je deze helm draagt (die is er zeker wel).</item_description>
 			<proper_name>true</proper_name>
@@ -35272,7 +35297,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Tin-1000</name>
 			<defindex>848</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Helm</item_type_name>
 			<item_name>De Tin-1000</item_name>
 			<item_description>Vallen mensen je lastig terwijl je probeert te werken? Draag de Tin-1000, staar zonder te knipperen met je zielloze, rode robotogen, en kijk toe hoe ze uit angst wegslinken. Het is een geweldige manier om je vriendenkring wat kleiner te maken - snel!</item_description>
 			<proper_name>true</proper_name>
@@ -35499,7 +35524,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>Area 451</name>
 			<defindex>854</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Masker</item_type_name>
 			<item_name>Area 451</item_name>
 			<item_description>Als aliens ooit Badlands zouden binnendringen en hun speciale alienkrachten zouden gebruiken om al onze hoofden op alienhoofden te doen lijken, is dit een wetenschappelijk nauwkeurige vertegenwoordiging van hoe Pyro er dan zou uitzien. We hebben geprobeerd soortgelijke voorbeelden te maken voor de rest van het TF-team, maar we hadden er eentje van de Heavy afgemaakt en konden niet lang genoeg stoppen met huilen en overgeven om de rest te doen.</item_description>
 			<proper_name>false</proper_name>
@@ -35880,6 +35905,11 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -36518,7 +36548,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Foppish Physician</name>
 			<defindex>878</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kleding</item_type_name>
+			<item_type_name>Uniform</item_type_name>
 			<item_name>De Verwaande Verpleger</item_name>
 			<item_description>Of je nou in een schedel aan het boren bent om de ziektegeesten eruit te laten of genoeg bloedzuigers aan een patiënt aan het vastmaken bent dat ze door bloedarmoede flauwvallen voordat je ook maar één verdacht uitziend ledemaat af kan zagen, dit elegante, geplooide shirt en bijbehorende mantel zullen je patiënten verzekeren dat ze aan het juiste adres zijn voor hun compleet gestoorde gevaarlijke 18e-eeuwse medicijnen.</item_description>
 			<proper_name>true</proper_name>
@@ -36575,7 +36605,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Distinguished Rogue</name>
 			<defindex>879</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kleding</item_type_name>
+			<item_type_name>Uniform</item_type_name>
 			<item_name>De Statige Schurk</item_name>
 			<item_description>Deze jas doet zo veel van het zware werk dat er nodig is om je op een geraffineerde spion te doen lijken, dat je zelfs helemaal niks anders aan hoeft te trekken. Kijk die hoofden maar omdraaien de volgende keer dat je compleet naakt met je jas op een deftig gala bent. Zo jaloers. En die gozer die de politie belt? Is HIJ jaloers? Jazeker.</item_description>
 			<proper_name>true</proper_name>
@@ -38238,7 +38268,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Scarecrow</name>
 			<defindex>919</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Kostuumonderdeel</item_type_name>
 			<item_name>De Vogelverschrikker</item_name>
 			<item_description>Heb je een vogelverschrikker nodig maar heb je nog maar weinig hout en stro? Waarom pak je de Spy niet, naai je z&apos;n mond dicht, geef je hem knopen als ogen, en steek je &apos;m in je maïsveld? Hij vindt het vast niet erg. Iedereen houd van maïs.</item_description>
 			<proper_name>true</proper_name>
@@ -38330,7 +38360,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Executioner</name>
 			<defindex>921</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Kap</item_type_name>
 			<item_name>De Beul</item_name>
 			<item_description>Er komt meer kijken bij het zijn van een beul dan alleen maar mensen vermoorden. Soms mag je ze ook eerst martelen. Tip: Als je dingen wat interessanter wilt maken, waarom martel je ze dan niet totdat ze het geheime woord gillen? (Hint: het geheime woord is &quot;vrijheid&quot;.)</item_description>
 			<proper_name>true</proper_name>
@@ -38582,7 +38612,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Zipperface</name>
 			<defindex>926</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Wond</item_type_name>
 			<item_name>Het Ritsgezicht</item_name>
 			<item_description>&quot;Papa, hoe ziet je schedel eruit?&quot; &quot;Ik denk dat we dat nooit te weten zullen komen, dankzij mijn stomme gezicht.&quot; Pow-zoop! Ritsgezicht! Zie er nooit meer als idioot uit voor je kinderen!</item_description>
 			<proper_name>true</proper_name>
@@ -38827,7 +38857,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Grand Duchess Fairy Wings</name>
 			<defindex>931</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Vleugels</item_type_name>
 			<item_name>De Feeënvleugels van de Groothertogin</item_name>
 			<item_description>Vier het leven van groothertogin Anastasia Nikolaevna met dit historische kostuum. Dit is een replica van de feeënvleugels die ze droeg terwijl ze vanaf haar honderd meter hoge snoeptroon Rusland bestuurde.</item_description>
 			<proper_name>true</proper_name>
@@ -38877,7 +38907,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Grand Duchess Tiara</name>
 			<defindex>932</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostuumonderdeel</item_type_name>
+			<item_type_name>Kroon</item_type_name>
 			<item_name>De Tiara van de Groothertogin</item_name>
 			<item_description>Vier het leven van groothertogin Anastasia Nikolaevna met dit historische kostuum. Dit is een replica van de tiara die ze droeg terwijl ze vanaf haar honderd meter hoge snoeptroon Rusland bestuurde.</item_description>
 			<proper_name>true</proper_name>
@@ -39121,7 +39151,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Wraith Wrap</name>
 			<defindex>937</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kleding</item_type_name>
+			<item_type_name>Kap</item_type_name>
 			<item_name>De Klopgeestkap</item_name>
 			<item_description>Het perfecte accessoire om anoniem te blijven terwijl je ringen jat van dwergen.</item_description>
 			<proper_name>true</proper_name>
@@ -39168,7 +39198,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Coffin Kit</name>
 			<defindex>938</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Rugzak</item_type_name>
+			<item_type_name>Doodskist</item_type_name>
 			<item_name>De Kistenkit</item_name>
 			<item_description>Deze handige laatste hulp-kit verschilt van anderen noodpakketten omdat hij er correct van uit gaat dat, wanneer je in een overlevingssituatie verkeert, je dood gaat. Je hoeft alleen maar aan het touwtje te trekken om de miniatuurkist op te blazen tot eentje van de standaard lijkengrootte, waar je recht in kan sterven.</item_description>
 			<proper_name>true</proper_name>
@@ -39550,7 +39580,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Siberian Sophisticate</name>
 			<defindex>946</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Shirt</item_type_name>
+			<item_type_name>Pak</item_type_name>
 			<item_name>De Slimme Siberiaan</item_name>
 			<item_description>Het shirt en de stropdas laten vijanden weten dat jij één en al zakelijkheid bent. Het vest met korte mouwen vertelt ze echter dat jij het type zakenman bent dat geen jasje kan vinden die al jouw enorme geweren bedekt.</item_description>
 			<proper_name>true</proper_name>
@@ -40990,7 +41020,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>Der Wintermantel</name>
 			<defindex>978</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kleding</item_type_name>
+			<item_type_name>Jas</item_type_name>
 			<item_name>Der Wintermantel</item_name>
 			<item_description>Deze van bont gemaakte jas/sweater-combinatie komt met de garantie van Mann Co. dat, net zoals al onze producten, minstens drie beschermde diersoorten uitstierven tijdens het maken van dit product. Opmerking: bont is synthetisch.</item_description>
 			<proper_name>false</proper_name>
@@ -41152,7 +41182,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Cold Killer</name>
 			<defindex>981</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Kap</item_type_name>
 			<item_name>De Koele Killer</item_name>
 			<item_description>Smelt weg in de winterachtige schaduwen met de Koele Killer, ervan uitgaand dat de schaduwen een mengeling zijn van wit, rood, bruin en kaki.</item_description>
 			<proper_name>true</proper_name>
@@ -41433,7 +41463,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>The Mutton Mann</name>
 			<defindex>986</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Haar</item_type_name>
+			<item_type_name>Gezichtshaar</item_type_name>
 			<item_name>De Bakkebaardenbink</item_name>
 			<item_description>Geniet van het allerbeste van de negentiende eeuwse gezichtshaarmode met deze schitterende, gezichtsomhelzende bakkebaarden. Er zit achter deze jongens geen vet, dames - maar wel erg veel spieren.</item_description>
 			<proper_name>true</proper_name>
@@ -41782,7 +41812,7 @@ Alt-vuur: Laat een luchtstoot los die vijanden en projectielen wegduwt en brande
 			<name>Antlers</name>
 			<defindex>993</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Cosmetisch voorwerp</item_type_name>
+			<item_type_name>Gewei</item_type_name>
 			<item_name>Gewei</item_name>
 			<item_description>Geef je vijanden dit feestseizoen het geschenk van aarzeling, en wanneer ze stoppen om te denken, &quot;is dat een schattig rendiertje, of-&quot; KA-BLAM! Dood.</item_description>
 			<proper_name>false</proper_name>
@@ -43159,7 +43189,7 @@ Gebruik de onheilige kracht van de Duistere (Yngwie Malmsteen) en verpletter je 
 			<name>The Pounding Father</name>
 			<defindex>1018</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Haar</item_type_name>
 			<item_name>De Slaande Grondlegger</item_name>
 			<item_description>Heavy kan niet liegen. Heavy is eerste president van Verenigde Staten. Van kleine baby&apos;s verpletteren.</item_description>
 			<proper_name>true</proper_name>
@@ -43785,7 +43815,7 @@ Gebruik de onheilige kracht van de Duistere (Yngwie Malmsteen) en verpletter je 
 			<name>The Necronomicrown</name>
 			<defindex>1031</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Kroon</item_type_name>
 			<item_name>De Necronomikroon</item_name>
 			<item_description>Net als alle identieke tweelingen ben je geboren uit een cyste in de nek van je broer of zus, tot een kwaadaardig hoofd gegroeid, en uiteindelijk van je tweeling afgeworpen met je eigen exact hetzelfde lichaam. En nu weten jullie niet wie wie is! Laat dat raden achterwege met deze identificerende demonische schedelkroon.</item_description>
 			<proper_name>true</proper_name>
@@ -44086,7 +44116,7 @@ aan maximaal 23 andere mensen op de server!</item_description>
 			<name>The Breather Bag</name>
 			<defindex>1038</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Masker</item_type_name>
 			<item_name>De Ademzak</item_name>
 			<item_description>Sinds de uitvinding van de afvalzak heeft de mensheid het al over hun hoofd willen plaatsen. Tot nu betekende dit meestal onmiddellijke verstikking. TOT NU! Plastic zak over je hoofd? Lucht ademen? Dankzij de genieën van GezichtZakGat Co. hoef je niet te kiezen.</item_description>
 			<proper_name>true</proper_name>
@@ -44183,7 +44213,7 @@ aan maximaal 23 andere mensen op de server!</item_description>
 			<name>The Bacteria Blocker</name>
 			<defindex>1040</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hoed</item_type_name>
+			<item_type_name>Kap</item_type_name>
 			<item_name>De Bacterieblokkeerder</item_name>
 			<item_description>Het menselijke gezicht is de afvalbak van de natuur. Alles van speeksel (tongzoenen) tot vet (motorreparaties) tot brokken gedeeltelijk opgegeten vlees (eten) tot gif (voedsel proeven voor koningen) kan op het gemiddelde (jouw) gezicht gevonden worden. Houd het een klein beetje minder vies met de Bacterieblokkeerder.</item_description>
 			<proper_name>true</proper_name>
@@ -45146,7 +45176,7 @@ Rust het uit om spreuken op te pakken en af te vuren.</item_description>
 			<name>The War on Smissmas Battle Socks</name>
 			<defindex>1074</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Decoratieve Bommen</item_type_name>
+			<item_type_name>Sokken</item_type_name>
 			<item_name>De Smissmas-oorlog gevechtssokken</item_name>
 			<item_description>Verkregen door het ontwerpen van de Steam-feestdagenuitverkoop 2013-badge.</item_description>
 			<proper_name>true</proper_name>
@@ -45198,7 +45228,7 @@ Rust het uit om spreuken op te pakken en af te vuren.</item_description>
 			<name>The Sack Fulla Smissmas</name>
 			<defindex>1075</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Rugzak</item_type_name>
+			<item_type_name>Kous</item_type_name>
 			<item_name>De zak vol Smissmas</item_name>
 			<item_description>Verkregen door het ontwerpen van de Steam-feestdagenuitverkoop 2013-badge.</item_description>
 			<proper_name>true</proper_name>
@@ -45930,7 +45960,7 @@ Sentry&apos;s zijn 3 seconden nadat ze niet meer bestuurd worden uitgeschakeld.<
 					<name>Kogels</name>
 				</style>
 				<style>
-					<name>Geen kogels</name>
+					<name>Geen Kogels</name>
 					<additional_hidden_bodygroups>
 						<bullets>1</bullets>
 					</additional_hidden_bodygroups>
@@ -45997,6 +46027,11 @@ Sentry&apos;s zijn 3 seconden nadat ze niet meer bestuurd worden uitgeschakeld.<
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -46202,7 +46237,7 @@ Sentry&apos;s zijn 3 seconden nadat ze niet meer bestuurd worden uitgeschakeld.<
 			<name>The Criminal Cloak</name>
 			<defindex>1094</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Cape</item_type_name>
+			<item_type_name>Verhulling</item_type_name>
 			<item_name>De Misdadige Mantel</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -46965,7 +47000,7 @@ Dit is een partnerbespotting. Druk op de bespottingsknop om te wisselen.</item_d
 			<defindex>1108</defindex>
 			<item_class>no_entity</item_class>
 			<item_type_name>Speciale bespotting</item_type_name>
-			<item_name>Taunt: Buy a Life</item_name>
+			<item_name>Bespotting: Koop een Leven</item_name>
 			<item_description>Spy-bespotting</item_description>
 			<proper_name>false</proper_name>
 			<item_slot>taunt</item_slot>
@@ -47821,6 +47856,11 @@ Hogere levels geven meer eendenvondsten.</item_description>
 				</style>
 			</styles>
 			<attributes>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 				<attribute>
 					<name>display duck leaderboard</name>
 					<class>display_duck_leaderboard</class>

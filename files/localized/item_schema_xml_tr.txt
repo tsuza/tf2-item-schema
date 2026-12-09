@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -2866,7 +2866,7 @@ Ayrıca çorba ısıtır.</item_description>
 			<name>Respectless Rubber Glove</name>
 			<defindex>102</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Eldiven</item_type_name>
 			<item_name>Acınası Plastik Eldiven</item_name>
 			<item_description>Alev alev yanmaya başladıklarında insanların sana ne kadar saygı duyduğunun pek bir önemi kalmaz.</item_description>
 			<proper_name>false</proper_name>
@@ -2914,7 +2914,7 @@ Ayrıca çorba ısıtır.</item_description>
 			<name>Camera Beard</name>
 			<defindex>103</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sakal</item_type_name>
+			<item_type_name>Kamera</item_type_name>
 			<item_name>Kamera Sakal</item_name>
 			<item_description>Bu çok gizli belgeyi sakalımla okumamın sakıncası yok değil mi?</item_description>
 			<proper_name>false</proper_name>
@@ -2962,7 +2962,7 @@ Ayrıca çorba ısıtır.</item_description>
 			<name>Otolaryngologist&apos;s Mirror</name>
 			<defindex>104</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Head Mirror</item_type_name>
 			<item_name>Otolaringolojist Aynası</item_name>
 			<item_description>Nasıl telaffuz edilir biz de bilmiyoruz.</item_description>
 			<proper_name>false</proper_name>
@@ -4986,7 +4986,7 @@ Taretin kontrolü bırakıldığında 3 saniyeliğine devre dışı kalır.</ite
 			<name>Engineer Welding Mask</name>
 			<defindex>148</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Maske</item_type_name>
+			<item_type_name>Kalkanı</item_type_name>
 			<item_name>Kaynak Maskesi</item_name>
 			<item_description>UV ışınları gözünüzden zararsızca yansırken güneş ile dalga geçin.</item_description>
 			<proper_name>false</proper_name>
@@ -5480,6 +5480,11 @@ Alternatif atış: Çikolatayı bir arkadaşınla paylaş (Küçük Sağlık Kit
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -5590,6 +5595,11 @@ Alternatif atış: Çikolatayı bir arkadaşınla paylaş (Küçük Sağlık Kit
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -6071,7 +6081,7 @@ Bu eşli bir alay hareketidir. Kullanmak için alay tuşuna bas.</item_descripti
 			<name>Scout Whoopee Cap</name>
 			<defindex>174</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Crown</item_type_name>
 			<item_name>Şamata Kepi</item_name>
 			<item_description>Zeki gençlere göre modanın zirvesinin tam olarak bu olduğunu anlamamak için aptal olman lazım.</item_description>
 			<proper_name>false</proper_name>
@@ -6167,7 +6177,7 @@ Bu eşli bir alay hareketidir. Kullanmak için alay tuşuna bas.</item_descripti
 			<name>Medic Goggles</name>
 			<defindex>177</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Gözlük</item_type_name>
+			<item_type_name>Yüzücü Gözlüğü</item_type_name>
 			<item_name>Bilimsel Gözlük</item_name>
 			<item_description>Hiçbir şey</item_description>
 			<proper_name>false</proper_name>
@@ -6214,7 +6224,7 @@ Bu eşli bir alay hareketidir. Kullanmak için alay tuşuna bas.</item_descripti
 			<name>Engineer Earmuffs</name>
 			<defindex>178</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Kulaklık</item_type_name>
 			<item_name>Güvenli ve Neşeli</item_name>
 			<item_description>Etrafta silah sesleri ve bağırışlar varken bir cesedin rotasyonel hareketinden momentum vektörüne uygulanan toplam dış torku hesaplamak zorlaşıyor. Güvenli ve Neşeli&apos;nin sessizliği ile daha iyi ve daha güvenli bir makine kur!</item_description>
 			<proper_name>false</proper_name>
@@ -8976,7 +8986,7 @@ Düelloları kazanarak rozetinin seviyesini yükseltebilirsin!</item_description
 			<name>Old Guadalajara</name>
 			<defindex>247</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Sombrero</item_type_name>
 			<item_name>Guadalajara Hatırası</item_name>
 			<item_description>Bu şapka her ortama tat katar.</item_description>
 			<proper_name>false</proper_name>
@@ -9542,7 +9552,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Polycount Pin</name>
 			<defindex>262</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Rozet</item_type_name>
+			<item_type_name>Topluluk Madalyası</item_type_name>
 			<item_name>Polycount Broşu</item_name>
 			<item_description>Polycount yarışmasına katılanlar için.</item_description>
 			<proper_name>false</proper_name>
@@ -9855,7 +9865,7 @@ karanlık ruhlar tarafından lanetlenmiş.</item_description>
 			<name>Halloween Mask - Scout</name>
 			<defindex>268</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Maske</item_type_name>
 			<item_name>Scout Maskesi</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9896,7 +9906,7 @@ karanlık ruhlar tarafından lanetlenmiş.</item_description>
 			<name>Halloween Mask - Sniper</name>
 			<defindex>269</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Maske</item_type_name>
 			<item_name>Sniper Maskesi</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9937,7 +9947,7 @@ karanlık ruhlar tarafından lanetlenmiş.</item_description>
 			<name>Halloween Mask - Soldier</name>
 			<defindex>270</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Maske</item_type_name>
 			<item_name>Soldier Maskesi</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9978,7 +9988,7 @@ karanlık ruhlar tarafından lanetlenmiş.</item_description>
 			<name>Halloween Mask - Demoman</name>
 			<defindex>271</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Maske</item_type_name>
 			<item_name>Demoman Maskesi</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10019,7 +10029,7 @@ karanlık ruhlar tarafından lanetlenmiş.</item_description>
 			<name>Halloween Mask - Medic</name>
 			<defindex>272</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Maske</item_type_name>
 			<item_name>Medic Maskesi</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10060,7 +10070,7 @@ karanlık ruhlar tarafından lanetlenmiş.</item_description>
 			<name>Halloween Mask - Heavy</name>
 			<defindex>273</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Maske</item_type_name>
 			<item_name>Heavy Maskesi</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10101,7 +10111,7 @@ karanlık ruhlar tarafından lanetlenmiş.</item_description>
 			<name>Halloween Mask - Spy</name>
 			<defindex>274</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Maske</item_type_name>
 			<item_name>Spy Maskesi</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10142,7 +10152,7 @@ karanlık ruhlar tarafından lanetlenmiş.</item_description>
 			<name>Halloween Mask - Engineer</name>
 			<defindex>275</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Maske</item_type_name>
 			<item_name>Engineer Maskesi</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10183,7 +10193,7 @@ karanlık ruhlar tarafından lanetlenmiş.</item_description>
 			<name>Halloween Mask - Pyro</name>
 			<defindex>276</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Maske</item_type_name>
 			<item_name>Pyro Maskesi</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10224,7 +10234,7 @@ karanlık ruhlar tarafından lanetlenmiş.</item_description>
 			<name>Halloween Mask - Saxton Hale</name>
 			<defindex>277</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Maske</item_type_name>
 			<item_name>Saxton Hale Maskesi</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10779,7 +10789,7 @@ karanlık ruhlar tarafından lanetlenmiş.</item_description>
 			<name>Horrific Headsplitter</name>
 			<defindex>291</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Baş ağrısı</item_type_name>
 			<item_name>Korkunç Kafayaran</item_name>
 			<item_description>Böyle müthiş bir başlığı giyerken açık fikirli olmak en iyisi.</item_description>
 			<proper_name>false</proper_name>
@@ -10824,7 +10834,7 @@ karanlık ruhlar tarafından lanetlenmiş.</item_description>
 			<name>Poker Visor</name>
 			<defindex>292</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Visor</item_type_name>
 			<item_name>Krupiye&apos;nin Güneşliği</item_name>
 			<item_description>Sasha&apos;ya blöf yapmayı deneme.</item_description>
 			<proper_name>false</proper_name>
@@ -10894,6 +10904,11 @@ karanlık ruhlar tarafından lanetlenmiş.</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -11118,7 +11133,7 @@ karanlık ruhlar tarafından lanetlenmiş.</item_description>
 			<name>Camera Helm</name>
 			<defindex>302</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Kamera</item_type_name>
 			<item_name>Ön Safların Yılmaz Kayıtçısı</item_name>
 			<item_description>Yazan da benim, yöneten de, oynayan da.</item_description>
 			<proper_name>false</proper_name>
@@ -11318,7 +11333,7 @@ Bu silah aktif olmadığında otomatik olarak şarjörü değişir</item_descrip
 			<name>Scotch Bonnet</name>
 			<defindex>306</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Miğfer</item_type_name>
 			<item_name>İskoç Bonesi</item_name>
 			<item_description>O ahmakların sağlam gözünü almasına izin verme!</item_description>
 			<proper_name>false</proper_name>
@@ -11961,7 +11976,7 @@ Kimin ekmeğe ihtiyacı var ki?</item_description>
 			<name>Prancer&apos;s Pride</name>
 			<defindex>318</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Boynuz</item_type_name>
 			<item_name>Prancer&apos;ın Gururu</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12770,7 +12785,7 @@ Kimin ekmeğe ihtiyacı var ki?</item_description>
 			<name>KF Pyro Tie</name>
 			<defindex>336</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Kravat</item_type_name>
 			<item_name>Banker&apos;in Atkısı</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12904,7 +12919,7 @@ Kimin ekmeğe ihtiyacı var ki?</item_description>
 			<name>Exquisite Rack</name>
 			<defindex>339</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kozmetik Eşya</item_type_name>
+			<item_type_name>Boynuz</item_type_name>
 			<item_name>Latif Boynuzlar</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13041,7 +13056,7 @@ Kimin ekmeğe ihtiyacı var ki?</item_description>
 			<name>Prince Tavish&apos;s Crown</name>
 			<defindex>342</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Crown</item_type_name>
 			<item_name>Prens Tavish&apos;in Tacı</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -14706,7 +14721,7 @@ diğeri geri kalan her şeye bakar.</item_description>
 			<name>Reggaelator</name>
 			<defindex>390</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Saç</item_type_name>
 			<item_name>Raggalayıcı</item_name>
 			<item_description>En ufak şey bile yoluna girecek.</item_description>
 			<proper_name>false</proper_name>
@@ -15615,7 +15630,7 @@ Gain a critical melee strike after impacting an enemy at distance.</item_descrip
 			<name>Benefactor&apos;s Kanmuri</name>
 			<defindex>409</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Crown</item_type_name>
 			<item_name>Hayırseverin Kanmurisi</item_name>
 			<item_description>Japon afet yardımı destekçisi</item_description>
 			<proper_name>false</proper_name>
@@ -15661,7 +15676,7 @@ Gain a critical melee strike after impacting an enemy at distance.</item_descrip
 			<name>Mangnanimous Monarch</name>
 			<defindex>410</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Crown</item_type_name>
 			<item_name>Bağışlayıcı Hükümdar</item_name>
 			<item_description>Japon afet yardımı destekçisi</item_description>
 			<proper_name>false</proper_name>
@@ -16857,7 +16872,7 @@ Kurbanlarına, acıklı sonlarını videoya çektiğini ve herkesle paylaşacağ
 			<name>Lord Cockswain&apos;s Pith Helmet</name>
 			<defindex>439</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Miğfer</item_type_name>
 			<item_name>Lord Cockswain&apos;in Safari Şapkası</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -18151,7 +18166,7 @@ Etrafındaki herkes ile kahkaha at, az önce vurduğun herif hariç.</item_descr
 			<name>Scout MtG Hat</name>
 			<defindex>468</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Gözlük</item_type_name>
+			<item_type_name>Yüzücü Gözlüğü</item_type_name>
 			<item_name>Pasif Direnişçi Gözlüğü</item_name>
 			<item_description>Artık haritayı katederken gözüne böcekler girmeyecek.</item_description>
 			<proper_name>true</proper_name>
@@ -20127,8 +20142,8 @@ AMAN TANRIM KAFASINA VİDALANMIŞ!</item_description>
 			<image_inventory>backpack/player/items/soldier/ro_helmet</image_inventory>
 			<min_ilevel>10</min_ilevel>
 			<max_ilevel>10</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.77decfd553bf7f92b6dee93659d74d05746bf50d.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.3cd35448abe2f1cd575ee4dcede76d2998a19fae.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.16819575fb33093467434cbf0df5a04c9775b59b.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.55d8ebcc2dd316618b5e4af0bec3a6b531b1bea3.png</image_url_large>
 			<drop_type>drop</drop_type>
 			<craft_class>hat</craft_class>
 			<craft_material_type>hat</craft_material_type>
@@ -20365,7 +20380,7 @@ AMAN TANRIM KAFASINA VİDALANMIŞ!</item_description>
 			<name>Belltower Spec Ops</name>
 			<defindex>521</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Kar maskesi</item_type_name>
 			<item_name>Nanobaşlık</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -20843,7 +20858,7 @@ Gamescom 2011</item_description>
 			<name>Sniper&apos;s Snipin&apos; Glass</name>
 			<defindex>534</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Gözlük</item_type_name>
 			<item_name>Sniper&apos;ın Nişan Alma Gözlüğü</item_name>
 			<item_description>DOTA 2 Uluslararası Şampiyona
 Gamescom 2011</item_description>
@@ -21271,7 +21286,7 @@ Gamescom 2011</item_description>
 			<name>Hair of the Dog</name>
 			<defindex>543</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Saç</item_type_name>
 			<item_name>Kurt Yelesi</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21323,7 +21338,7 @@ Gamescom 2011</item_description>
 			<name>Scottish Snarl</name>
 			<defindex>544</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Maske</item_type_name>
 			<item_name>İskoç Hırıltısı</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21375,7 +21390,7 @@ Gamescom 2011</item_description>
 			<name>Pickled Paws</name>
 			<defindex>545</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Ayakkabı</item_type_name>
 			<item_name>Sarhoş Pençeler</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21479,7 +21494,7 @@ Gamescom 2011</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Wrap</item_type_name>
 			<item_name>B-Ankh!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21531,7 +21546,7 @@ Gamescom 2011</item_description>
 			<name>Futankhamun</name>
 			<defindex>548</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Ayakkabı</item_type_name>
 			<item_name>Futankamon</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21583,7 +21598,7 @@ Gamescom 2011</item_description>
 			<name>Blazing Bull</name>
 			<defindex>549</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Boynuzlar</item_type_name>
 			<item_name>Alevli Boğa</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21635,7 +21650,7 @@ Gamescom 2011</item_description>
 			<name>Fallen Angel</name>
 			<defindex>550</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Kanat</item_type_name>
 			<item_name>Sürülmüş Melek</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21739,7 +21754,7 @@ Gamescom 2011</item_description>
 			<name>Einstein</name>
 			<defindex>552</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Saç</item_type_name>
 			<item_name>Einstein</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21791,7 +21806,7 @@ Gamescom 2011</item_description>
 			<name>Dr. Gogglestache</name>
 			<defindex>553</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Yüzücü Gözlüğü</item_type_name>
 			<item_name>Dr. Gözlüklübıyık</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21843,7 +21858,7 @@ Gamescom 2011</item_description>
 			<name>Emerald Jarate</name>
 			<defindex>554</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Çanta</item_type_name>
 			<item_name>Zümrüt Kavate</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21999,7 +22014,7 @@ Gamescom 2011</item_description>
 			<name>Shoestring Budget</name>
 			<defindex>557</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Ayakkabı</item_type_name>
 			<item_name>Pabuç Bütçesi</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22103,7 +22118,7 @@ Gamescom 2011</item_description>
 			<name>Griffin&apos;s Gog</name>
 			<defindex>559</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Yüzücü Gözlüğü</item_type_name>
 			<item_name>Griffin&apos;in Gözlüğü</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22311,7 +22326,7 @@ Gamescom 2011</item_description>
 			<name>Steel-Toed Stompers</name>
 			<defindex>563</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Ayakkabı</item_type_name>
 			<item_name>Çelik Parmaklı Eziciler</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22415,7 +22430,7 @@ Gamescom 2011</item_description>
 			<name>Silver Bullets</name>
 			<defindex>565</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Decorative Bullets</item_type_name>
 			<item_name>Gümüş Kurşunlar</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22571,7 +22586,7 @@ Gamescom 2011</item_description>
 			<name>Frontier Flyboy</name>
 			<defindex>568</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Kanat</item_type_name>
 			<item_name>Cephenin Yılmaz Sinekoğlanı</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22623,7 +22638,7 @@ Gamescom 2011</item_description>
 			<name>Legend of Bugfoot</name>
 			<defindex>569</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Ayakkabı</item_type_name>
 			<item_name>Böcekayak Efsanesi</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -23635,7 +23650,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Hairpiece</name>
 			<defindex>590</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sakal</item_type_name>
+			<item_type_name>Saç</item_type_name>
 			<item_name>Dâhinin Saçyapıtı</item_name>
 			<item_description>Matematik bilinci kazandıran bir başlık olarak herhangi bir ruhun sezgilerini yükseltir veya bunu hakeden bir centilmen haline getirir veya bir başkasını dövmenin kanundışı sayılmadığı iğrenç bir dünya filizlendirir.</item_description>
 			<proper_name>true</proper_name>
@@ -23695,7 +23710,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Goggles</name>
 			<defindex>591</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Gözlük</item_type_name>
+			<item_type_name>Yüzücü Gözlüğü</item_type_name>
 			<item_name>Dâhinin Gözlüğü</item_name>
 			<item_description>Reçete fırlatan bir gözlük olarak şaşılığı, çift görmeyi, gergin göz titrekliğini, erken başlangıçlı yaşlı gözü ve benzeri yapısal bozuklukları düzelttiği gibi aynı zamanda bir başkasının silahının namlusunda oluşan parıltıların gözü ulaşmasını engeller.</item_description>
 			<proper_name>true</proper_name>
@@ -24883,7 +24898,7 @@ Burada mevsimlik eşantiyonumuzdan ücretsiz bir örnek var ve onu çantanda aç
 			<name>The Hot Dogger</name>
 			<defindex>614</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Domuz Ürünü</item_type_name>
 			<item_name>Sosisçi</item_name>
 			<item_description>Sosis fabrikasında korkunç bir patlama meydana geldi! İnsanlara bunu söylediğinde sana inanacaklar çünkü sosisli konusunda uzman birine benziyorsun.</item_description>
 			<proper_name>true</proper_name>
@@ -25480,7 +25495,7 @@ Bu eşyaya özel çıkartmalar uygulanabilir.</item_description>
 			<name>The Flamboyant Flamenco</name>
 			<defindex>627</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Sombrero</item_type_name>
 			<item_name>Görkemli Flamenko</item_name>
 			<item_description>Bu şapkayı giyerek ve onları öldürerek düşmanlarının Ölüler Günü&apos;nü kutlamasına yardımcı ol.</item_description>
 			<proper_name>true</proper_name>
@@ -26056,7 +26071,7 @@ Bu eşyaya özel çıkartmalar uygulanabilir.</item_description>
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Gömlek</item_type_name>
+			<item_type_name>Bow Tie</item_type_name>
 			<item_name>Dr. Oha</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -26304,7 +26319,7 @@ Bu eşyaya özel çıkartmalar uygulanabilir.</item_description>
 			<name>The Head Warmer</name>
 			<defindex>644</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Başlık</item_type_name>
 			<item_name>Kafa Isıtıcı</item_name>
 			<item_description>Bu kafa ısıtıcı başını mükemmel seviyedeki 105 derecede tutar ve bu şapkayı taktıktan sonra görmeye başladığın halüsinasyonlar ile yavaşça beynini pişirir.</item_description>
 			<proper_name>true</proper_name>
@@ -26449,6 +26464,11 @@ Bu eşyaya özel çıkartmalar uygulanabilir.</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -26786,7 +26806,7 @@ Bu eşyaya özel çıkartmalar uygulanabilir.</item_description>
 			<name>The Bootie Time</name>
 			<defindex>653</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kıyafet</item_type_name>
+			<item_type_name>Bot</item_type_name>
 			<item_name>Çizme Zamanı</item_name>
 			<item_description>Seni gidi şık şey! Seni gidi dansöz! Seni gidi zıpzıp! Seni gidi CADALOZ! Noel Baba&apos;nın kızağını tek başına sırtla seni seksi küçük adam.</item_description>
 			<proper_name>true</proper_name>
@@ -30810,7 +30830,7 @@ Kafalar kopacak.</item_description>
 			<name>The Toss-Proof Towel</name>
 			<defindex>757</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kıyafet</item_type_name>
+			<item_type_name>Havlu</item_type_name>
 			<item_name>Atılamaz Havlu</item_name>
 			<item_description>Onu güvenli ve iyi şekilde saklayarak, bakmadığın anlarda kaçamayacağı ve bir korkak gibi teslim olmayacağı şekilde, kazara bile olsa asla havlu atmadığından emin ol.</item_description>
 			<proper_name>true</proper_name>
@@ -30947,7 +30967,7 @@ Kafalar kopacak.</item_description>
 			<name>The Front Runner</name>
 			<defindex>760</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Saç Kurdelesi</item_type_name>
 			<item_name>Yarışın Favorisi</item_name>
 			<item_description>Bu yadigar ter bandı kahramanlara adanmış özel bir hürmet simgesi – ve bu kelimeyi ciddi olarak vurguluyoruz – özellikle hayatlarını rüzgarda kalmış terli mumlar gibi yaşayan kahramanlara.</item_description>
 			<proper_name>true</proper_name>
@@ -31659,6 +31679,11 @@ Kafalar kopacak.</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -32123,7 +32148,7 @@ Kafalar kopacak.</item_description>
 			<name>The Business Casual</name>
 			<defindex>782</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Gömlek</item_type_name>
+			<item_type_name>Takım</item_type_name>
 			<item_name>Gündelik İş Adamı</item_name>
 			<item_description>Önden normal bir takım elbise, arkadan daha da normal bir takım elbise. Şimdi: bir de yanları kontrol et. Evet. Oralardan da normal bir takım elbise. Tüm normal takım elbise yanlarını bu iliklenmemiş ceket ile kapat.</item_description>
 			<proper_name>true</proper_name>
@@ -32236,7 +32261,7 @@ Kafalar kopacak.</item_description>
 			<name>The Idea Tube</name>
 			<defindex>784</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Çanta</item_type_name>
+			<item_type_name>Formül</item_type_name>
 			<item_name>Fikir Tüpü</item_name>
 			<item_description>Bu şık deri silindir her açıdan günlüğün gelişmiş hali. Gizli düşüncelerin mi var? Onları yaz, yuvarla ve tüpüne sakla. Bir düşünceye ihtiyacın olduğunda onu bulmak da inanılmaz kolay. Basitçe, tüpünü boşalt ve işte buradalar. Onları hatırlamaktan sadece bir rulo açışı uzaklıktasın.</item_description>
 			<proper_name>true</proper_name>
@@ -32285,7 +32310,7 @@ Kafalar kopacak.</item_description>
 			<name>Robot Chicken Hat</name>
 			<defindex>785</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Süs Elektroniği</item_type_name>
 			<item_name>Robot Tavuk Şapkası</item_name>
 			<item_description>Neden tavuk GERÇEKTEN karşıdan karşıya geçti? Bir araba tarafından ezilmek, bir deli bilimadamı tarafından çalınmak ve kafana takabileceğin korkutucu bir robota dönüştürülmek için. Bu yüzden bir dahaki sefere birisi sana bu şakayı anlattığında ona haddini bildir çünkü sen GERÇEĞİNE sahipsin.</item_description>
 			<proper_name>false</proper_name>
@@ -33860,7 +33885,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Russian Rocketeer</name>
 			<defindex>820</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Çanta</item_type_name>
+			<item_type_name>Yakıt Tüpü</item_type_name>
 			<item_name>Rus Roketçi</item_name>
 			<item_description>Son uzay görevi dahilinde bu jet paketi özel olarak maymunlarca test edildi! Bu ürün ile ne kadar az insan uçuş testi yaptığımızı kelimelerle ifade edemeyiz!</item_description>
 			<proper_name>true</proper_name>
@@ -33965,7 +33990,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Pocket Purrer</name>
 			<defindex>823</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Çanta</item_type_name>
+			<item_type_name>Cep Arkadaşı</item_type_name>
 			<item_name>Cep Mırıldağı</item_name>
 			<item_description>Az bilinen bir bilgi: kediler müthiş mühendislerdir. İnanmıyorsan bir tanesine rastladığında kendisine sor. Eğer miyavca bilmiyorsan bilgin olsun; &quot;miyav&quot;ın anlamı &quot;bu manivela g tipi putrellere basınç hasarı veriyor&quot;. Ve muhtemelen bunu birçok defa tekrarlayacak.</item_description>
 			<proper_name>true</proper_name>
@@ -34019,7 +34044,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Koala Compact</name>
 			<defindex>824</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Çanta</item_type_name>
+			<item_type_name>Cep Arkadaşı</item_type_name>
 			<item_name>Entegre Koala</item_name>
 			<item_description>Bu minik koalayı gördükten sonra çil yavrusu gibi dağılan düşmanlarını izle! Bu minik şapka karşısında nasıl korkuyla çığlık attıklarını duy! Onun ne kadar küçük olduğu hakkında dehşete düşüşlerini gözlemle! Uyarı: Bu görüntülere katlanamayabilirsin!</item_description>
 			<proper_name>true</proper_name>
@@ -34179,7 +34204,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Track Terrorizer</name>
 			<defindex>827</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Gömlek</item_type_name>
+			<item_type_name>Ceket</item_type_name>
 			<item_name>Maraton Katili</item_name>
 			<item_description>Lisedeyken kısa bir süre boyunca Scout maraton ekibine katıldı, temel amacı kız tavlamaktı. Üç gün sonra 23 yaşında olduğu ve okulla bir ilgisi olmadığı farkedilince takımdan şutlandı.</item_description>
 			<proper_name>true</proper_name>
@@ -35074,7 +35099,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Tin Pot</name>
 			<defindex>844</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Miğfer</item_type_name>
 			<item_name>Teneke Kâse</item_name>
 			<item_description>Bu başlığın en güzel yanı mermileri engelleyebilmesi (aslında engellemiyor)! Şuna bak – robot metalinden yapılmış! Mermiler robot metalinden geçemez (kesinlikle geçebilirler)! Bu başlığı taktığında hiçbir şekilde zarar görmezsin (kesinlikle zarar görürsün).</item_description>
 			<proper_name>true</proper_name>
@@ -35270,7 +35295,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Tin-1000</name>
 			<defindex>848</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Miğfer</item_type_name>
 			<item_name>Teneke-1000</item_name>
 			<item_description>Çalışırken insanlar seni rahatsız mı ediyor? Sadece Teneke-1000&apos;i kafana geçir, onlara hiç kırpmadığın ruhsuz, kırmızı, robot gözlerinle bak ve korku içinde kaçışmalarını seyret. Arkadaş çevreni – hızlıca – azaltmak için birebir!</item_description>
 			<proper_name>true</proper_name>
@@ -35497,7 +35522,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>Area 451</name>
 			<defindex>854</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Maske</item_type_name>
 			<item_name>451. Bölge</item_name>
 			<item_description>Eğer uzaylılar Badlands&apos;i işgal ederse özel uzaylı güçleriyle hepimizin kafasını uzaylı kafalarına çevirirlerse Pyro&apos;nun sahip olacağı kafa şeklinin bilimsel öngörümü bu. Benzer şekilde TF takımının diğer üyelerine de uyarlamaya çalıştık ama Heavy&apos;ninkini tamamladıktan sonra ağlamayı ve kusmayı kesemediğimiz için diğerlerini yapamadık.</item_description>
 			<proper_name>false</proper_name>
@@ -35878,6 +35903,11 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -36516,7 +36546,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Foppish Physician</name>
 			<defindex>878</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kıyafet</item_type_name>
+			<item_type_name>Üniforma</item_type_name>
 			<item_name>Züppe Fizikçi</item_name>
 			<item_description>İster hastalık hayaletlerinin çıkması için kafatasında delik açıyor ol, ister fazla sayıda sülük yapıştırdığından dolayı kan kaybından bayılmış olan hastalarının garip görünümlü uzuvlarını kesiyor ol, bu zarif yakalı gömlek ve ceket, hastalarını 18. yüzyılın delicesine tehlikeli tedavi yöntemleri için doğru doktora geldikleri konusunda ikna edecek.</item_description>
 			<proper_name>true</proper_name>
@@ -36573,7 +36603,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Distinguished Rogue</name>
 			<defindex>879</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kıyafet</item_type_name>
+			<item_type_name>Üniforma</item_type_name>
 			<item_name>Seçkin Suçlu</item_name>
 			<item_description>Bu ceket seni aristokrat bir ajan olarak gösterme işini o kadar iyi başarıyor ki başka hiçbir şey giymene gerek kalmıyor. Görkemli bir galaya üzerindeki ceket haricinde çırılçıplak katıldığında dönüp sana bakan kafalara dikkat et. Çok kıskançlar. Peki ya polisi arayan herife ne demeli? O da mı kıskanç? Elbette öyle.</item_description>
 			<proper_name>true</proper_name>
@@ -38236,7 +38266,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Scarecrow</name>
 			<defindex>919</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Kostüm Parçası</item_type_name>
 			<item_name>Korkuluk</item_name>
 			<item_description>Korkuluğa ihtiyacın var ama ahşabın ve çalı çırpın mı yok? Neden bir Spy yakalayıp ağzını dikmiyor, gözlerine düğme koymuyor ve onu mısır tarlasının tam ortasına dikmiyorsun? Muhtemelen buna aldırmayacaktır. Mısırı herkes sever.</item_description>
 			<proper_name>true</proper_name>
@@ -38328,7 +38358,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Executioner</name>
 			<defindex>921</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Başlık</item_type_name>
 			<item_name>Cellat</item_name>
 			<item_description>Bir cellat olmak sadece insan öldürmekten çok daha fazlasıdır. Bazen onlara ilk önce işkence etmen gerekir. Öğüt: İşleri biraz daha ilginçleştirmek için neden onlara gizli kelimeyi söyleyene kadar işkence etmiyorsun? (İpucu: gizli kelime &quot;Özgürlük&quot;.)</item_description>
 			<proper_name>true</proper_name>
@@ -38580,7 +38610,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Zipperface</name>
 			<defindex>926</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Yara</item_type_name>
 			<item_name>Fermuar Surat</item_name>
 			<item_description>&quot;Babacığım, senin kurukafan nasıl bir şey?&quot; &quot;Aptal suratım sağolsun, sanırım bunu hiçbir zaman öğrenemeyeceğiz&quot; Ta daa! Fermuar Surat! Bir daha asla çocuklarının karşısında aptal durumuna düşmeyeceksin!</item_description>
 			<proper_name>true</proper_name>
@@ -38825,7 +38855,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Grand Duchess Fairy Wings</name>
 			<defindex>931</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Kanat</item_type_name>
 			<item_name>Düşes Peri Kanatları</item_name>
 			<item_description>Düşes Anastasia Nikolaevna&apos;nın anısını bu tarihi kostüm ile yaşat. Rusya&apos;yı yüz metre yüksekliğindeki şekerden yapılma tahtından yönetirken taktığı bu peri kanatlarının kopyasıyla iyi eğlenceler.</item_description>
 			<proper_name>true</proper_name>
@@ -38875,7 +38905,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Grand Duchess Tiara</name>
 			<defindex>932</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostüm Parçası</item_type_name>
+			<item_type_name>Crown</item_type_name>
 			<item_name>Düşesin Tacı</item_name>
 			<item_description>Düşes Anastasia Nikolaevna&apos;nın anısını bu tarihi kostüm ile yaşat. Rusya&apos;yı yüz metre yüksekliğindeki şekerden yapılma tahtından yönetirken taktığı bu tacın kopyasıyla iyi eğlenceler.</item_description>
 			<proper_name>true</proper_name>
@@ -39119,7 +39149,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Wraith Wrap</name>
 			<defindex>937</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kıyafet</item_type_name>
+			<item_type_name>Başlık</item_type_name>
 			<item_name>Tayf Başlığı</item_name>
 			<item_description>Cücelerden yüzük çalarken kimliğini aşife etmek istemediğinde tercih edebileceğin mükemmel bir aksesuar.</item_description>
 			<proper_name>true</proper_name>
@@ -39166,7 +39196,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Coffin Kit</name>
 			<defindex>938</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Çanta</item_type_name>
+			<item_type_name>Tabut</item_type_name>
 			<item_name>Tabut Seti</item_name>
 			<item_description>Diğer hayatta kalma aksesuarlarının aksine bu set, acil bir durum içerisinde olduğunda öleceğini farzediyor. Pimini çektiğinde hemen içine girip ölebileceğin standart boyutta bir mezarı kullanımına sunacak.</item_description>
 			<proper_name>true</proper_name>
@@ -39548,7 +39578,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Siberian Sophisticate</name>
 			<defindex>946</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Gömlek</item_type_name>
+			<item_type_name>Takım</item_type_name>
 			<item_name>Sibiryalı Aristokrat</item_name>
 			<item_description>Gömlek kravat düşmanlara sadece iş peşinde olduğunu ifade ediyor. Ancak kısa kollu yelek onlara koca silahlarını saklamak için uygun bir ceket bulamayan bir iş adamı olduğun izlenimini veriyor.</item_description>
 			<proper_name>true</proper_name>
@@ -40988,7 +41018,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>Der Wintermantel</name>
 			<defindex>978</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kıyafet</item_type_name>
+			<item_type_name>Ceket</item_type_name>
 			<item_name>Kış Paltosu</item_name>
 			<item_description>Bu kenarları kürklü palto/kazak ikilisinin üretimi sırasında en az üç canlı türünün neslinin tükendiğini (tıpkı diğer ürünlerdeki gibi) Mann Co. garanti eder. Not: kürk sentetiktir.</item_description>
 			<proper_name>false</proper_name>
@@ -41150,7 +41180,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Cold Killer</name>
 			<defindex>981</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Başlık</item_type_name>
 			<item_name>Soğukkanlı Katil</item_name>
 			<item_description>Soğukkanlı Katil ile soğuk kış gecelerinin içine karış, gölgelerin beyaz, kırmızı, kahverengi ve bej karışımı olduğunu varsayıyoruz.</item_description>
 			<proper_name>true</proper_name>
@@ -41431,7 +41461,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>The Mutton Mann</name>
 			<defindex>986</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Saç</item_type_name>
+			<item_type_name>Sakal</item_type_name>
 			<item_name>Favoriler</item_name>
 			<item_description>Bu şehvetli surat okşayıcı favoriler ile 19. yüzyılın berber modasına eşlik etmenin keyfini yaşa. Bu kıl yığınlarının ucunda pirzola yok bayanlar, ama çok daha lezzetli bir et ve kas yığını var.</item_description>
 			<proper_name>true</proper_name>
@@ -41780,7 +41810,7 @@ Alternatif Atış: Düşmanlara cisimler püskürten ve yanan takım arkadaşlar
 			<name>Antlers</name>
 			<defindex>993</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kozmetik Eşya</item_type_name>
+			<item_type_name>Boynuz</item_type_name>
 			<item_name>Boynuzlar</item_name>
 			<item_description>Bu Noel&apos;de düşmanlarına bir anlık gaflet ile durup düşünme şansı ver, &quot;Aa, bu minik sevimli bir geyik mi yoksa-&quot; BAM! Geberdi.</item_description>
 			<proper_name>false</proper_name>
@@ -43157,7 +43187,7 @@ Karanlıklar Prensi&apos;nin (Yngwie Malmsteen) şeytani gücünden yararlan ve 
 			<name>The Pounding Father</name>
 			<defindex>1018</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Saç</item_type_name>
 			<item_name>Vurucu Baba</item_name>
 			<item_description>Heavy yalan söyleyemez. Heavy ABD&apos;nin ilk Başkanı. Ufak bebek adamları ezmek konusunda.</item_description>
 			<proper_name>true</proper_name>
@@ -43783,7 +43813,7 @@ Karanlıklar Prensi&apos;nin (Yngwie Malmsteen) şeytani gücünden yararlan ve 
 			<name>The Necronomicrown</name>
 			<defindex>1031</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Crown</item_type_name>
 			<item_name>Ölüler Tacı</item_name>
 			<item_description>Tüm diğer ikizler gibi sen de kardeşinin boynundaki bir sivilceden doğdun, şeytani bir kafaya dönüştün ve en sonunda ikizinin tamamen aynı olan vücudundan ayrıldın. Şimdi birbirinizden ayırt edilemiyorsunuz! Kimlik işini bu şeytani kurukafa şapkası ile çözüme kavuşturalım.</item_description>
 			<proper_name>true</proper_name>
@@ -44084,7 +44114,7 @@ en fazla 23 kişiye birer kutu verir!</item_description>
 			<name>The Breather Bag</name>
 			<defindex>1038</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Maske</item_type_name>
 			<item_name>Nefes Torbası</item_name>
 			<item_description>Çöp torbasının icadından beri insanoğlu onu kafasına geçirerek kullandı. Şimdiye kadar, bu genelde aniden nefessiz kalmak anlamına geliyordu. ŞİMDİYE KADAR! Kafana dolanmış plastik torba? Nefes almak? SuratTorbasıDeliği Ltd. Şti.&apos;ndeki dahiler sayesinde artık seçim şansın kalmadı.</item_description>
 			<proper_name>true</proper_name>
@@ -44181,7 +44211,7 @@ en fazla 23 kişiye birer kutu verir!</item_description>
 			<name>The Bacteria Blocker</name>
 			<defindex>1040</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Şapka</item_type_name>
+			<item_type_name>Başlık</item_type_name>
 			<item_name>Bakteri Engelleyici</item_name>
 			<item_description>İnsan suratı doğanın çöp tenekesidir. Salyadan (öpüşme yiyişme) motor yağına (motor tamiri), yarısı yenmiş biftekten (akşam yemeği) zehire (krallar için yemek testi) her şey ortalama bir suratta (seninki) bulunabilir. Bu bakteri engelleyici ile şaşırtıcı derecede daha az kirli kalmasını sağlayabilirsin.</item_description>
 			<proper_name>true</proper_name>
@@ -45144,7 +45174,7 @@ Büyü kullanabilmek için bunu kuşan.</item_description>
 			<name>The War on Smissmas Battle Socks</name>
 			<defindex>1074</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Dekoratif Bomba</item_type_name>
+			<item_type_name>Çoraplar</item_type_name>
 			<item_name>Smissmas&apos;deki Savaş Çorapları</item_name>
 			<item_description>Steam Yılbaşı İndirimi 2013 Rozeti işlendiğinde elde edildi.</item_description>
 			<proper_name>true</proper_name>
@@ -45196,7 +45226,7 @@ Büyü kullanabilmek için bunu kuşan.</item_description>
 			<name>The Sack Fulla Smissmas</name>
 			<defindex>1075</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Çanta</item_type_name>
+			<item_type_name>Çorap</item_type_name>
 			<item_name>Smissmas Hediye Çuvalı</item_name>
 			<item_description>Steam Yılbaşı İndirimi 2013 Rozeti işlendiğinde elde edildi.</item_description>
 			<proper_name>true</proper_name>
@@ -45994,6 +46024,11 @@ Taretin kontrolü bırakıldığında 3 saniyeliğine devre dışı kalır.</ite
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -47819,6 +47854,11 @@ Daha yüksek seviyeler daha fazla ördek düşürür.</item_description>
 				</style>
 			</styles>
 			<attributes>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 				<attribute>
 					<name>display duck leaderboard</name>
 					<class>display_duck_leaderboard</class>

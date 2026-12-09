@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4619d9a62858cc1211292c217c50561d11cfefff.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -2866,7 +2866,7 @@ Värmer även soppa.</item_description>
 			<name>Respectless Rubber Glove</name>
 			<defindex>102</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Handske</item_type_name>
 			<item_name>Respektlös Gummihandske</item_name>
 			<item_description>Det spelar ingen roll hur många som respekterar dig när de håller på att brinna upp.</item_description>
 			<proper_name>false</proper_name>
@@ -2914,7 +2914,7 @@ Värmer även soppa.</item_description>
 			<name>Camera Beard</name>
 			<defindex>103</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ansiktshår</item_type_name>
+			<item_type_name>Kamera</item_type_name>
 			<item_name>Kameraskägg</item_name>
 			<item_description>Du har ingenting emot att jag läser det här topphemliga dokumentet med mitt skägg, va?</item_description>
 			<proper_name>false</proper_name>
@@ -2962,7 +2962,7 @@ Värmer även soppa.</item_description>
 			<name>Otolaryngologist&apos;s Mirror</name>
 			<defindex>104</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Huvudspegel</item_type_name>
 			<item_name>Otorhinolaryngologikerns Spegel</item_name>
 			<item_description>Vi kan inte heller uttala det.</item_description>
 			<proper_name>false</proper_name>
@@ -4987,7 +4987,7 @@ Vaktgevär är inaktiva i 3 sekunder efter du släpper kontrollen.</item_descrip
 			<name>Engineer Welding Mask</name>
 			<defindex>148</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Mask</item_type_name>
+			<item_type_name>Sköld</item_type_name>
 			<item_name>Svetsarmask</item_name>
 			<item_description>Håna solen med dina flammor när UV-strålarna studsar bort utan att lyckas skada dina ögonglober.</item_description>
 			<proper_name>false</proper_name>
@@ -5481,6 +5481,11 @@ Alternativattack: Dela med en vän (liten förbandslåda)</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -5591,6 +5596,11 @@ Alternativattack: Dela med en vän (liten förbandslåda)</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -6072,7 +6082,7 @@ Det här är ett partnerhån. Tryck på hånknappen för att växla.</item_descr
 			<name>Scout Whoopee Cap</name>
 			<defindex>174</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Krona</item_type_name>
 			<item_name>Whoopee-Mössa</item_name>
 			<item_description>Du är en riktig sopprot om du inte inser att den här hatten är det senaste skriket för modemedvetna ungdomar.</item_description>
 			<proper_name>false</proper_name>
@@ -6168,7 +6178,7 @@ Det här är ett partnerhån. Tryck på hånknappen för att växla.</item_descr
 			<name>Medic Goggles</name>
 			<defindex>177</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Glasögon</item_type_name>
+			<item_type_name>Skyddsglasögon</item_type_name>
 			<item_name>Das Bildförstärkare</item_name>
 			<item_description>Ingenting</item_description>
 			<proper_name>false</proper_name>
@@ -6215,7 +6225,7 @@ Det här är ett partnerhån. Tryck på hånknappen för att växla.</item_descr
 			<name>Engineer Earmuffs</name>
 			<defindex>178</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Hörlurar</item_type_name>
 			<item_name>Hörselskydd</item_name>
 			<item_description>Det är svårt att beräkna den totala, externt tillämpade vridkraften hos en kropps rotation genom dess momentvektor medan de distraherande ljuden av eldgivning och död omger dig. Bygg en bättre, säkrare maskin med tystnaden hos Hörselskydden!</item_description>
 			<proper_name>false</proper_name>
@@ -8975,7 +8985,7 @@ Det här märket spårar din duellstatistik.
 			<name>Old Guadalajara</name>
 			<defindex>247</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Sombrero</item_type_name>
 			<item_name>Gammal Guadalajara</item_name>
 			<item_description>Den här hatten sätter piff på vilken tillställning som helst.</item_description>
 			<proper_name>false</proper_name>
@@ -9541,7 +9551,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Polycount Pin</name>
 			<defindex>262</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Märke</item_type_name>
+			<item_type_name>Gemenskapsmedalj</item_type_name>
 			<item_name>Polycount-Knappnål</item_name>
 			<item_description>Tilldelas deltagarna i Polycount-tävlingen.</item_description>
 			<proper_name>false</proper_name>
@@ -9854,7 +9864,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Halloween Mask - Scout</name>
 			<defindex>268</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Mask</item_type_name>
 			<item_name>Scout-mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9895,7 +9905,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Halloween Mask - Sniper</name>
 			<defindex>269</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Mask</item_type_name>
 			<item_name>Sniper-mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9936,7 +9946,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Halloween Mask - Soldier</name>
 			<defindex>270</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Mask</item_type_name>
 			<item_name>Soldier-mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -9977,7 +9987,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Halloween Mask - Demoman</name>
 			<defindex>271</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Mask</item_type_name>
 			<item_name>Demomanmask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10018,7 +10028,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Halloween Mask - Medic</name>
 			<defindex>272</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Mask</item_type_name>
 			<item_name>Medic-mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10059,7 +10069,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Halloween Mask - Heavy</name>
 			<defindex>273</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Mask</item_type_name>
 			<item_name>Heavy-mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10100,7 +10110,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Halloween Mask - Spy</name>
 			<defindex>274</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Mask</item_type_name>
 			<item_name>Spionmask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10141,7 +10151,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Halloween Mask - Engineer</name>
 			<defindex>275</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Mask</item_type_name>
 			<item_name>Engineer-mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10182,7 +10192,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Halloween Mask - Pyro</name>
 			<defindex>276</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Mask</item_type_name>
 			<item_name>Pyromask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10223,7 +10233,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Halloween Mask - Saxton Hale</name>
 			<defindex>277</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Mask</item_type_name>
 			<item_name>Saxton Hale-Mask</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -10778,7 +10788,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Horrific Headsplitter</name>
 			<defindex>291</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Huvudvärk</item_type_name>
 			<item_name>Skrämmande Skallfraktur</item_name>
 			<item_description>När du bär en sådan huvudbonad är det bäst att ha ett öppet sinne.</item_description>
 			<proper_name>false</proper_name>
@@ -10823,7 +10833,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Poker Visor</name>
 			<defindex>292</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Visir</item_type_name>
 			<item_name>Dealerns Visir</item_name>
 			<item_description>Försök inte att bluffa Sasha.</item_description>
 			<proper_name>false</proper_name>
@@ -10893,6 +10903,11 @@ de som bor i Ögländaren.</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 				<class>Engineer</class>
@@ -11117,7 +11132,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Camera Helm</name>
 			<defindex>302</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Huvudbonad</item_type_name>
+			<item_type_name>Kamera</item_type_name>
 			<item_name>Frontlinjens fältinspelare</item_name>
 			<item_description>Jag är författaren, regissören och stjärnan.</item_description>
 			<proper_name>false</proper_name>
@@ -11318,7 +11333,7 @@ Detta vapen laddas om automatisk när det inte är aktivt</item_description>
 			<name>Scotch Bonnet</name>
 			<defindex>306</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Huvudbonad</item_type_name>
+			<item_type_name>Hjälm</item_type_name>
 			<item_name>Skotsk Hätta</item_name>
 			<item_description>Låt inte dessa jönsar ta ditt friska öga!</item_description>
 			<proper_name>false</proper_name>
@@ -11961,7 +11976,7 @@ Vem behöver bröd?</item_description>
 			<name>Prancer&apos;s Pride</name>
 			<defindex>318</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Horn</item_type_name>
 			<item_name>Prancers Prydnad</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12770,7 +12785,7 @@ Vem behöver bröd?</item_description>
 			<name>KF Pyro Tie</name>
 			<defindex>336</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Slips</item_type_name>
 			<item_name>Börsmäklarens Halsduk</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -12904,7 +12919,7 @@ Vem behöver bröd?</item_description>
 			<name>Exquisite Rack</name>
 			<defindex>339</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kosmetiskt föremål</item_type_name>
+			<item_type_name>Horn</item_type_name>
 			<item_name>Snygga Ben</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13041,7 +13056,7 @@ Vem behöver bröd?</item_description>
 			<name>Prince Tavish&apos;s Crown</name>
 			<defindex>342</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Krona</item_type_name>
 			<item_name>Prins Tavish Krona</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -14706,7 +14721,7 @@ det andra på allting annat.</item_description>
 			<name>Reggaelator</name>
 			<defindex>390</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Hår</item_type_name>
 			<item_name>Reggaelator</item_name>
 			<item_description>Every little thing is gonna be alright.</item_description>
 			<proper_name>false</proper_name>
@@ -15615,7 +15630,7 @@ Få en kritisk träff med ditt närstridsvapen efter kollision med en fiende på
 			<name>Benefactor&apos;s Kanmuri</name>
 			<defindex>409</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Krona</item_type_name>
 			<item_name>Välgörarens Kanmuri</item_name>
 			<item_description>Stöder katastrofhjälpen i Japan</item_description>
 			<proper_name>false</proper_name>
@@ -15661,7 +15676,7 @@ Få en kritisk träff med ditt närstridsvapen efter kollision med en fiende på
 			<name>Mangnanimous Monarch</name>
 			<defindex>410</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Krona</item_type_name>
 			<item_name>Makalös Monark</item_name>
 			<item_description>Stöder katastrofhjälpen i Japan</item_description>
 			<proper_name>false</proper_name>
@@ -16857,7 +16872,7 @@ Utrusta detta föremål i en hånplats. Aktivera det för att berätta för dina
 			<name>Lord Cockswain&apos;s Pith Helmet</name>
 			<defindex>439</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Huvudbonad</item_type_name>
+			<item_type_name>Hjälm</item_type_name>
 			<item_name>Lord Cockswains tropikhjälm</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -18151,7 +18166,7 @@ Dela ett godmodigt skratt med alla förutom den där killen du precis sköt.</it
 			<name>Scout MtG Hat</name>
 			<defindex>468</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Glasögon</item_type_name>
+			<item_type_name>Skyddsglasögon</item_type_name>
 			<item_name>Planvandrarens brillor</item_name>
 			<item_description>Inga fler insekter i dina ögon när du bränner fram över banan.</item_description>
 			<proper_name>true</proper_name>
@@ -20127,8 +20142,8 @@ för varje huvud du tar.</item_description>
 			<image_inventory>backpack/player/items/soldier/ro_helmet</image_inventory>
 			<min_ilevel>10</min_ilevel>
 			<max_ilevel>10</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.77decfd553bf7f92b6dee93659d74d05746bf50d.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.3cd35448abe2f1cd575ee4dcede76d2998a19fae.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/ro_helmet.16819575fb33093467434cbf0df5a04c9775b59b.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/ro_helmet_large.55d8ebcc2dd316618b5e4af0bec3a6b531b1bea3.png</image_url_large>
 			<drop_type>drop</drop_type>
 			<craft_class>hat</craft_class>
 			<craft_material_type>hat</craft_material_type>
@@ -20365,7 +20380,7 @@ för varje huvud du tar.</item_description>
 			<name>Belltower Spec Ops</name>
 			<defindex>521</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Luva</item_type_name>
 			<item_name>Nanobalaklavan</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -20843,7 +20858,7 @@ Gamescom 2011</item_description>
 			<name>Sniper&apos;s Snipin&apos; Glass</name>
 			<defindex>534</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Glasögon</item_type_name>
 			<item_name>Krypskyttens Skytteobjektiv</item_name>
 			<item_description>DOTA 2 Internationella Mästerskapen
 Gamescom 2011</item_description>
@@ -21271,7 +21286,7 @@ Gamescom 2011</item_description>
 			<name>Hair of the Dog</name>
 			<defindex>543</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Hår</item_type_name>
 			<item_name>Hundens Hår</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21323,7 +21338,7 @@ Gamescom 2011</item_description>
 			<name>Scottish Snarl</name>
 			<defindex>544</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Mask</item_type_name>
 			<item_name>Skotska Snäsandet</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21375,7 +21390,7 @@ Gamescom 2011</item_description>
 			<name>Pickled Paws</name>
 			<defindex>545</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Skor</item_type_name>
 			<item_name>Inlagda Labbarna</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21479,7 +21494,7 @@ Gamescom 2011</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Sjal</item_type_name>
 			<item_name>B-ankh!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21531,7 +21546,7 @@ Gamescom 2011</item_description>
 			<name>Futankhamun</name>
 			<defindex>548</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Skor</item_type_name>
 			<item_name>Fotankhamun</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21583,7 +21598,7 @@ Gamescom 2011</item_description>
 			<name>Blazing Bull</name>
 			<defindex>549</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Horn</item_type_name>
 			<item_name>Flammande tjuren</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21635,7 +21650,7 @@ Gamescom 2011</item_description>
 			<name>Fallen Angel</name>
 			<defindex>550</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Vingar</item_type_name>
 			<item_name>Fallna Ängeln</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21739,7 +21754,7 @@ Gamescom 2011</item_description>
 			<name>Einstein</name>
 			<defindex>552</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Hår</item_type_name>
 			<item_name>Einstein</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21791,7 +21806,7 @@ Gamescom 2011</item_description>
 			<name>Dr. Gogglestache</name>
 			<defindex>553</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Skyddsglasögon</item_type_name>
 			<item_name>Dr. Glostasch</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -21843,7 +21858,7 @@ Gamescom 2011</item_description>
 			<name>Emerald Jarate</name>
 			<defindex>554</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Ryggsäck</item_type_name>
 			<item_name>Smaragdjaraten</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21999,7 +22014,7 @@ Gamescom 2011</item_description>
 			<name>Shoestring Budget</name>
 			<defindex>557</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Skor</item_type_name>
 			<item_name>Skosnörebudgeten</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22103,7 +22118,7 @@ Gamescom 2011</item_description>
 			<name>Griffin&apos;s Gog</name>
 			<defindex>559</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Skyddsglasögon</item_type_name>
 			<item_name>Griffins Glas</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22311,7 +22326,7 @@ Gamescom 2011</item_description>
 			<name>Steel-Toed Stompers</name>
 			<defindex>563</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Skor</item_type_name>
 			<item_name>Stålhättade Stamparna</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22415,7 +22430,7 @@ Gamescom 2011</item_description>
 			<name>Silver Bullets</name>
 			<defindex>565</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Prydnadspatroner</item_type_name>
 			<item_name>Silverkulor</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22571,7 +22586,7 @@ Gamescom 2011</item_description>
 			<name>Frontier Flyboy</name>
 			<defindex>568</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Vingar</item_type_name>
 			<item_name>Flyg Fula Fluga Flyg</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22623,7 +22638,7 @@ Gamescom 2011</item_description>
 			<name>Legend of Bugfoot</name>
 			<defindex>569</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Skor</item_type_name>
 			<item_name>Legenden om Krypfot</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -23635,7 +23650,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Hairpiece</name>
 			<defindex>590</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ansiktshår</item_type_name>
+			<item_type_name>Hår</item_type_name>
 			<item_name>Geniets löshår</item_name>
 			<item_description>En tupé som förbättrar de matematiska kunskaperna och förhöjer sinnena hos varenda själ, vare sig det gäller en lättjans gentleman som förtjänar något dylikt, eller en avskyvärd jordbrukare som inte gjort sig oförtjänt av ett kok stryk.</item_description>
 			<proper_name>true</proper_name>
@@ -23695,7 +23710,7 @@ Gamescom 2011</item_description>
 			<name>The Brainiac Goggles</name>
 			<defindex>591</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Glasögon</item_type_name>
+			<item_type_name>Skyddsglasögon</item_type_name>
 			<item_name>Geniets skyddsglasögon</item_name>
 			<item_description>Receptbelagd skytteoptik som bemödar sig att befria ögat från reflektionerna från ens egen gevärspipa och samtidigt korrigera dubbelseende, skelning, &quot;nervös syn&quot;, för tidig ålderssynthet, och flera andra varianter av strukturella defekter.</item_description>
 			<proper_name>true</proper_name>
@@ -24883,7 +24898,7 @@ Det här innehåller ett fritt smakprov från vår höstuppställning och kan ö
 			<name>The Hot Dogger</name>
 			<defindex>614</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Skinkprodukt</item_type_name>
 			<item_name>Korvgubben</item_name>
 			<item_description>Det har inträffat en hemsk explosion på korvfabriken! Det är vad du kan säga till folk, och de kommer tro dig eftersom du kommer att se ut som en expert på korvar.</item_description>
 			<proper_name>true</proper_name>
@@ -25480,7 +25495,7 @@ Skräddarsydda dekaler kan tillämpas på detta föremål.</item_description>
 			<name>The Flamboyant Flamenco</name>
 			<defindex>627</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Sombrero</item_type_name>
 			<item_name>Den Flambojanta Flamencon</item_name>
 			<item_description>Hjälp dina fiender fira De dödas dag genom att bära denna hatt och sedan döda dem.</item_description>
 			<proper_name>true</proper_name>
@@ -26056,7 +26071,7 @@ Skräddarsydda dekaler kan tillämpas på detta föremål.</item_description>
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Skjorta</item_type_name>
+			<item_type_name>Bow Tie</item_type_name>
 			<item_name>Dr. Whoa</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -26304,7 +26319,7 @@ Skräddarsydda dekaler kan tillämpas på detta föremål.</item_description>
 			<name>The Head Warmer</name>
 			<defindex>644</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Huva</item_type_name>
 			<item_name>Huvudvärmaren</item_name>
 			<item_description>Detta är en pyromans bästa vän, en hatt som håller ditt huvud vid en skön temperatur på 105 grader, medan du mumlar hallucinationer som framkommer genom att ha på sig en hatt som långsamt kokar din hjärna.</item_description>
 			<proper_name>true</proper_name>
@@ -26449,6 +26464,11 @@ Skräddarsydda dekaler kan tillämpas på detta föremål.</item_description>
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -26786,7 +26806,7 @@ Skräddarsydda dekaler kan tillämpas på detta föremål.</item_description>
 			<name>The Bootie Time</name>
 			<defindex>653</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kläder</item_type_name>
+			<item_type_name>Stövlar</item_type_name>
 			<item_name>Stöveldags</item_name>
 			<item_description>Din snygging! Din dansare! Din förförare! Din BLIXT! Dra Tomtens släde själv, din sexiga lilla man.</item_description>
 			<proper_name>true</proper_name>
@@ -30810,7 +30830,7 @@ Huvuden kommer rulla.</item_description>
 			<name>The Toss-Proof Towel</name>
 			<defindex>757</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kläder</item_type_name>
+			<item_type_name>Handduk</item_type_name>
 			<item_name>Kastsäkra Handduken</item_name>
 			<item_description>Se till att du aldrig kastar in handduken, inte ens oavsiktligt, genom att ha den nära till hands, där den inte kan springa iväg och ge upp som en fegis när du inte tittar.</item_description>
 			<proper_name>true</proper_name>
@@ -30947,7 +30967,7 @@ Huvuden kommer rulla.</item_description>
 			<name>The Front Runner</name>
 			<defindex>760</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Diadem</item_type_name>
 			<item_name>Frontlöparen</item_name>
 			<item_description>Detta minnessvettband är en kärleksfull hyllning till hjältarna - och vi använder inte det ordet lättvindigt - som lever sina liv som svettiga ljus i vinden.</item_description>
 			<proper_name>true</proper_name>
@@ -31659,6 +31679,11 @@ Huvuden kommer rulla.</item_description>
 				<can_killstreakify>true</can_killstreakify>
 				<can_consume>true</can_consume>
 			</capabilities>
+			<styles>
+				<style>
+					<name>TF_UnknownStyle</name>
+				</style>
+			</styles>
 			<used_by_classes>
 				<class>Scout</class>
 			</used_by_classes>
@@ -32123,7 +32148,7 @@ Huvuden kommer rulla.</item_description>
 			<name>The Business Casual</name>
 			<defindex>782</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Skjorta</item_type_name>
+			<item_type_name>Kostym</item_type_name>
 			<item_name>Vardagliga Kontoristen</item_name>
 			<item_description>Det är avslappnade affärer på framsidan, och mer avslappnade affärer på baksidan. Kolla nu på sidorna. Japp. Avslappnade affärer där också. Täck för alla avslappnade affärsbaser med denna uppknäppta kavaj.</item_description>
 			<proper_name>true</proper_name>
@@ -32236,7 +32261,7 @@ Huvuden kommer rulla.</item_description>
 			<name>The Idea Tube</name>
 			<defindex>784</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ryggsäck</item_type_name>
+			<item_type_name>Ritningar</item_type_name>
 			<item_name>Idéröret</item_name>
 			<item_description>Denna stiliga lädercylinder är bättre än dagboken på alla sätt. Har du hemliga tankar? Skriv ner dem, knyckla ihop dem och stoppa ner dem i röret. Det är även otroligt lätt att hitta en tanke när du behöver den. Allt du behöver göra är att tömma tuben så finns alla där. Du är bara en enkel utslätning från att komma ihåg den.</item_description>
 			<proper_name>true</proper_name>
@@ -32285,7 +32310,7 @@ Huvuden kommer rulla.</item_description>
 			<name>Robot Chicken Hat</name>
 			<defindex>785</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Kosmetisk förstärkning</item_type_name>
 			<item_name>Robot Chickens hatt</item_name>
 			<item_description>Varför gick hönan EGENTLIGEN över vägen? För att bli överkörd, stulen av en galen vetenskapsman och bli omvandlad till en läskig cyborg som du kan ha på huvudet. Så nästa gång du hör någon säga det skämtet, sätt den där självbelåtna skämtberättaren på plats. För du har alla FAKTA.</item_description>
 			<proper_name>false</proper_name>
@@ -33860,7 +33885,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Russian Rocketeer</name>
 			<defindex>820</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ryggsäck</item_type_name>
+			<item_type_name>Bränsletank</item_type_name>
 			<item_name>Den Ryska Raketuppskjutaren</item_name>
 			<item_description>Det senaste inom rymd-primat framdrivning, denna ryggraket har testats exklusivt av apor! Vi kan inte betona tillräckligt över hur få mänskliga provflygningar vi genomfört med denna produkt!</item_description>
 			<proper_name>true</proper_name>
@@ -33965,7 +33990,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Pocket Purrer</name>
 			<defindex>823</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Väska</item_type_name>
+			<item_type_name>Fickkamrat</item_type_name>
 			<item_name>Fickspinnaren</item_name>
 			<item_description>Det är inte så känt att katter är fantastiska ingenjörer. Ta och fråga om det nästa gång du ser en. Ifall du inte pratar katt betyder &quot;mjau&quot; &quot;den konsolen avleds över dess tvärbjälke av typ g.&quot; Den kommer förmodligen säga det en hel del.</item_description>
 			<proper_name>true</proper_name>
@@ -34019,7 +34044,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Koala Compact</name>
 			<defindex>824</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Väska</item_type_name>
+			<item_type_name>Fickkamrat</item_type_name>
 			<item_name>Den Kompakta Koalan</item_name>
 			<item_description>Se dina fiender skälva av skräck vid åsynen av denna lilla koala! Hör de skrika när de ser hans hemska lilla hatt! Känn doften av rädsla när de inser hur djävulskt liten den är! Varning: Du kan kanske inte hantera skräcken själv!</item_description>
 			<proper_name>true</proper_name>
@@ -34179,7 +34204,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Track Terrorizer</name>
 			<defindex>827</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Skjorta</item_type_name>
+			<item_type_name>Jacka</item_type_name>
 			<item_name>Löparplågan</item_name>
 			<item_description>Under en kort tid på gymnasiet gick Scout med i löparlaget som ett av hans många försök att få tjejer. Han sparkades ut ur laget efter tre dagar när alla förstod att han var 23 år och inte ens gick på skolan.</item_description>
 			<proper_name>true</proper_name>
@@ -35074,7 +35099,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Tin Pot</name>
 			<defindex>844</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Hjälm</item_type_name>
 			<item_name>Tennkannan</item_name>
 			<item_description>Det bästa med den här hjälmen är att den stoppar kulor (nej det gör den inte)! Titta på den - den är gjord av robotmetall! Kulor kan inte gå genom robotmetall (det kan de verkligen göra)! Det finns verkligen inget som kan skada dig när du bär den här hjälmen (det finns det absolut).</item_description>
 			<proper_name>true</proper_name>
@@ -35270,7 +35295,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Tin-1000</name>
 			<defindex>848</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Hjälm</item_type_name>
 			<item_name>Tenn-1000</item_name>
 			<item_description>Stör folk dig när du försöker jobba? Ta bara på dig Tenn-1000, stirra orubbligen på dem med dina själlösa, röda, robotögon och se på medan de slinker iväg av fasa. Det är ett bra sätt att tunna ut din vänskapskrets – snabbt!</item_description>
 			<proper_name>true</proper_name>
@@ -35497,7 +35522,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>Area 451</name>
 			<defindex>854</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Mask</item_type_name>
 			<item_name>Area 451</item_name>
 			<item_description>Om utomjordingar någonsin invaderar Badlands och använder sina speciella utomjordingskrafter för att få alla våra huvuden att se ut som utomjordingshuvuden, är detta en vetenskapligt korrekt representation av hur Pyro skulle se ut. Vi försökte göra liknande prototyper för resten av TF-laget, men vi gjorde en av Heavy och har sedan dess inte slutat gråta och spy tillräckligt länge för att hinna göra de andra.</item_description>
 			<proper_name>false</proper_name>
@@ -35878,6 +35903,11 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 					<name>kill eater kill type</name>
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
+				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
 				</attribute>
 			</attributes>
 		</item>
@@ -36516,7 +36546,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Foppish Physician</name>
 			<defindex>878</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kläder</item_type_name>
+			<item_type_name>Uniform</item_type_name>
 			<item_name>Den snobbiga läkaren</item_name>
 			<item_description>Oavsett om du trepanerar en skalle för att släppa ut sjukdomsandarna eller sätter tillräckligt många iglar på en patient så att patienten svimmar av blodförlust innan du skär av någon lem som ser misstänkt ut kommer denna prydliga slitna skjorta och rock försäkra dina patienter om att de kom till rätt ställe för sin farligt galna 1800-talsmedicin.</item_description>
 			<proper_name>true</proper_name>
@@ -36573,7 +36603,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Distinguished Rogue</name>
 			<defindex>879</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kläder</item_type_name>
+			<item_type_name>Uniform</item_type_name>
 			<item_name>Den förnämliga bedragaren</item_name>
 			<item_description>Denna rock gör så mycket av de tunga lyften för att få dig att se ut som en sofistikerad spion att du inte behöver bära något annat. Se hur blickarna vänds mot dig nästa gång du är på en fin gala helt naken förutom rocken. Så avundsjuka. Hur är det med killen som ringer polisen? Är HAN avundsjuk? Ja, det är han.</item_description>
 			<proper_name>true</proper_name>
@@ -38236,7 +38266,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Scarecrow</name>
 			<defindex>919</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Kostymdel</item_type_name>
 			<item_name>Fågelskrämman</item_name>
 			<item_description>Behöver du en fågelskrämma men saknar trä och halm? Varför inte fånga in Spionen, sy igen hans mun, ge honom knappar som ögon och sätta ut honom i ditt majsfält?  Han bryr sig säkert inte. Alla gillar majs.</item_description>
 			<proper_name>true</proper_name>
@@ -38328,7 +38358,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Executioner</name>
 			<defindex>921</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Huva</item_type_name>
 			<item_name>Avrättaren</item_name>
 			<item_description>Att vara en avrättare är mycket mer än att bara döda folk. Ibland får du tortera dem först. Tips: För att göra saker intressanta, varför inte tortera någon tills de skriker det hemliga ordet? (Psst: det hemliga ordet är &quot;Frihet&quot;.)</item_description>
 			<proper_name>true</proper_name>
@@ -38580,7 +38610,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Zipperface</name>
 			<defindex>926</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Sår</item_type_name>
 			<item_name>Dragkedjeansiktet</item_name>
 			<item_description>&quot;Farsan, hur ser din skalle ut?&quot; &quot;Jag antar att vi aldrig får veta, tack vare mitt dumma ansikte.&quot; Pow-zoop! Dragkedjeansikte! Se aldrig dum ut framför barnen igen!</item_description>
 			<proper_name>true</proper_name>
@@ -38825,7 +38855,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Grand Duchess Fairy Wings</name>
 			<defindex>931</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Vingar</item_type_name>
 			<item_name>Storhertiginnans Fevingar</item_name>
 			<item_description>Fira storhertiginnan Anastasia Nikolaevnas liv med denna dystra historiska dräkt. Njut av denna replik av de fevingar hon bar när hon regerade Ryssland från sin trettio meter höga geléhallontron.</item_description>
 			<proper_name>true</proper_name>
@@ -38875,7 +38905,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Grand Duchess Tiara</name>
 			<defindex>932</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Krona</item_type_name>
 			<item_name>Storhertiginnans Tiara</item_name>
 			<item_description>Fira storhertiginnan Anastasia Nikolaevnas liv med denna dystra historiska dräkt. Njut av denna replik av den tiara hon bar när hon regerade Ryssland från sin trettio meter höga geléhallontron.</item_description>
 			<proper_name>true</proper_name>
@@ -39119,7 +39149,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Wraith Wrap</name>
 			<defindex>937</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kläder</item_type_name>
+			<item_type_name>Huva</item_type_name>
 			<item_name>Vålnadsluvan</item_name>
 			<item_description>Den perfekta accessoaren för att bibehålla anonymitet medan du stjäl ringar från dvärgar.</item_description>
 			<proper_name>true</proper_name>
@@ -39166,7 +39196,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Coffin Kit</name>
 			<defindex>938</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ryggsäck</item_type_name>
+			<item_type_name>Likkista</item_type_name>
 			<item_name>Kistkitet</item_name>
 			<item_description>Olikt andra överlevnadskit antar detta händiga sistahjälpenkit rätteligen att när du är i en överlevnadssituation så kommer du att dö. Dra i utlösningslinan för att blåsa upp miniaturkistan till en som passar för lik, så att du kan dö in i den.</item_description>
 			<proper_name>true</proper_name>
@@ -39548,7 +39578,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Siberian Sophisticate</name>
 			<defindex>946</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Skjorta</item_type_name>
+			<item_type_name>Kostym</item_type_name>
 			<item_name>Den sofistikerade sibiriern</item_name>
 			<item_description>Skjortan och slipsen låter fienden veta att du menar affärer. Men den kortärmade västen berättar att du är den sortens affärsman som inte kan hitta en kavaj som döljer dina enorma vapen.</item_description>
 			<proper_name>true</proper_name>
@@ -40988,7 +41018,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>Der Wintermantel</name>
 			<defindex>978</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kläder</item_type_name>
+			<item_type_name>Rock</item_type_name>
 			<item_name>Der Wintermantel</item_name>
 			<item_description>Den här pälskappan/tjocktröje-kombinationen kommer med vår Mann Co.-garanti att, som med alla våra produkter, minst 3 utrotningshotade arter försvann under tillverkandet av den här produkten. Obs: Pälsen är syntetisk.</item_description>
 			<proper_name>false</proper_name>
@@ -41150,7 +41180,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Cold Killer</name>
 			<defindex>981</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Huva</item_type_name>
 			<item_name>Den Kallblodiga Mördaren</item_name>
 			<item_description>Blanda dig in bland vintriga skuggor med Den Kallblodiga Mördaren, om man antar att skuggorna är en blandning av  vitt, rött, brunt och kaki.</item_description>
 			<proper_name>true</proper_name>
@@ -41431,7 +41461,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Mutton Mann</name>
 			<defindex>986</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hår</item_type_name>
+			<item_type_name>Ansiktshår</item_type_name>
 			<item_name>Mannliga Polisonger</item_name>
 			<item_description>Gläds åt det absolut senaste inom artonhundratalets polisong-mode med dessa lystra, ansiktskramande polisonger. Det finns ingen mat på de här käkarna, kvinnor—men rikligt med hunk.</item_description>
 			<proper_name>true</proper_name>
@@ -41780,7 +41810,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>Antlers</name>
 			<defindex>993</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kosmetiskt föremål</item_type_name>
+			<item_type_name>Horn</item_type_name>
 			<item_name>Horn</item_name>
 			<item_description>Ge dina motståndare en tveksamhetens gåva den här julen när de stannar upp och tänker, &quot;Är det där en söt liten ren, eller-&quot; KA-BLAM! Död.</item_description>
 			<proper_name>false</proper_name>
@@ -43158,7 +43188,7 @@ Hur som helst så kommer de antagligen att undvika dig vid ingången till affär
 			<name>The Pounding Father</name>
 			<defindex>1018</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Hår</item_type_name>
 			<item_name>Grundsläggaren</item_name>
 			<item_description>Heavy kan ej ljuga. Heavy är första presidenten av Förenta Staterna. Av krossa små bebismän.</item_description>
 			<proper_name>true</proper_name>
@@ -43784,7 +43814,7 @@ Hur som helst så kommer de antagligen att undvika dig vid ingången till affär
 			<name>The Necronomicrown</name>
 			<defindex>1031</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Krona</item_type_name>
 			<item_name>Necronomikronan</item_name>
 			<item_description>Likt alla identiska tvillingar föddes du av en blåsa från ditt syskons nacke, växte till ett ondsint huvud, och föll till slut av din tvilling i din exakt kopierade kropp. Nu kan ni inte skilja på varandra längre! Sluta behöva gissa med den här utmärkande demoniska dödskallehatten.</item_description>
 			<proper_name>true</proper_name>
@@ -44085,7 +44115,7 @@ ut till upp till 23 andra på servern!</item_description>
 			<name>The Breather Bag</name>
 			<defindex>1038</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Mask</item_type_name>
 			<item_name>Andningspåsen</item_name>
 			<item_description>Ända sedan man uppfann soppåsen har människan längtat efter att sätta den på huvudet. Hittills har detta vanligtvis medfört ögonblicklig kvävning. TILLS NU! Plastpåse över huvudet? Andas luft? Tack vare genierna på AnsiktsPåsHål AB behöver du inte välja.</item_description>
 			<proper_name>true</proper_name>
@@ -44182,7 +44212,7 @@ ut till upp till 23 andra på servern!</item_description>
 			<name>The Bacteria Blocker</name>
 			<defindex>1040</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Huva</item_type_name>
 			<item_name>Bakterieblockeraren</item_name>
 			<item_description>Det mänskliga ansiktet är naturens soptunna. Allt från saliv (hångel) till motorfett (bilmeckande) till klumpar av halvtuggad biff (lunchen) kan hittas på det genomsnittliga ansiktet (dvs ditt). Håll det marginellt mindre smutsigt med Bakterieblockeraren.</item_description>
 			<proper_name>true</proper_name>
@@ -45145,7 +45175,7 @@ Utrusta den för att kunna plocka och kasta trollformler.</item_description>
 			<name>The War on Smissmas Battle Socks</name>
 			<defindex>1074</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Prydnadsbomber</item_type_name>
+			<item_type_name>Strumpor</item_type_name>
 			<item_name>Smissmas-krigets stridssockor</item_name>
 			<item_description>Upplåst genom att tillverka märket för Steams julrea 2013.</item_description>
 			<proper_name>true</proper_name>
@@ -45197,7 +45227,7 @@ Utrusta den för att kunna plocka och kasta trollformler.</item_description>
 			<name>The Sack Fulla Smissmas</name>
 			<defindex>1075</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Ryggsäck</item_type_name>
+			<item_type_name>Strumpa</item_type_name>
 			<item_name>Smissmas-säcken</item_name>
 			<item_description>Upplåst genom att tillverka märket för Steams julrea 2013.</item_description>
 			<proper_name>true</proper_name>
@@ -45997,6 +46027,11 @@ Vaktgevär är inaktiva i 3 sekunder efter du släpper kontrollen.</item_descrip
 					<class>kill_eater_kill_type</class>
 					<value>64</value>
 				</attribute>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 			</attributes>
 		</item>
 		<item>
@@ -46201,7 +46236,7 @@ Vaktgevär är inaktiva i 3 sekunder efter du släpper kontrollen.</item_descrip
 			<name>The Criminal Cloak</name>
 			<defindex>1094</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Cape</item_type_name>
+			<item_type_name>Väst</item_type_name>
 			<item_name>The Criminal Cloak</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -47821,6 +47856,11 @@ Högre nivåer gör att fler ankor hittas.</item_description>
 				</style>
 			</styles>
 			<attributes>
+				<attribute>
+					<name>counts as assister is some kind of pet this update is going to be awesome</name>
+					<class>counts_as_assister</class>
+					<value>1</value>
+				</attribute>
 				<attribute>
 					<name>display duck leaderboard</name>
 					<class>display_duck_leaderboard</class>
