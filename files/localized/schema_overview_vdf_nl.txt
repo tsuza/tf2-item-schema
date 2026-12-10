@@ -13672,7 +13672,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"system"	"utaunt_spider_purple_parent"
 			"id"	"3048"
 			"attach_to_rootbone"	"0"
-			"name"	"Creepy Crawlies"
+			"name"	"Sinistere Spinnen"
 		}
 		"482"
 		{
@@ -13861,7 +13861,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"system"	"utaunt_treespiral_green_parent"
 			"id"	"3077"
 			"attach_to_rootbone"	"0"
-			"name"	"Minty Cypress"
+			"name"	"Chique Cipres"
 		}
 		"509"
 		{
@@ -14757,28 +14757,28 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"system"	"utaunt_phantasam_purple_parent"
 			"id"	"3205"
 			"attach_to_rootbone"	"0"
-			"name"	"Haunted Mist"
+			"name"	"Naargeestige Nevel"
 		}
 		"637"
 		{
 			"system"	"utaunt_multicurse_teamcolor_red"
 			"id"	"3206"
 			"attach_to_rootbone"	"0"
-			"name"	"Split Malice"
+			"name"	"Verdeeld Venijn"
 		}
 		"638"
 		{
 			"system"	"utaunt_multicurse_teamcolor_blue"
 			"id"	"3207"
 			"attach_to_rootbone"	"0"
-			"name"	"Split Malice"
+			"name"	"Verdeeld Venijn"
 		}
 		"639"
 		{
 			"system"	"utaunt_voidcrawlers_parent"
 			"id"	"3208"
 			"attach_to_rootbone"	"0"
-			"name"	"Void Crawlers"
+			"name"	"Wereldvreemde Wezentjes"
 		}
 		"640"
 		{
@@ -14883,7 +14883,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost."
 			"system"	"utaunt_80smalfunction_parent"
 			"id"	"3223"
 			"attach_to_rootbone"	"0"
-			"name"	"Circuit Break"
+			"name"	"Doorgeslagen Stoppen"
 		}
 		"655"
 		{

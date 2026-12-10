@@ -9552,7 +9552,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Polycount Pin</name>
 			<defindex>262</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Medaglia della comunità</item_type_name>
+			<item_type_name>Medaglia della Comunità</item_type_name>
 			<item_name>La Spilla di Polycount</item_name>
 			<item_description>Conferita ai partecipanti del concorso di Polycount.</item_description>
 			<proper_name>false</proper_name>
@@ -29098,7 +29098,7 @@ Fuoco secondario: rilascia un&apos;onda d&apos;urto che spinge via nemici e proi
 			<item_class>tf_wearable</item_class>
 			<item_type_name>Cappello</item_type_name>
 			<item_name>Il Filatelista</item_name>
-			<item_description>Grazie per aver fatto ieri più per supportare la comunità di creatori di mappe di TF2 più di ogni altro con i tuoi francobolii! Indossa questo cappello con orgoglio: domani avrà un nuovo proprietario.</item_description>
+			<item_description>Grazie per aver fatto ieri più per supportare la Comunità di creatori di mappe di TF2 più di ogni altro con i tuoi francobolii! Indossa questo cappello con orgoglio: domani avrà un nuovo proprietario.</item_description>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
 			<model_player>models/player/items/all_class/stamper_Scout.mdl</model_player>

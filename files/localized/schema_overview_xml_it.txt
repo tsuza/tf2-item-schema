@@ -1460,7 +1460,7 @@ Può essere utilizzato per spegnere un fuoco</description_string>
 			<name>community description</name>
 			<defindex>132</defindex>
 			<attribute_class>desc_community_description</attribute_class>
-			<description_string>Conferito ai meritevoli collaboratori della comunità</description_string>
+			<description_string>Conferito ai meritevoli collaboratori della Comunità</description_string>
 			<description_format>value_is_percentage</description_format>
 			<effect_type>neutral</effect_type>
 			<hidden>true</hidden>
@@ -5828,7 +5828,7 @@ Infligge mini-critici colpendo da davanti i nemici che vanno a fuoco</descriptio
 			<name>tag__eotlearlysupport</name>
 			<defindex>703</defindex>
 			<attribute_class>tag__eotlearlysupport</attribute_class>
-			<description_string>Sostenitore iniziale dell&apos;aggiornamento della comunità di End of the Line</description_string>
+			<description_string>Sostenitore iniziale dell&apos;aggiornamento della Comunità di End of the Line</description_string>
 			<description_format>value_is_additive</description_format>
 			<effect_type>positive</effect_type>
 			<hidden>false</hidden>

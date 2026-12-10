@@ -12144,7 +12144,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_spider_purple_parent</system>
 			<id>3048</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Creepy Crawlies</name>
+			<name>Sinistere Spinnen</name>
 		</particle>
 		<particle>
 			<system>utaunt_tf2smissmas_tree_parent</system>
@@ -12306,7 +12306,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_treespiral_green_parent</system>
 			<id>3077</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Minty Cypress</name>
+			<name>Chique Cipres</name>
 		</particle>
 		<particle>
 			<system>utaunt_treespiral_purple_parent</system>
@@ -13074,25 +13074,25 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_phantasam_purple_parent</system>
 			<id>3205</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Haunted Mist</name>
+			<name>Naargeestige Nevel</name>
 		</particle>
 		<particle>
 			<system>utaunt_multicurse_teamcolor_red</system>
 			<id>3206</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Split Malice</name>
+			<name>Verdeeld Venijn</name>
 		</particle>
 		<particle>
 			<system>utaunt_multicurse_teamcolor_blue</system>
 			<id>3207</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Split Malice</name>
+			<name>Verdeeld Venijn</name>
 		</particle>
 		<particle>
 			<system>utaunt_voidcrawlers_parent</system>
 			<id>3208</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Void Crawlers</name>
+			<name>Wereldvreemde Wezentjes</name>
 		</particle>
 		<particle>
 			<system>utaunt_tarpit_dinos_parent</system>
@@ -13182,7 +13182,7 @@ Dodelijke klappen op brandende spelers geven je een snelheidsboost.</description
 			<system>utaunt_80smalfunction_parent</system>
 			<id>3223</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Circuit Break</name>
+			<name>Doorgeslagen Stoppen</name>
 		</particle>
 		<particle>
 			<system>utaunt_wheatfield_parent</system>
