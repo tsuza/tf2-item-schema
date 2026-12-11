@@ -1,7 +1,7 @@
 {
 	"result": {
 		"status": 1,
-		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt",
+		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.4bc3b220b3bafcab9b09e70e875ce03e8082a588.txt",
 		"qualities": {
 			"Normal": 0,
 			"rarity1": 1,
@@ -1592,7 +1592,7 @@
 				"name": "damage applies to sappers",
 				"defindex": 146,
 				"attribute_class": "set_dmg_apply_to_sapper",
-				"description_string": "Schade verwijdert Sappers",
+				"description_string": "Schade verwijdert sappers",
 				"description_format": "value_is_additive",
 				"effect_type": "positive",
 				"hidden": false,
@@ -3223,7 +3223,7 @@
 				"name": "robo sapper",
 				"defindex": 320,
 				"attribute_class": "robo_sapper",
-				"description_string": "Verhoogde Sapperstraal en -duur op robots",
+				"description_string": "Verhoogde sapperstraal en -duur op robots",
 				"description_format": "value_is_additive",
 				"effect_type": "positive",
 				"hidden": false,
@@ -14960,7 +14960,7 @@
 			},
 			{
 				"type": 24,
-				"type_name": "Gesapte constructies",
+				"type_name": "Gesaboteerde constructies",
 				"level_data": "KillEater_SapperRank"
 			},
 			{

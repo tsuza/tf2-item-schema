@@ -99535,6 +99535,25 @@
                 "item_name": "#TF_dec26_captain_kringle",
                 "item_description": "#TF_dec26_captain_kringle_Desc",
                 "equip_region": "hat",
+                "image_inventory": "backpack/workshop/player/items/all_class/dec26_captain_kringle/dec26_captain_kringle",
+                "capabilities": {
+                    "can_craft_count": "1",
+                    "paintable": "1"
+                },
+                "model_player_per_class": {
+                    "basename": "models/workshop/player/items/all_class/dec26_captain_kringle/dec26_captain_kringle_%s.mdl"
+                },
+                "used_by_classes": {
+                    "scout": "1",
+                    "sniper": "1",
+                    "soldier": "1",
+                    "demoman": "1",
+                    "medic": "1",
+                    "heavy": "1",
+                    "pyro": "1",
+                    "spy": "1",
+                    "engineer": "1"
+                },
                 "visuals": {
                     "player_bodygroups": {
                         "hat": "1",
@@ -99566,25 +99585,6 @@
                             "name": "#TF_style2"
                         }
                     }
-                },
-                "image_inventory": "backpack/workshop/player/items/all_class/dec26_captain_kringle/dec26_captain_kringle",
-                "capabilities": {
-                    "can_craft_count": "1",
-                    "paintable": "1"
-                },
-                "model_player_per_class": {
-                    "basename": "models/workshop/player/items/all_class/dec26_captain_kringle/dec26_captain_kringle_%s.mdl"
-                },
-                "used_by_classes": {
-                    "scout": "1",
-                    "sniper": "1",
-                    "soldier": "1",
-                    "demoman": "1",
-                    "medic": "1",
-                    "heavy": "1",
-                    "pyro": "1",
-                    "spy": "1",
-                    "engineer": "1"
                 },
                 "mouse_pressed_sound": "ui/item_hat_pickup.wav",
                 "drop_sound": "ui/item_hat_drop.wav"
@@ -99762,31 +99762,6 @@
                 "item_description": "#TF_dec26_lumberslacks_Desc",
                 "item_type_name": "#TF_Wearable_Pants",
                 "equip_region": "pants",
-                "visuals": {
-                    "player_bodygroups": {
-                        "bullets": "1"
-                    },
-                    "styles": {
-                        "0": {
-                            "model_player": "models/workshop/player/items/heavy/dec26_lumberslacks/dec26_lumberslacks.mdl",
-                            "skin_red": "0",
-                            "skin_blu": "1",
-                            "name": "#TF_style0"
-                        },
-                        "1": {
-                            "model_player": "models/workshop/player/items/heavy/dec26_lumberslacks_style2/dec26_lumberslacks_style2.mdl",
-                            "skin_red": "0",
-                            "skin_blu": "1",
-                            "name": "#TF_style1"
-                        },
-                        "2": {
-                            "model_player": "models/workshop/player/items/heavy/dec26_lumberslacks_style3/dec26_lumberslacks_style3.mdl",
-                            "skin_red": "0",
-                            "skin_blu": "1",
-                            "name": "#TF_style2"
-                        }
-                    }
-                },
                 "image_inventory": "backpack/workshop/player/items/heavy/dec26_lumberslacks/dec26_lumberslacks",
                 "capabilities": {
                     "can_craft_count": "1",
@@ -99795,6 +99770,34 @@
                 "model_player": "models/workshop/player/items/heavy/dec26_lumberslacks/dec26_lumberslacks.mdl",
                 "used_by_classes": {
                     "heavy": "1"
+                },
+                "visuals": {
+                    "styles": {
+                        "0": {
+                            "model_player": "models/workshop/player/items/heavy/dec26_lumberslacks/dec26_lumberslacks.mdl",
+                            "skin_red": "0",
+                            "skin_blu": "1",
+                            "name": "#TF_style0",
+                            "additional_hidden_bodygroups": {
+                                "bullets": "1"
+                            }
+                        },
+                        "1": {
+                            "model_player": "models/workshop/player/items/heavy/dec26_lumberslacks_style2/dec26_lumberslacks_style2.mdl",
+                            "skin_red": "0",
+                            "skin_blu": "1",
+                            "name": "#TF_style1",
+                            "additional_hidden_bodygroups": {
+                                "bullets": "1"
+                            }
+                        },
+                        "2": {
+                            "model_player": "models/workshop/player/items/heavy/dec26_lumberslacks_style3/dec26_lumberslacks_style3.mdl",
+                            "skin_red": "0",
+                            "skin_blu": "1",
+                            "name": "#TF_style2"
+                        }
+                    }
                 },
                 "mouse_pressed_sound": "ui/item_hat_pickup.wav",
                 "drop_sound": "ui/item_hat_drop.wav"
@@ -99875,6 +99878,15 @@
                 "item_description": "#TF_dec26_knights_oath_Desc",
                 "item_type_name": "#TF_Wearable_Armor",
                 "equip_region": "shirt",
+                "image_inventory": "backpack/workshop/player/items/demo/dec26_knights_oath/dec26_knights_oath",
+                "capabilities": {
+                    "can_craft_count": "1",
+                    "paintable": "1"
+                },
+                "model_player": "models/workshop/player/items/demo/dec26_knights_oath/dec26_knights_oath.mdl",
+                "used_by_classes": {
+                    "demoman": "1"
+                },
                 "visuals": {
                     "player_bodygroups": {
                         "grenades": "1"
@@ -99893,15 +99905,6 @@
                             "name": "#TF_dec26_knights_oath_style2"
                         }
                     }
-                },
-                "image_inventory": "backpack/workshop/player/items/demo/dec26_knights_oath/dec26_knights_oath",
-                "capabilities": {
-                    "can_craft_count": "1",
-                    "paintable": "1"
-                },
-                "model_player": "models/workshop/player/items/demo/dec26_knights_oath/dec26_knights_oath.mdl",
-                "used_by_classes": {
-                    "demoman": "1"
                 },
                 "mouse_pressed_sound": "ui/item_helmet_pickup.wav",
                 "drop_sound": "ui/item_helmet_drop.wav"
@@ -99973,6 +99976,15 @@
                 "item_description": "#TF_dec26_gridiron_gunner_Desc",
                 "item_type_name": "#TF_Wearable_Helmet",
                 "equip_region": "hat",
+                "image_inventory": "backpack/workshop/player/items/scout/dec26_gridiron_gunner/dec26_gridiron_gunner",
+                "capabilities": {
+                    "can_craft_count": "1",
+                    "paintable": "1"
+                },
+                "model_player": "models/workshop/player/items/scout/dec26_gridiron_gunner/dec26_gridiron_gunner.mdl",
+                "used_by_classes": {
+                    "scout": "1"
+                },
                 "visuals": {
                     "player_bodygroups": {
                         "hat": "1",
@@ -99993,15 +100005,6 @@
                         }
                     }
                 },
-                "image_inventory": "backpack/workshop/player/items/scout/dec26_gridiron_gunner/dec26_gridiron_gunner",
-                "capabilities": {
-                    "can_craft_count": "1",
-                    "paintable": "1"
-                },
-                "model_player": "models/workshop/player/items/scout/dec26_gridiron_gunner/dec26_gridiron_gunner.mdl",
-                "used_by_classes": {
-                    "scout": "1"
-                },
                 "mouse_pressed_sound": "ui/item_helmet_pickup.wav",
                 "drop_sound": "ui/item_helmet_drop.wav"
             },
@@ -100013,6 +100016,15 @@
                 "item_type_name": "#TF_Wearable_Armor",
                 "equip_region": "shirt",
                 "propername": "1",
+                "image_inventory": "backpack/workshop/player/items/scout/dec26_super_baller/dec26_super_baller",
+                "capabilities": {
+                    "can_craft_count": "1",
+                    "paintable": "1"
+                },
+                "model_player": "models/workshop/player/items/scout/dec26_super_baller/dec26_super_baller.mdl",
+                "used_by_classes": {
+                    "scout": "1"
+                },
                 "visuals": {
                     "player_bodygroups": {
                         "dogtags": "1"
@@ -100031,15 +100043,6 @@
                             "name": "#TF_dec26_super_baller_style2"
                         }
                     }
-                },
-                "image_inventory": "backpack/workshop/player/items/scout/dec26_super_baller/dec26_super_baller",
-                "capabilities": {
-                    "can_craft_count": "1",
-                    "paintable": "1"
-                },
-                "model_player": "models/workshop/player/items/scout/dec26_super_baller/dec26_super_baller.mdl",
-                "used_by_classes": {
-                    "scout": "1"
                 },
                 "mouse_pressed_sound": "ui/item_hat_pickup.wav",
                 "drop_sound": "ui/item_hat_drop.wav"

@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4bc3b220b3bafcab9b09e70e875ce03e8082a588.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -26070,7 +26070,7 @@ Gamescom 2011</item_description>
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bow Tie</item_type_name>
+			<item_type_name>ボウタイ</item_type_name>
 			<item_name>Dr. Whoa</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>

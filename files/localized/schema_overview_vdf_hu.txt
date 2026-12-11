@@ -1,7 +1,7 @@
 "result"
 {
 	"status"	"1"
-	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.ab28069b60b048e5b799e14253862282b6089c08.txt"
+	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.4bc3b220b3bafcab9b09e70e875ce03e8082a588.txt"
 	"qualities"
 	{
 		"Normal"	"0"
@@ -13169,7 +13169,7 @@ A halálos találat égő játékoson sebességbónuszt ad."
 			"id"	"429"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Aegis"
+			"name"	"Mennyei oltalom"
 		}
 		"412"
 		{
@@ -13177,7 +13177,7 @@ A halálos találat égő játékoson sebességbónuszt ad."
 			"id"	"430"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Aegis"
+			"name"	"Mennyei oltalom"
 		}
 		"413"
 		{
@@ -13185,7 +13185,7 @@ A halálos találat égő játékoson sebességbónuszt ad."
 			"id"	"431"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Dial"
+			"name"	"Mennyei tárcsa"
 		}
 		"414"
 		{
@@ -13193,7 +13193,7 @@ A halálos találat égő játékoson sebességbónuszt ad."
 			"id"	"432"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Gyre"
+			"name"	"Mennyei körforgás"
 		}
 		"415"
 		{
@@ -13201,7 +13201,7 @@ A halálos találat égő játékoson sebességbónuszt ad."
 			"id"	"433"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Company Gift"
+			"name"	"Céges ajándék"
 		}
 		"416"
 		{
@@ -13209,7 +13209,7 @@ A halálos találat égő játékoson sebességbónuszt ad."
 			"id"	"434"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Company Gift"
+			"name"	"Céges ajándék"
 		}
 		"417"
 		{
@@ -13217,7 +13217,7 @@ A halálos találat égő játékoson sebességbónuszt ad."
 			"id"	"435"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Fimbulwinter"
+			"name"	"Fimbulvinter"
 		}
 		"418"
 		{
@@ -13225,7 +13225,7 @@ A halálos találat égő játékoson sebességbónuszt ad."
 			"id"	"436"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Fimbulwinter"
+			"name"	"Fimbulvinter"
 		}
 		"419"
 		{
@@ -13233,7 +13233,7 @@ A halálos találat égő játékoson sebességbónuszt ad."
 			"id"	"437"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Gilded Snowflakes"
+			"name"	"Aranyozott hópihék"
 		}
 		"420"
 		{
@@ -13241,7 +13241,7 @@ A halálos találat égő játékoson sebességbónuszt ad."
 			"id"	"438"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Gilded Snowflakes"
+			"name"	"Aranyozott hópihék"
 		}
 		"421"
 		{
@@ -13249,7 +13249,7 @@ A halálos találat égő játékoson sebességbónuszt ad."
 			"id"	"439"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Blessed Snowflakes"
+			"name"	"Áldott hópihék"
 		}
 		"422"
 		{
@@ -15024,77 +15024,77 @@ A halálos találat égő játékoson sebességbónuszt ad."
 			"system"	"utaunt_spiralcool_green_parent"
 			"id"	"3243"
 			"attach_to_rootbone"	"0"
-			"name"	"Hexed Helix"
+			"name"	"Bűbájos spirál"
 		}
 		"675"
 		{
 			"system"	"utaunt_spiralcool_orange_parent"
 			"id"	"3244"
 			"attach_to_rootbone"	"0"
-			"name"	"Twisting Trance"
+			"name"	"Tekergő transz"
 		}
 		"676"
 		{
 			"system"	"utaunt_spiralcool_purple_parent"
 			"id"	"3245"
 			"attach_to_rootbone"	"0"
-			"name"	"Wicked Whirl"
+			"name"	"Komisz örvény"
 		}
 		"677"
 		{
 			"system"	"utaunt_frost_whirlwind6_teamcolor_red"
 			"id"	"3246"
 			"attach_to_rootbone"	"0"
-			"name"	"Rivalry Surge"
+			"name"	"Versengő hullám"
 		}
 		"678"
 		{
 			"system"	"utaunt_frost_whirlwind6_teamcolor_blue"
 			"id"	"3247"
 			"attach_to_rootbone"	"0"
-			"name"	"Rivalry Surge"
+			"name"	"Versengő hullám"
 		}
 		"679"
 		{
 			"system"	"utaunt_frost_whirlwind6_aurora_parent"
 			"id"	"3248"
 			"attach_to_rootbone"	"0"
-			"name"	"Boreal Maelstrom"
+			"name"	"Északi forgatag"
 		}
 		"680"
 		{
 			"system"	"utaunt_ornamental_orb_parent"
 			"id"	"3249"
 			"attach_to_rootbone"	"0"
-			"name"	"Ornamental Orb"
+			"name"	"Díszítő dóm"
 		}
 		"681"
 		{
 			"system"	"utaunt_winterwisp_teamcolor_red"
 			"id"	"3250"
 			"attach_to_rootbone"	"0"
-			"name"	"Splendent Snow Festival"
+			"name"	"Fergeteges fagyfesztivál"
 		}
 		"682"
 		{
 			"system"	"utaunt_winterwisp_teamcolor_blue"
 			"id"	"3251"
 			"attach_to_rootbone"	"0"
-			"name"	"Splendent Snow Festival"
+			"name"	"Fergeteges fagyfesztivál"
 		}
 		"683"
 		{
 			"system"	"utaunt_winterwisp_purple_parent"
 			"id"	"3252"
 			"attach_to_rootbone"	"0"
-			"name"	"Alluring Snow Festival"
+			"name"	"Csábító hófesztivál"
 		}
 		"684"
 		{
 			"system"	"utaunt_winterwisp_green_parent"
 			"id"	"3253"
 			"attach_to_rootbone"	"0"
-			"name"	"Mystic Snow Festival"
+			"name"	"Misztikus hófesztivál"
 		}
 		"685"
 		{
