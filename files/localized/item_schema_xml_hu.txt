@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.4bc3b220b3bafcab9b09e70e875ce03e8082a588.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.3b23b7e82d24293a523febc157bbd7749b20bd13.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
