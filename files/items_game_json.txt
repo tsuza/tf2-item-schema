@@ -54007,6 +54007,21 @@
                     }
                 }
             },
+            "1212": {
+                "name": "MvM Sequoia",
+                "first_sale_date": "2026/11/27",
+                "item_class": "no_entity",
+                "item_name": "#TF_dec26_MvM_Sequoia",
+                "image_inventory": "backpack/workshop/tf2",
+                "image_inventory_size_w": "128",
+                "image_inventory_size_h": "82",
+                "attributes": {
+                    "cannot trade": {
+                        "attribute_class": "cannot_trade",
+                        "value": "1"
+                    }
+                }
+            },
             "15000": {
                 "name": "concealedkiller_sniperrifle_nightowl",
                 "prefab": "paintkit_weapon_sniperrifle",

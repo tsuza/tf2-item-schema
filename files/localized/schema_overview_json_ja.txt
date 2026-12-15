@@ -1,7 +1,7 @@
 {
 	"result": {
 		"status": 1,
-		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.3b23b7e82d24293a523febc157bbd7749b20bd13.txt",
+		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.605475d1b052dbdf14a9b2e45809c049cfd47987.txt",
 		"qualities": {
 			"Normal": 0,
 			"rarity1": 1,
@@ -11751,77 +11751,77 @@
 				"id": 429,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Aegis"
+				"name": "セレスティアル・イージス"
 			},
 			{
 				"system": "unusual_celestialdial_teamcolor_blue",
 				"id": 430,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Aegis"
+				"name": "セレスティアル・イージス"
 			},
 			{
 				"system": "unusual_celestialdial_purple_parent",
 				"id": 431,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Dial"
+				"name": "セレスティアル・ダイアル"
 			},
 			{
 				"system": "unusual_celestialdial_green_parent",
 				"id": 432,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Gyre"
+				"name": "セレスティアル・ジャイア"
 			},
 			{
 				"system": "unusual_companygift_teamcolor_red",
 				"id": 433,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Company Gift"
+				"name": "カンパニー・ギフト"
 			},
 			{
 				"system": "unusual_companygift_teamcolor_blue",
 				"id": 434,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Company Gift"
+				"name": "カンパニー・ギフト"
 			},
 			{
 				"system": "unusual_fimbulwinter_teamcolor_red",
 				"id": 435,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Fimbulwinter"
+				"name": "フィンブル・ウィンター"
 			},
 			{
 				"system": "unusual_fimbulwinter_teamcolor_blue",
 				"id": 436,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Fimbulwinter"
+				"name": "フィンブル・ウィンター"
 			},
 			{
 				"system": "unusual_gildedsnowflakes_teamcolor_red",
 				"id": 437,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Gilded Snowflakes"
+				"name": "黄金のスノーフレーク"
 			},
 			{
 				"system": "unusual_gildedsnowflakes_teamcolor_blue",
 				"id": 438,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Gilded Snowflakes"
+				"name": "黄金のスノーフレーク"
 			},
 			{
 				"system": "unusual_gildedsnowflakes_parent_white",
 				"id": 439,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Blessed Snowflakes"
+				"name": "祝福のスノーフレーク"
 			},
 			{
 				"system": "weapon_unusual_hot",
@@ -13343,67 +13343,67 @@
 				"system": "utaunt_spiralcool_green_parent",
 				"id": 3243,
 				"attach_to_rootbone": false,
-				"name": "Hexed Helix"
+				"name": "呪われた螺旋"
 			},
 			{
 				"system": "utaunt_spiralcool_orange_parent",
 				"id": 3244,
 				"attach_to_rootbone": false,
-				"name": "Twisting Trance"
+				"name": "ツイスティング・トランス"
 			},
 			{
 				"system": "utaunt_spiralcool_purple_parent",
 				"id": 3245,
 				"attach_to_rootbone": false,
-				"name": "Wicked Whirl"
+				"name": "ウィキッド・ワール"
 			},
 			{
 				"system": "utaunt_frost_whirlwind6_teamcolor_red",
 				"id": 3246,
 				"attach_to_rootbone": false,
-				"name": "Rivalry Surge"
+				"name": "ライバルリー・サージ"
 			},
 			{
 				"system": "utaunt_frost_whirlwind6_teamcolor_blue",
 				"id": 3247,
 				"attach_to_rootbone": false,
-				"name": "Rivalry Surge"
+				"name": "ライバルリー・サージ"
 			},
 			{
 				"system": "utaunt_frost_whirlwind6_aurora_parent",
 				"id": 3248,
 				"attach_to_rootbone": false,
-				"name": "Boreal Maelstrom"
+				"name": "ボレアル・メイルストローム"
 			},
 			{
 				"system": "utaunt_ornamental_orb_parent",
 				"id": 3249,
 				"attach_to_rootbone": false,
-				"name": "Ornamental Orb"
+				"name": "オーナメント・オーブ"
 			},
 			{
 				"system": "utaunt_winterwisp_teamcolor_red",
 				"id": 3250,
 				"attach_to_rootbone": false,
-				"name": "Splendent Snow Festival"
+				"name": "輝くスノーフェスティバル"
 			},
 			{
 				"system": "utaunt_winterwisp_teamcolor_blue",
 				"id": 3251,
 				"attach_to_rootbone": false,
-				"name": "Splendent Snow Festival"
+				"name": "輝くスノーフェスティバル"
 			},
 			{
 				"system": "utaunt_winterwisp_purple_parent",
 				"id": 3252,
 				"attach_to_rootbone": false,
-				"name": "Alluring Snow Festival"
+				"name": "魅惑のスノーフェスティバル"
 			},
 			{
 				"system": "utaunt_winterwisp_green_parent",
 				"id": 3253,
 				"attach_to_rootbone": false,
-				"name": "Mystic Snow Festival"
+				"name": "神秘のスノーフェスティバル"
 			},
 			{
 				"system": "killstreak_eyeglow_4_teamcolor_red",

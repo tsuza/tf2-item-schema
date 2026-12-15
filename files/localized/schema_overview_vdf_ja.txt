@@ -1,7 +1,7 @@
 "result"
 {
 	"status"	"1"
-	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.3b23b7e82d24293a523febc157bbd7749b20bd13.txt"
+	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.605475d1b052dbdf14a9b2e45809c049cfd47987.txt"
 	"qualities"
 	{
 		"Normal"	"0"
@@ -13165,7 +13165,7 @@
 			"id"	"429"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Aegis"
+			"name"	"セレスティアル・イージス"
 		}
 		"412"
 		{
@@ -13173,7 +13173,7 @@
 			"id"	"430"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Aegis"
+			"name"	"セレスティアル・イージス"
 		}
 		"413"
 		{
@@ -13181,7 +13181,7 @@
 			"id"	"431"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Dial"
+			"name"	"セレスティアル・ダイアル"
 		}
 		"414"
 		{
@@ -13189,7 +13189,7 @@
 			"id"	"432"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Gyre"
+			"name"	"セレスティアル・ジャイア"
 		}
 		"415"
 		{
@@ -13197,7 +13197,7 @@
 			"id"	"433"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Company Gift"
+			"name"	"カンパニー・ギフト"
 		}
 		"416"
 		{
@@ -13205,7 +13205,7 @@
 			"id"	"434"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Company Gift"
+			"name"	"カンパニー・ギフト"
 		}
 		"417"
 		{
@@ -13213,7 +13213,7 @@
 			"id"	"435"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Fimbulwinter"
+			"name"	"フィンブル・ウィンター"
 		}
 		"418"
 		{
@@ -13221,7 +13221,7 @@
 			"id"	"436"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Fimbulwinter"
+			"name"	"フィンブル・ウィンター"
 		}
 		"419"
 		{
@@ -13229,7 +13229,7 @@
 			"id"	"437"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Gilded Snowflakes"
+			"name"	"黄金のスノーフレーク"
 		}
 		"420"
 		{
@@ -13237,7 +13237,7 @@
 			"id"	"438"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Gilded Snowflakes"
+			"name"	"黄金のスノーフレーク"
 		}
 		"421"
 		{
@@ -13245,7 +13245,7 @@
 			"id"	"439"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Blessed Snowflakes"
+			"name"	"祝福のスノーフレーク"
 		}
 		"422"
 		{
@@ -15020,77 +15020,77 @@
 			"system"	"utaunt_spiralcool_green_parent"
 			"id"	"3243"
 			"attach_to_rootbone"	"0"
-			"name"	"Hexed Helix"
+			"name"	"呪われた螺旋"
 		}
 		"675"
 		{
 			"system"	"utaunt_spiralcool_orange_parent"
 			"id"	"3244"
 			"attach_to_rootbone"	"0"
-			"name"	"Twisting Trance"
+			"name"	"ツイスティング・トランス"
 		}
 		"676"
 		{
 			"system"	"utaunt_spiralcool_purple_parent"
 			"id"	"3245"
 			"attach_to_rootbone"	"0"
-			"name"	"Wicked Whirl"
+			"name"	"ウィキッド・ワール"
 		}
 		"677"
 		{
 			"system"	"utaunt_frost_whirlwind6_teamcolor_red"
 			"id"	"3246"
 			"attach_to_rootbone"	"0"
-			"name"	"Rivalry Surge"
+			"name"	"ライバルリー・サージ"
 		}
 		"678"
 		{
 			"system"	"utaunt_frost_whirlwind6_teamcolor_blue"
 			"id"	"3247"
 			"attach_to_rootbone"	"0"
-			"name"	"Rivalry Surge"
+			"name"	"ライバルリー・サージ"
 		}
 		"679"
 		{
 			"system"	"utaunt_frost_whirlwind6_aurora_parent"
 			"id"	"3248"
 			"attach_to_rootbone"	"0"
-			"name"	"Boreal Maelstrom"
+			"name"	"ボレアル・メイルストローム"
 		}
 		"680"
 		{
 			"system"	"utaunt_ornamental_orb_parent"
 			"id"	"3249"
 			"attach_to_rootbone"	"0"
-			"name"	"Ornamental Orb"
+			"name"	"オーナメント・オーブ"
 		}
 		"681"
 		{
 			"system"	"utaunt_winterwisp_teamcolor_red"
 			"id"	"3250"
 			"attach_to_rootbone"	"0"
-			"name"	"Splendent Snow Festival"
+			"name"	"輝くスノーフェスティバル"
 		}
 		"682"
 		{
 			"system"	"utaunt_winterwisp_teamcolor_blue"
 			"id"	"3251"
 			"attach_to_rootbone"	"0"
-			"name"	"Splendent Snow Festival"
+			"name"	"輝くスノーフェスティバル"
 		}
 		"683"
 		{
 			"system"	"utaunt_winterwisp_purple_parent"
 			"id"	"3252"
 			"attach_to_rootbone"	"0"
-			"name"	"Alluring Snow Festival"
+			"name"	"魅惑のスノーフェスティバル"
 		}
 		"684"
 		{
 			"system"	"utaunt_winterwisp_green_parent"
 			"id"	"3253"
 			"attach_to_rootbone"	"0"
-			"name"	"Mystic Snow Festival"
+			"name"	"神秘のスノーフェスティバル"
 		}
 		"685"
 		{

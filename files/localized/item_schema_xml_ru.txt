@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.3b23b7e82d24293a523febc157bbd7749b20bd13.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.605475d1b052dbdf14a9b2e45809c049cfd47987.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -27939,7 +27939,7 @@ Gamescom 2011</item_description>
 			<item_class>tf_wearable</item_class>
 			<item_type_name>Турнирная медаль</item_type_name>
 			<item_name>Платиновая лига UGC Highlander Euro</item_name>
-			<item_description>Осень 2011</item_description>
+			<item_description>Осень 2011 года</item_description>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
 			<model_player>models/player/items/all_class/ugc_trophy_medal.mdl</model_player>
@@ -28174,7 +28174,7 @@ Gamescom 2011</item_description>
 			<item_class>tf_wearable</item_class>
 			<item_type_name>Турнирная медаль</item_type_name>
 			<item_name>Серебряная лига UGC Highlander Euro</item_name>
-			<item_description>Осень 2011</item_description>
+			<item_description>Осень 2011 года</item_description>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
 			<model_player>models/player/items/all_class/ugc_trophy_medal.mdl</model_player>
@@ -28362,7 +28362,7 @@ Gamescom 2011</item_description>
 			<item_class>tf_wearable</item_class>
 			<item_type_name>Турнирная медаль</item_type_name>
 			<item_name>Железная лига UGC Highlander Euro</item_name>
-			<item_description>Осень 2011</item_description>
+			<item_description>Осень 2011 года</item_description>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
 			<model_player>models/player/items/all_class/ugc_trophy_medal.mdl</model_player>
@@ -28597,7 +28597,7 @@ Gamescom 2011</item_description>
 			<item_class>tf_wearable</item_class>
 			<item_type_name>Турнирная медаль</item_type_name>
 			<item_name>Участник UGC Highlander Euro</item_name>
-			<item_description>Осень 2011</item_description>
+			<item_description>Осень 2011 года</item_description>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
 			<model_player>models/player/items/all_class/ugc_trophy_medal.mdl</model_player>

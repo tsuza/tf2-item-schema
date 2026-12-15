@@ -1,7 +1,7 @@
 {
 	"result": {
 		"status": 1,
-		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.3b23b7e82d24293a523febc157bbd7749b20bd13.txt",
+		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.605475d1b052dbdf14a9b2e45809c049cfd47987.txt",
 		"items": [
 			{
 				"name": "TF_WEAPON_BAT",
@@ -28843,7 +28843,7 @@
 				"item_class": "tf_wearable",
 				"item_type_name": "Турнирная медаль",
 				"item_name": "Платиновая лига UGC Highlander Euro",
-				"item_description": "Осень 2011",
+				"item_description": "Осень 2011 года",
 				"proper_name": false,
 				"item_slot": "misc",
 				"model_player": "models/player/items/all_class/ugc_trophy_medal.mdl",
@@ -29083,7 +29083,7 @@
 				"item_class": "tf_wearable",
 				"item_type_name": "Турнирная медаль",
 				"item_name": "Серебряная лига UGC Highlander Euro",
-				"item_description": "Осень 2011",
+				"item_description": "Осень 2011 года",
 				"proper_name": false,
 				"item_slot": "misc",
 				"model_player": "models/player/items/all_class/ugc_trophy_medal.mdl",
@@ -29275,7 +29275,7 @@
 				"item_class": "tf_wearable",
 				"item_type_name": "Турнирная медаль",
 				"item_name": "Железная лига UGC Highlander Euro",
-				"item_description": "Осень 2011",
+				"item_description": "Осень 2011 года",
 				"proper_name": false,
 				"item_slot": "misc",
 				"model_player": "models/player/items/all_class/ugc_trophy_medal.mdl",
@@ -29515,7 +29515,7 @@
 				"item_class": "tf_wearable",
 				"item_type_name": "Турнирная медаль",
 				"item_name": "Участник UGC Highlander Euro",
-				"item_description": "Осень 2011",
+				"item_description": "Осень 2011 года",
 				"proper_name": false,
 				"item_slot": "misc",
 				"model_player": "models/player/items/all_class/ugc_trophy_medal.mdl",
