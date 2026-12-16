@@ -1,7 +1,7 @@
 "result"
 {
 	"status"	"1"
-	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.605475d1b052dbdf14a9b2e45809c049cfd47987.txt"
+	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt"
 	"qualities"
 	{
 		"Normal"	"0"
@@ -13168,7 +13168,7 @@ Matar a objetivos en llamas da un subidón de velocidad."
 			"id"	"429"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Aegis"
+			"name"	"Égida celestial"
 		}
 		"412"
 		{
@@ -13176,7 +13176,7 @@ Matar a objetivos en llamas da un subidón de velocidad."
 			"id"	"430"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Aegis"
+			"name"	"Égida celestial"
 		}
 		"413"
 		{
@@ -13184,7 +13184,7 @@ Matar a objetivos en llamas da un subidón de velocidad."
 			"id"	"431"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Dial"
+			"name"	"Dial celestial"
 		}
 		"414"
 		{
@@ -13192,7 +13192,7 @@ Matar a objetivos en llamas da un subidón de velocidad."
 			"id"	"432"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Gyre"
+			"name"	"Vórtice celestial"
 		}
 		"415"
 		{
@@ -13200,7 +13200,7 @@ Matar a objetivos en llamas da un subidón de velocidad."
 			"id"	"433"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Company Gift"
+			"name"	"Regalo de la empresa"
 		}
 		"416"
 		{
@@ -13208,7 +13208,7 @@ Matar a objetivos en llamas da un subidón de velocidad."
 			"id"	"434"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Company Gift"
+			"name"	"Regalo de la empresa"
 		}
 		"417"
 		{
@@ -13232,7 +13232,7 @@ Matar a objetivos en llamas da un subidón de velocidad."
 			"id"	"437"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Gilded Snowflakes"
+			"name"	"Copos de nieve dorados"
 		}
 		"420"
 		{
@@ -13240,7 +13240,7 @@ Matar a objetivos en llamas da un subidón de velocidad."
 			"id"	"438"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Gilded Snowflakes"
+			"name"	"Copos de nieve dorados"
 		}
 		"421"
 		{
@@ -13248,7 +13248,7 @@ Matar a objetivos en llamas da un subidón de velocidad."
 			"id"	"439"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Blessed Snowflakes"
+			"name"	"Copos de nieve bendecidos"
 		}
 		"422"
 		{
@@ -15023,7 +15023,7 @@ Matar a objetivos en llamas da un subidón de velocidad."
 			"system"	"utaunt_spiralcool_green_parent"
 			"id"	"3243"
 			"attach_to_rootbone"	"0"
-			"name"	"Hexed Helix"
+			"name"	"Espiral encantada"
 		}
 		"675"
 		{
@@ -15065,35 +15065,35 @@ Matar a objetivos en llamas da un subidón de velocidad."
 			"system"	"utaunt_ornamental_orb_parent"
 			"id"	"3249"
 			"attach_to_rootbone"	"0"
-			"name"	"Ornamental Orb"
+			"name"	"Orbe ornamental"
 		}
 		"681"
 		{
 			"system"	"utaunt_winterwisp_teamcolor_red"
 			"id"	"3250"
 			"attach_to_rootbone"	"0"
-			"name"	"Splendent Snow Festival"
+			"name"	"Festival de nieve resplandeciente"
 		}
 		"682"
 		{
 			"system"	"utaunt_winterwisp_teamcolor_blue"
 			"id"	"3251"
 			"attach_to_rootbone"	"0"
-			"name"	"Splendent Snow Festival"
+			"name"	"Festival de nieve resplandeciente"
 		}
 		"683"
 		{
 			"system"	"utaunt_winterwisp_purple_parent"
 			"id"	"3252"
 			"attach_to_rootbone"	"0"
-			"name"	"Alluring Snow Festival"
+			"name"	"Festival de nieve cautivadora"
 		}
 		"684"
 		{
 			"system"	"utaunt_winterwisp_green_parent"
 			"id"	"3253"
 			"attach_to_rootbone"	"0"
-			"name"	"Mystic Snow Festival"
+			"name"	"Festival de nieve mística"
 		}
 		"685"
 		{

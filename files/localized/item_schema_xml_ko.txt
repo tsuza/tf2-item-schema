@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.605475d1b052dbdf14a9b2e45809c049cfd47987.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -1740,7 +1740,7 @@
 			<name>Mining Light</name>
 			<defindex>48</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>장식 아이템</item_type_name>
+			<item_type_name>등불</item_type_name>
 			<item_name>광업용 조명기구</item_name>
 			<item_description>아이디어가 넘쳐나는 엔지니어를 위한 아이템.</item_description>
 			<proper_name>false</proper_name>
@@ -3248,7 +3248,7 @@
 			<name>Master&apos;s Yellow Belt</name>
 			<defindex>110</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>머리띠</item_type_name>
 			<item_name>달인의 노란 머리띠</item_name>
 			<item_description>병수도의 대가만이 한때 새하얬던 이 머리띠를 두를 수 있습니다. 혹독한 훈련의 결과로 노랗게 얼룩이 졌군요.</item_description>
 			<proper_name>false</proper_name>
@@ -10276,7 +10276,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Horseless Headless Horseman&apos;s Head</name>
 			<defindex>278</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>축제 모자</item_type_name>
 			<item_name>말도 없고 머리도 없는 기만병의 머리</item_name>
 			<item_description>그가 여태껏 가지고 있던 머리입니다...</item_description>
 			<proper_name>false</proper_name>
@@ -10745,7 +10745,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Cadaver&apos;s Cranium</name>
 			<defindex>290</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>머리칼</item_type_name>
 			<item_name>시체의 머리통</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13825,7 +13825,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Hero&apos;s Hachimaki</name>
 			<defindex>360</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>두건</item_type_name>
+			<item_type_name>머리띠</item_type_name>
 			<item_name>영웅의 하치마키</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -15588,7 +15588,7 @@ http://wiki.teamfortress.com/</item_description>
 			<name>Humanitarian&apos;s Hachimaki</name>
 			<defindex>408</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>두건</item_type_name>
+			<item_type_name>머리띠</item_type_name>
 			<item_name>인도주의자의 하치마키</item_name>
 			<item_description>일본 재난 구호 지원</item_description>
 			<proper_name>false</proper_name>
@@ -17248,8 +17248,8 @@ http://wiki.teamfortress.com/</item_description>
 			<image_inventory>backpack/player/items/soldier/fdu</image_inventory>
 			<min_ilevel>1</min_ilevel>
 			<max_ilevel>100</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/fdu.9bdd105d9b4c22162983cf0a38f7e31a25ab44eb.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/fdu_large.0c5c80bb8736c0d48ccef5a966457a375dbe7046.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/fdu.21522448cb6ffc6ec7c5d812ff1e753b1d98baf7.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/fdu_large.65e99f1d9d0a3fdeb7afda18c4454ab5696876cc.png</image_url_large>
 			<drop_type>none</drop_type>
 			<item_set>general_suit</item_set>
 			<craft_class>hat</craft_class>
@@ -22071,7 +22071,7 @@ Gamescom 2011</item_description>
 			<name>Under Cover</name>
 			<defindex>558</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>역할 의상</item_type_name>
+			<item_type_name>붕대</item_type_name>
 			<item_name>첩보 요원</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22742,7 +22742,7 @@ Gamescom 2011</item_description>
 			<name>Apparition&apos;s Aspect</name>
 			<defindex>571</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>가면</item_type_name>
+			<item_type_name>유령</item_type_name>
 			<item_name>유령의 얼굴</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -23198,7 +23198,7 @@ Gamescom 2011</item_description>
 			<name>MONOCULUS!</name>
 			<defindex>581</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>축제 모자</item_type_name>
 			<item_name>모노큘러스!</item_name>
 			<item_description>귀신들리고 잃어버린 눈을 기반으로 제작된 이 섬뜩한 가면으로 데모맨 어린 시절의 가장 큰 상처를 기리세요.</item_description>
 			<proper_name>true</proper_name>
@@ -35719,7 +35719,7 @@ Gamescom 2011</item_description>
 			<name>The Hanger-On Hood</name>
 			<defindex>858</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>후드</item_type_name>
 			<item_name>기회주의자 후드</item_name>
 			<item_description>여러분이 악행에 공모한 걸로 여러분을 해치려는 자와 여러분이 나방처럼 차려입은 게 마음에 안들어 여러분의 배때기에 주먹을 갈기려고 하는 사람들에게서 여러분의 무고한 시민으로서의 정체성을 지키세요.</item_description>
 			<proper_name>true</proper_name>
@@ -39351,7 +39351,7 @@ Gamescom 2011</item_description>
 			<name>The Skull Island Topper</name>
 			<defindex>941</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>모자</item_type_name>
+			<item_type_name>축제 모자</item_type_name>
 			<item_name>해골섬의 우두머리</item_name>
 			<item_description>이 무시무시한(시시한) 마법 모자는 전능한(2류) 마법사 메라즈무스에 의해 하데스 나선의 심층부에서(하데스 나선 입구 바로 옆에서) 발굴되었습니다.</item_description>
 			<proper_name>true</proper_name>

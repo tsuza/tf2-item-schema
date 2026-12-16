@@ -19058,6 +19058,7 @@
                 "prefab": "valve misc",
                 "craft_class": "",
                 "item_name": "#TF_Engineer_Hat_1",
+                "item_type_name": "#TF_Wearable_Lantern",
                 "item_description": "#TF_Engineer_Hat_1_Desc",
                 "image_inventory": "backpack/player/items/engineer/mining_hat",
                 "model_player": "models/player/items/engineer/mining_hat.mdl",
@@ -20086,7 +20087,7 @@
                     "can_craft_if_purchased": "1"
                 },
                 "show_in_armory": "1",
-                "item_type_name": "#TF_Wearable_Hat",
+                "item_type_name": "#TF_Wearable_Headband",
                 "item_name": "#TF_Sniper_Jarate_Headband",
                 "item_description": "#TF_Sniper_Jarate_Headband_Desc",
                 "item_slot": "head",
@@ -26332,7 +26333,7 @@
                 },
                 "loadondemand": "1",
                 "show_in_armory": "1",
-                "item_type_name": "#TF_Wearable_Hat",
+                "item_type_name": "#TF_Wearable_Holiday_Hat",
                 "item_name": "#TF_Halloween_Head",
                 "item_description": "#TF_Halloween_Head_Desc",
                 "item_slot": "head",
@@ -26910,7 +26911,7 @@
                 },
                 "loadondemand": "1",
                 "show_in_armory": "1",
-                "item_type_name": "#TF_Wearable_Hat",
+                "item_type_name": "#TF_Wearable_Hair",
                 "item_name": "#TF_Cadavers_Cranium",
                 "item_description": "#TF_Cadavers_Cranium_Desc",
                 "item_slot": "head",
@@ -26926,8 +26927,8 @@
                 "used_by_classes": {
                     "heavy": "1"
                 },
-                "mouse_pressed_sound": "ui/item_hat_pickup.wav",
-                "drop_sound": "ui/item_hat_drop.wav"
+                "mouse_pressed_sound": "ui/item_gooey_pickup.wav",
+                "drop_sound": "ui/item_gooey_pickup.wav"
             },
             "291": {
                 "name": "Horrific Headsplitter",
@@ -29072,7 +29073,7 @@
                 },
                 "loadondemand": "1",
                 "show_in_armory": "1",
-                "item_type_name": "#TF_Wearable_Bandana",
+                "item_type_name": "#TF_Wearable_Headband",
                 "item_name": "#TF_Homefront_Blindfold",
                 "item_description": "#TF_Homefront_Blindfold_Desc",
                 "item_slot": "head",
@@ -30332,7 +30333,7 @@
                 "loadondemand": "1",
                 "show_in_armory": "1",
                 "armory_desc": "charity",
-                "item_type_name": "#TF_Wearable_Bandana",
+                "item_type_name": "#TF_Wearable_Headband",
                 "item_name": "#TF_CharityHat_A",
                 "item_description": "#TF_CharityHat_Desc",
                 "item_slot": "head",
@@ -35069,6 +35070,7 @@
                 "prefab": "valve halloween_costume_piece_2011 base_hat",
                 "item_name": "#TF_Hwn_SpyHat",
                 "item_description": "#TF_Hwn_SpyHat_Desc",
+                "item_type_name": "#TF_Wearable_Bandages",
                 "item_slot": "head",
                 "equip_region": "hat",
                 "propername": "1",
@@ -35316,7 +35318,7 @@
                     "can_craft_if_purchased": "1"
                 },
                 "show_in_armory": "1",
-                "item_type_name": "#TF_Wearable_Mask",
+                "item_type_name": "#TF_Wearable_Ghost",
                 "item_name": "#TF_Ghost_Aspect",
                 "item_slot": "misc",
                 "equip_region": "pyro_head_replacement",
@@ -35799,7 +35801,7 @@
                 "loadondemand": "1",
                 "propername": "1",
                 "show_in_armory": "1",
-                "item_type_name": "#TF_Wearable_Hat",
+                "item_type_name": "#TF_Wearable_Holiday_Hat",
                 "item_name": "#TF_Halloween_Eyeball_Boss_Hat",
                 "item_description": "#TF_Halloween_Eyeball_Boss_Hat_Desc",
                 "item_slot": "head",
@@ -40102,7 +40104,7 @@
                 "show_in_armory": "1",
                 "min_ilevel": "10",
                 "max_ilevel": "10",
-                "item_type_name": "TF_Wearable_Boots",
+                "item_type_name": "#TF_Wearable_Boots",
                 "item_name": "#TF_CowboyBoots",
                 "item_description": "#TF_CowboyBoots_Desc",
                 "item_slot": "misc",
@@ -40671,7 +40673,7 @@
                     "paintable": "1"
                 },
                 "equip_region": "pants",
-                "item_type_name": "TF_Wearable_Pants",
+                "item_type_name": "#TF_Wearable_Pants",
                 "item_name": "#TF_EngineerChaps",
                 "item_description": "#TF_EngineerChaps_Desc",
                 "image_inventory": "backpack/player/items/engineer/engineer_chaps",
@@ -43134,6 +43136,7 @@
                 "prefab": "hat",
                 "item_name": "#TF_Henchboy_Hat",
                 "item_description": "#TF_Henchboy_Hat_Desc",
+                "item_type_name": "#TF_Wearable_Hood",
                 "image_inventory": "backpack/workshop_partner/player/items/scout/scout_henchboy/scout_henchboy_hat",
                 "model_player": "models/workshop_partner/player/items/scout/scout_henchboy/scout_henchboy_hat.mdl",
                 "propername": "1",
@@ -43489,7 +43492,7 @@
                 "capabilities": {
                     "can_craft_count": "1"
                 },
-                "item_type_name": "TF_Wearable_Mask",
+                "item_type_name": "#TF_Wearable_Mask",
                 "item_name": "#TF_Dishonored_Mask",
                 "item_description": "#TF_Dishonored_Mask_Desc",
                 "image_inventory": "backpack/workshop_partner/player/items/spy/spy_dishonored/spy_dishonored",
@@ -43561,7 +43564,7 @@
                 },
                 "item_slot": "misc",
                 "equip_region": "beard",
-                "item_type_name": "TF_Wearable_Mask",
+                "item_type_name": "#TF_Wearable_Mask",
                 "item_name": "#TF_TW_Mask",
                 "item_description": "#TF_TW_Mask_Desc",
                 "propername": "1",
@@ -43620,7 +43623,7 @@
                     "paintable": "1",
                     "can_craft_count": "1"
                 },
-                "item_type_name": "TF_Wearable_SpiritAnimal",
+                "item_type_name": "#TF_Wearable_SpiritAnimal",
                 "item_name": "#TF_TW_Mane",
                 "item_description": "#TF_TW_Mane_Desc",
                 "propername": "1",
@@ -43666,7 +43669,7 @@
                 },
                 "item_slot": "misc",
                 "equip_region": "shirt",
-                "item_type_name": "TF_Wearable_Uniform",
+                "item_type_name": "#TF_Wearable_Uniform",
                 "item_name": "#TF_TW_Medic_Coat",
                 "item_description": "#TF_TW_Medic_Coat_Desc",
                 "propername": "1",
@@ -43704,7 +43707,7 @@
                 },
                 "item_slot": "misc",
                 "equip_region": "spy_coat",
-                "item_type_name": "TF_Wearable_Uniform",
+                "item_type_name": "#TF_Wearable_Uniform",
                 "item_name": "#TF_TW_Spy_Coat",
                 "item_description": "#TF_TW_Spy_Coat_Desc",
                 "propername": "1",
@@ -45393,7 +45396,7 @@
                 "loadondemand": "1",
                 "propername": "1",
                 "show_in_armory": "1",
-                "item_type_name": "#TF_Wearable_Hat",
+                "item_type_name": "#TF_Wearable_Holiday_Hat",
                 "item_name": "#TF_Halloween_MerasmusLoot_Hat",
                 "item_description": "#TF_Halloween_MerasmusLoot_Hat_Desc",
                 "item_slot": "head",
@@ -46420,7 +46423,7 @@
                 },
                 "item_slot": "misc",
                 "equip_region": "shirt",
-                "item_type_name": "TF_Wearable_Coat",
+                "item_type_name": "#TF_Wearable_Coat",
                 "item_name": "#TF_DerWintermantel",
                 "item_description": "#TF_DerWintermantel_Desc",
                 "image_inventory": "backpack/workshop/player/items/medic/medic_wintercoat_s01/medic_wintercoat_s01",
@@ -46534,7 +46537,7 @@
                 },
                 "item_slot": "misc",
                 "equip_region": "shirt",
-                "item_type_name": "TF_Wearable_Apparel",
+                "item_type_name": "#TF_Wearable_Apparel",
                 "item_name": "#TF_DocsHoliday",
                 "item_description": "#TF_DocsHoliday_Desc",
                 "image_inventory": "backpack/workshop/player/items/medic/hawaiian_shirt/hawaiian_shirt",
@@ -54009,7 +54012,7 @@
             },
             "1212": {
                 "name": "MvM Sequoia",
-                "first_sale_date": "2026/11/27",
+                "first_sale_date": "2026/12/14",
                 "item_class": "no_entity",
                 "item_name": "#TF_dec26_MvM_Sequoia",
                 "image_inventory": "backpack/workshop/tf2",
@@ -58303,7 +58306,7 @@
                 "item_name": "#TF_robo_sniper_soldered_sensei",
                 "item_description": "#TF_robo_sniper_soldered_sensei_Desc",
                 "equip_region": "sniper_headband",
-                "item_type_name": "#TF_Wearable_Hat",
+                "item_type_name": "#TF_Wearable_Headband",
                 "visuals": {
                     "player_bodygroups": {
                         "hat": "1"
@@ -59062,7 +59065,7 @@
                 "item_name": "#TF_robo_pyro_figment_filament",
                 "item_description": "#TF_robo_pyro_figment_filament_Desc",
                 "equip_region": "pyro_head_replacement",
-                "item_type_name": "#TF_Wearable_Mask",
+                "item_type_name": "#TF_Wearable_Lantern",
                 "propername": "1",
                 "visuals": {
                     "player_bodygroups": {
@@ -59124,7 +59127,7 @@
                 "item_description": "#TF_robo_pyro_respectless_glove_Desc",
                 "equip_region": "hat",
                 "drop_type": "drop",
-                "item_type_name": "#TF_Wearable_Hat",
+                "item_type_name": "#TF_Wearable_Glove",
                 "image_inventory": "backpack/workshop/player/items/pyro/robo_pyro_respectless_glove/robo_pyro_respectless_glove",
                 "capabilities": {
                     "can_craft_count": "1",
@@ -59371,7 +59374,7 @@
                 "item_name": "#TF_robo_engineer_mining_light",
                 "item_description": "#TF_robo_engineer_mining_light_Desc",
                 "equip_region": "hat",
-                "item_type_name": "#TF_Wearable_Helmet",
+                "item_type_name": "#TF_Wearable_Lantern",
                 "propername": "1",
                 "image_inventory": "backpack/workshop/player/items/engineer/robo_engineer_mining_light/robo_engineer_mining_light",
                 "model_player": "models/workshop/player/items/engineer/robo_engineer_mining_light/robo_engineer_mining_light.mdl",
@@ -60780,6 +60783,7 @@
                 "first_sale_date": "2013/08/26",
                 "item_name": "#TF_jul13_bro_plate",
                 "item_description": "#TF_jul13_bro_plate_Desc",
+                "item_type_name": "#TF_Wearable_Helmet",
                 "equip_region": "hat",
                 "drop_type": "drop",
                 "image_inventory": "backpack/workshop/player/items/medic/jul13_bro_plate/jul13_bro_plate",
@@ -63313,7 +63317,7 @@
             "30228": {
                 "name": "The Hidden Dragon",
                 "prefab": "halloween2013 hat",
-                "item_type_name": "#TF_Wearable_Costume",
+                "item_type_name": "#TF_Wearable_Headband",
                 "item_name": "#TF_hw2013_hidden_dragon",
                 "item_description": "#TF_hw2013_hidden_dragon_Desc",
                 "equip_region": "hat",
@@ -63409,7 +63413,7 @@
             "30233": {
                 "name": "The Trepanabotomizer",
                 "prefab": "halloween2013 hat",
-                "item_type_name": "#TF_Wearable_Hat",
+                "item_type_name": "#TF_Wearable_Headache",
                 "item_name": "#TF_hw2013_quacks_cureall",
                 "item_description": "#TF_hw2013_quacks_cureall_Desc",
                 "equip_region": "hat",
@@ -63482,7 +63486,7 @@
             "30236": {
                 "name": "Pin Pals",
                 "prefab": "halloween2013 misc",
-                "item_type_name": "#TF_Wearable_Costume",
+                "item_type_name": "#TF_Wearable_Mascot",
                 "item_name": "#TF_hw2013_volatile_voodoo",
                 "item_description": "#TF_hw2013_volatile_voodoo_Desc",
                 "equip_region": "grenades",
@@ -63667,7 +63671,7 @@
             "30245": {
                 "name": "Bozo's Bouffant",
                 "prefab": "halloween2013 hat",
-                "item_type_name": "#TF_Wearable_Costume",
+                "item_type_name": "#TF_Wearable_Hair",
                 "item_name": "#TF_hw2013_the_haha_hairdo",
                 "item_description": "#TF_hw2013_the_haha_hairdo_Desc",
                 "equip_region": "hat",
@@ -64498,7 +64502,7 @@
             "30285": {
                 "name": "The Corpsemopolitan",
                 "prefab": "halloween2013 hat",
-                "item_type_name": "#TF_Wearable_Costume",
+                "item_type_name": "#TF_Wearable_Refreshment",
                 "item_name": "#TF_hw2013_corpsemopolitan",
                 "item_description": "#TF_hw2013_corpsemopolitan_Desc",
                 "equip_regions": {
@@ -64680,7 +64684,7 @@
             "30293": {
                 "name": "Teutonkahmun",
                 "prefab": "halloween2013 hat",
-                "item_type_name": "#TF_Wearable_Costume",
+                "item_type_name": "#TF_Wearable_Crown",
                 "item_name": "#TF_hw2013_teutonkahmun",
                 "item_description": "#TF_hw2013_teutonkahmun_Desc",
                 "equip_regions": {
@@ -64701,7 +64705,7 @@
             "30294": {
                 "name": "The Larval Lid",
                 "prefab": "halloween2013 hat",
-                "item_type_name": "#TF_Wearable_Hat",
+                "item_type_name": "#TF_Wearable_Infestation",
                 "item_name": "#TF_hw2013_mr_maggot",
                 "item_description": "#TF_hw2013_mr_maggot_Desc",
                 "equip_region": "hat",
@@ -65672,7 +65676,7 @@
                 "name": "Antarctic Parka",
                 "prefab": "misc",
                 "first_sale_date": "2013/12/19",
-                "item_type_name": "#TF_Wearable_Coat",
+                "item_type_name": "#TF_Wearable_Parka",
                 "item_name": "#TF_xms2013_soldier_parka",
                 "item_description": "#TF_xms2013_soldier_parka_Desc",
                 "equip_region": "soldier_coat",
@@ -66247,6 +66251,7 @@
                 "first_sale_date": "2014/09/15",
                 "item_name": "#TF_sbox2014_sole_mate",
                 "item_description": "#TF_sbox2014_sole_mate_Desc",
+                "item_type_name": "#TF_Wearable_Fish",
                 "equip_region": "hat",
                 "image_inventory": "backpack/workshop/player/items/pyro/sbox2014_sole_mate/sbox2014_sole_mate",
                 "capabilities": {
@@ -67445,7 +67450,7 @@
                 "valid_for_shuffle": "1",
                 "item_name": "#TF_short2014_engineer_nerd_feet",
                 "item_description": "#TF_short2014_engineer_nerd_feet_Desc",
-                "item_type_name": "TF_Wearable_Shoes",
+                "item_type_name": "#TF_Wearable_Shoes",
                 "equip_region": "feet",
                 "image_inventory": "backpack/workshop/player/items/engineer/short2014_engineer_nerd_feet/short2014_engineer_nerd_feet",
                 "capabilities": {
@@ -67709,7 +67714,7 @@
                 "valid_for_shuffle": "1",
                 "item_name": "#TF_short2014_chemists_pride",
                 "item_description": "#TF_short2014_chemists_pride_Desc",
-                "item_type_name": "TF_Wearable_Apparel",
+                "item_type_name": "#TF_Wearable_Apparel",
                 "equip_regions": {
                     "hat": "1",
                     "glasses": "1"
@@ -68487,6 +68492,7 @@
                 "prefab": "halloween2014 no_craft misc",
                 "item_name": "#TF_sf14_medic_herzensbrecher",
                 "item_description": "#TF_sf14_medic_herzensbrecher_Desc",
+                "item_type_name": "#TF_Wearable_Life_Support",
                 "equip_regions": {
                     "medic_hip": "1",
                     "shirt": "1"
@@ -68990,6 +68996,7 @@
                 "prefab": "halloween2014 no_craft misc",
                 "item_name": "#TF_sf14_beep_man",
                 "item_description": "#TF_sf14_beep_man_Desc",
+                "item_type_name": "#TF_Wearable_ElectronicDevice",
                 "equip_region": {
                     "whole_head": "1",
                     "shirt": "1"
@@ -69041,6 +69048,7 @@
                 "prefab": "halloween2014 no_craft hat",
                 "item_name": "#TF_sf14_tiny_texan",
                 "item_description": "#TF_sf14_tiny_texan_Desc",
+                "item_type_name": "#TF_Wearable_RoboticHead",
                 "equip_region": "hat",
                 "propername": "1",
                 "visuals": {
@@ -69088,6 +69096,7 @@
             "30513": {
                 "name": "Mr. Mundee's Wild Ride",
                 "prefab": "halloween2014 no_craft misc",
+                "item_type_name": "#TF_Wearable_Mascot",
                 "item_name": "#TF_sf14_sniper_ostrich_legs",
                 "item_description": "#TF_sf14_sniper_ostrich_legs_Desc",
                 "equip_region": "sniper_legs",
@@ -69170,7 +69179,7 @@
                 "prefab": "halloween2014 no_craft misc",
                 "item_name": "#TF_sf14_deadking_pauldrons",
                 "item_description": "#TF_sf14_deadking_pauldrons_Desc",
-                "item_type_name": "#TF_Wearable_Costume",
+                "item_type_name": "#TF_Wearable_Armor",
                 "equip_region": "demoman_collar",
                 "propername": "1",
                 "image_inventory": "backpack/workshop/player/items/demo/sf14_deadking_pauldrons/sf14_deadking_pauldrons",
@@ -69465,7 +69474,7 @@
                 "prefab": "halloween2014 no_craft misc",
                 "item_name": "#TF_sf14_halloween_bone_cut_belt",
                 "item_description": "#TF_sf14_halloween_bone_cut_belt_Desc",
-                "item_type_name": "#TF_Wearable_Costume",
+                "item_type_name": "#TF_Wearable_Armor",
                 "equip_region": {
                     "left_shoulder": "1",
                     "shirt": "1"
@@ -71862,7 +71871,7 @@
                 "item_name": "#TF_invasion_corona_australis",
                 "item_description": "#TF_invasion_corona_australis_Desc",
                 "equip_region": "whole_head",
-                "item_type_name": "#TF_Wearable_Augmentation",
+                "item_type_name": "#TF_Wearable_RoboticHead",
                 "visuals": {
                     "player_bodygroups": {
                         "hat": "1"
@@ -72879,7 +72888,7 @@
                 "item_name": "#TF_hwn2015_firebug_suit",
                 "item_description": "#TF_hwn2015_firebug_suit_Desc",
                 "equip_region": "shirt",
-                "item_type_name": "#TF_Wearable_Apparel",
+                "item_type_name": "#TF_Wearable_Uniform",
                 "visuals": {
                     "player_bodygroups": {
                         "grenades": "1"
@@ -75695,7 +75704,7 @@
                 "prefab": "no_craft misc marketable",
                 "item_name": "#TF_spr17_guilden_guardian",
                 "item_description": "#TF_spr17_guilden_guardian_Desc",
-                "item_type_name": "#TF_Wearable_Shirt",
+                "item_type_name": "#TF_Wearable_Tunic",
                 "equip_region": "shirt",
                 "image_inventory": "backpack/workshop/player/items/sniper/spr17_guilden_guardian/spr17_guilden_guardian",
                 "capabilities": {
@@ -76279,7 +76288,7 @@
                 "prefab": "no_craft misc marketable",
                 "item_name": "#TF_fall17_aloha_apparel",
                 "item_description": "#TF_fall17_aloha_apparel_Desc",
-                "item_type_name": "#TF_Wearable_Apparel",
+                "item_type_name": "#TF_Wearable_Shirt",
                 "equip_region": "shirt",
                 "image_inventory": "backpack/workshop/player/items/all_class/fall17_aloha_apparel/fall17_aloha_apparel",
                 "capabilities": {
@@ -78554,7 +78563,7 @@
                 "prefab": "no_craft misc marketable",
                 "item_name": "#TF_hwn2018_pyro_in_chinatown",
                 "item_description": "#TF_hwn2018_pyro_in_chinatown_Desc",
-                "item_type_name": "#TF_Wearable_Flair",
+                "item_type_name": "#TF_Wearable_Lantern",
                 "equip_region": "glasses",
                 "image_inventory": "backpack/workshop/player/items/pyro/hwn2018_pyro_in_chinatown/hwn2018_pyro_in_chinatown",
                 "capabilities": {
@@ -79314,7 +79323,7 @@
                 "prefab": "no_craft misc marketable",
                 "item_name": "#TF_dec18_paka_parka",
                 "item_description": "#TF_dec18_paka_parka_Desc",
-                "item_type_name": "#TF_Wearable_Coat",
+                "item_type_name": "#TF_Wearable_Parka",
                 "equip_region": "shirt",
                 "image_inventory": "backpack/workshop/player/items/heavy/dec18_paka_parka/dec18_paka_parka",
                 "capabilities": {
@@ -80644,7 +80653,7 @@
                 "prefab": "no_craft misc marketable",
                 "item_name": "#TF_hwn2019_pyro_lantern",
                 "item_description": "#TF_hwn2019_pyro_lantern_Desc",
-                "item_type_name": "#TF_Wearable_Mask",
+                "item_type_name": "#TF_Wearable_Lantern",
                 "equip_region": "pyro_head_replacement",
                 "visuals": {
                     "player_bodygroups": {
@@ -85298,6 +85307,7 @@
                 "prefab": "no_craft hat marketable",
                 "item_name": "#TF_hwn2021_wandering_wraith",
                 "item_description": "#TF_hwn2021_wandering_wraith_Desc",
+                "item_type_name": "#TF_Wearable_Ghost",
                 "equip_region": "whole_head",
                 "visuals": {
                     "player_bodygroups": {
@@ -85343,6 +85353,7 @@
                 "prefab": "no_craft hat marketable",
                 "item_name": "#TF_hwn2021_hook_line_thinker",
                 "item_description": "#TF_hwn2021_hook_line_thinker_Desc",
+                "item_type_name": "#TF_Wearable_Headache",
                 "equip_region": "head_skin",
                 "propername": "1",
                 "visuals": {
@@ -85381,7 +85392,7 @@
                 "prefab": "no_craft misc marketable",
                 "item_name": "#TF_hwn2021_death_stare",
                 "item_description": "#TF_hwn2021_death_stare_Desc",
-                "item_type_name": "#TF_Wearable_Mask",
+                "item_type_name": "#TF_Wearable_Bones",
                 "equip_region": "face",
                 "image_inventory": "backpack/workshop/player/items/demo/hwn2021_death_stare/hwn2021_death_stare",
                 "capabilities": {
@@ -86100,6 +86111,7 @@
                 "prefab": "no_craft hat marketable",
                 "item_name": "#TF_dec21_reindoonihorns",
                 "item_description": "#TF_dec21_reindoonihorns_Desc",
+                "item_type_name": "#TF_Wearable_Headphones",
                 "equip_region": "hat",
                 "drop_type": "drop",
                 "visuals": {
@@ -86352,6 +86364,7 @@
                 "prefab": "no_craft hat marketable",
                 "item_name": "#TF_dec21_mooshanka",
                 "item_description": "#TF_dec21_mooshanka_Desc",
+                "item_type_name": "#TF_Wearable_Antlers",
                 "equip_region": "hat",
                 "drop_type": "drop",
                 "image_inventory": "backpack/workshop/player/items/heavy/dec21_mooshanka/dec21_mooshanka",
@@ -88094,6 +88107,7 @@
                 "prefab": "no_craft hat marketable",
                 "item_name": "#TF_hwn2022_horror_shawl",
                 "item_description": "#TF_hwn2022_horror_shawl_Desc",
+                "item_type_name": "#TF_Wearable_Hood",
                 "equip_region": "hat",
                 "image_inventory": "backpack/workshop/player/items/heavy/hwn2022_horror_shawl/hwn2022_horror_shawl",
                 "capabilities": {
@@ -90547,6 +90561,7 @@
                 "prefab": "no_craft hat marketable",
                 "item_name": "#TF_hwn2023_demonic_dome",
                 "item_description": "#TF_hwn2023_demonic_dome_Desc",
+                "item_type_name": "#TF_Wearable_Helmet",
                 "equip_region": "hat",
                 "drop_type": "drop",
                 "visuals": {
@@ -91153,7 +91168,9 @@
                 "model_player": "models/workshop/player/items/heavy/hwn2023_make_ogre/hwn2023_make_ogre.mdl",
                 "used_by_classes": {
                     "heavy": "1"
-                }
+                },
+                "mouse_pressed_sound": "ui/item_gooey_pickup.wav",
+                "drop_sound": "ui/item_gooey_pickup.wav"
             },
             "31404": {
                 "name": "Sightseer",
@@ -93804,6 +93821,7 @@
                 "prefab": "no_craft hat marketable",
                 "item_name": "#TF_hwn2024_mannhattan_protect",
                 "item_description": "#TF_hwn2024_mannhattan_protect_Desc",
+                "item_type_name": "#TF_Wearable_SafetyApparatus",
                 "equip_region": "hat",
                 "visuals": {
                     "player_bodygroups": {
@@ -96647,7 +96665,7 @@
                 "prefab": "no_craft hat marketable",
                 "item_name": "#TF_hwn2025_one_man_convoy",
                 "item_description": "#TF_hwn2025_one_man_convoy_Desc",
-                "item_type_name": "#TF_Wearable_Costume",
+                "item_type_name": "#TF_Wearable_RoboticHead",
                 "equip_region": "whole_head",
                 "image_inventory": "backpack/workshop/player/items/engineer/hwn2025_one_man_convoy/hwn2025_one_man_convoy",
                 "capabilities": {
@@ -96721,7 +96739,7 @@
                 "prefab": "no_craft hat marketable",
                 "item_name": "#TF_hwn2025_zepheniahs_shroud",
                 "item_description": "#TF_hwn2025_zepheniahs_shroud_Desc",
-                "item_type_name": "#TF_Wearable_Mask",
+                "item_type_name": "#TF_Wearable_Shroud",
                 "equip_region": "whole_head",
                 "visuals": {
                     "player_bodygroups": {
@@ -98576,7 +98594,7 @@
                 "prefab": "no_craft misc marketable",
                 "item_name": "#TF_sum26_surgical_shroud",
                 "item_description": "#TF_sum26_surgical_shroud_Desc",
-                "item_type_name": "#TF_Wearable_Coat",
+                "item_type_name": "#TF_Wearable_Shroud",
                 "equip_region": "shirt",
                 "image_inventory": "backpack/workshop/player/items/medic/sum26_surgical_shroud/sum26_surgical_shroud",
                 "capabilities": {
@@ -183364,6 +183382,9 @@
             "19312": {
                 "name": "QEL Ultiduo NA Invite First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Invite_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183374,6 +183395,9 @@
             "19313": {
                 "name": "QEL Ultiduo NA Invite Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Invite_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183384,6 +183408,9 @@
             "19314": {
                 "name": "QEL Ultiduo NA Invite Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Invite_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183394,6 +183421,9 @@
             "19315": {
                 "name": "QEL Ultiduo NA Invite Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Invite_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183404,6 +183434,9 @@
             "19316": {
                 "name": "QEL Ultiduo NA Div1 First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Div1_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183414,6 +183447,9 @@
             "19317": {
                 "name": "QEL Ultiduo NA Div1 Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Div1_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183424,6 +183460,9 @@
             "19318": {
                 "name": "QEL Ultiduo NA Div1 Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Div1_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183434,6 +183473,9 @@
             "19319": {
                 "name": "QEL Ultiduo NA Div1 Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Div1_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183444,6 +183486,9 @@
             "19320": {
                 "name": "QEL Ultiduo NA Div2 First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Div2_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183454,6 +183499,9 @@
             "19321": {
                 "name": "QEL Ultiduo NA Div2 Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Div2_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183464,6 +183512,9 @@
             "19322": {
                 "name": "QEL Ultiduo NA Div2 Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Div2_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183474,6 +183525,9 @@
             "19323": {
                 "name": "QEL Ultiduo NA Div2 Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Div2_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183484,6 +183538,9 @@
             "19324": {
                 "name": "QEL Ultiduo NA Div3 First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Div3_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183494,6 +183551,9 @@
             "19325": {
                 "name": "QEL Ultiduo NA Div3 Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Div3_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183504,6 +183564,9 @@
             "19326": {
                 "name": "QEL Ultiduo NA Div3 Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Div3_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183514,6 +183577,9 @@
             "19327": {
                 "name": "QEL Ultiduo NA Div3 Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_NA_Div3_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183524,6 +183590,9 @@
             "19328": {
                 "name": "QEL Ultiduo EU Invite First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Invite_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183534,6 +183603,9 @@
             "19329": {
                 "name": "QEL Ultiduo EU Invite Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Invite_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183544,6 +183616,9 @@
             "19330": {
                 "name": "QEL Ultiduo EU Invite Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Invite_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183554,6 +183629,9 @@
             "19331": {
                 "name": "QEL Ultiduo EU Invite Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Invite_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183564,6 +183642,9 @@
             "19332": {
                 "name": "QEL Ultiduo EU Div1 First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Div1_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183574,6 +183655,9 @@
             "19333": {
                 "name": "QEL Ultiduo EU Div1 Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Div1_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183584,6 +183668,9 @@
             "19334": {
                 "name": "QEL Ultiduo EU Div1 Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Div1_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183594,6 +183681,9 @@
             "19335": {
                 "name": "QEL Ultiduo EU Div1 Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Div1_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183604,6 +183694,9 @@
             "19336": {
                 "name": "QEL Ultiduo EU Div2 First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Div2_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183614,6 +183707,9 @@
             "19337": {
                 "name": "QEL Ultiduo EU Div2 Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Div2_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183624,6 +183720,9 @@
             "19338": {
                 "name": "QEL Ultiduo EU Div2 Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Div2_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183634,6 +183733,9 @@
             "19339": {
                 "name": "QEL Ultiduo EU Div2 Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Div2_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183644,6 +183746,9 @@
             "19340": {
                 "name": "QEL Ultiduo EU Div3 First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Div3_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183654,6 +183759,9 @@
             "19341": {
                 "name": "QEL Ultiduo EU Div3 Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Div3_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183664,6 +183772,9 @@
             "19342": {
                 "name": "QEL Ultiduo EU Div3 Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Div3_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183674,6 +183785,9 @@
             "19343": {
                 "name": "QEL Ultiduo EU Div3 Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_EU_Div3_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183684,6 +183798,9 @@
             "19344": {
                 "name": "QEL Ultiduo Staff Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Staff",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_staff/qel_staff",
@@ -183694,6 +183811,9 @@
             "19345": {
                 "name": "QEL Training Grounds 6s NA Invite First Place Training I",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Training_6s_NA_Invite_First",
                 "item_description": "#TF_TournamentMedal_QEL_Training_6s_Training_I",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183704,6 +183824,9 @@
             "19346": {
                 "name": "QEL Training Grounds 6s NA Invite Second Place Training I",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Training_6s_NA_Invite_Second",
                 "item_description": "#TF_TournamentMedal_QEL_Training_6s_Training_I",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183714,6 +183837,9 @@
             "19347": {
                 "name": "QEL Training Grounds 6s NA Invite Third Place Training I",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Training_6s_NA_Invite_Third",
                 "item_description": "#TF_TournamentMedal_QEL_Training_6s_Training_I",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183724,6 +183850,9 @@
             "19348": {
                 "name": "QEL Training Grounds 6s NA Invite Participant Training I",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Training_6s_NA_Invite_Participant",
                 "item_description": "#TF_TournamentMedal_QEL_Training_6s_Training_I",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183734,6 +183863,9 @@
             "19349": {
                 "name": "QEL Training Grounds 6s EU Invite First Place Training I",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Training_6s_EU_Invite_First",
                 "item_description": "#TF_TournamentMedal_QEL_Training_6s_Training_I",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183744,6 +183876,9 @@
             "19350": {
                 "name": "QEL Training Grounds 6s EU Invite Second Place Training I",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Training_6s_EU_Invite_Second",
                 "item_description": "#TF_TournamentMedal_QEL_Training_6s_Training_I",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183754,6 +183889,9 @@
             "19351": {
                 "name": "QEL Training Grounds 6s EU Invite Third Place Training I",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Training_6s_EU_Invite_Third",
                 "item_description": "#TF_TournamentMedal_QEL_Training_6s_Training_I",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183764,6 +183902,9 @@
             "19352": {
                 "name": "QEL Training Grounds 6s EU Invite Participant Training I",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Training_6s_EU_Invite_Participant",
                 "item_description": "#TF_TournamentMedal_QEL_Training_6s_Training_I",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183774,6 +183915,9 @@
             "19353": {
                 "name": "QEL Training Grounds 6s Staff Training I",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Training_6s_Staff",
                 "item_description": "#TF_TournamentMedal_QEL_Training_6s_Training_I",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_staff/qel_staff",
@@ -183784,6 +183928,9 @@
             "19354": {
                 "name": "QEL Honorbound 3v3 Shogun First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Honorbound_3v3_Shogun_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183794,6 +183941,9 @@
             "19355": {
                 "name": "QEL Honorbound 3v3 Shogun Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Honorbound_3v3_Shogun_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183804,6 +183954,9 @@
             "19356": {
                 "name": "QEL Honorbound 3v3 Shogun Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Honorbound_3v3_Shogun_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183814,6 +183967,9 @@
             "19357": {
                 "name": "QEL Honorbound 3v3 Shogun Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Honorbound_3v3_Shogun_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183824,6 +183980,9 @@
             "19358": {
                 "name": "QEL Honorbound 3v3 Samurai First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Honorbound_3v3_Samurai_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183834,6 +183993,9 @@
             "19359": {
                 "name": "QEL Honorbound 3v3 Samurai Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Honorbound_3v3_Samurai_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183844,6 +184006,9 @@
             "19360": {
                 "name": "QEL Honorbound 3v3 Samurai Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Honorbound_3v3_Samurai_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183854,6 +184019,9 @@
             "19361": {
                 "name": "QEL Honorbound 3v3 Samurai Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Honorbound_3v3_Samurai_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183864,6 +184032,9 @@
             "19362": {
                 "name": "QEL Honorbound 3v3 Ronin First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Honorbound_3v3_Ronin_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183874,6 +184045,9 @@
             "19363": {
                 "name": "QEL Honorbound 3v3 Ronin Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Honorbound_3v3_Ronin_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183884,6 +184058,9 @@
             "19364": {
                 "name": "QEL Honorbound 3v3 Ronin Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Honorbound_3v3_Ronin_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183894,6 +184071,9 @@
             "19365": {
                 "name": "QEL Honorbound 3v3 Ronin Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Honorbound_3v3_Ronin_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183904,6 +184084,9 @@
             "19366": {
                 "name": "QEL Honorbound 3v3 Staff Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_Honorbound_3v3_Staff",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_staff/qel_staff",
@@ -183914,6 +184097,9 @@
             "19367": {
                 "name": "QEL 4s NA Invite First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Invite_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183924,6 +184110,9 @@
             "19368": {
                 "name": "QEL 4s NA Invite Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Invite_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183934,6 +184123,9 @@
             "19369": {
                 "name": "QEL 4s NA Invite Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Invite_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183944,6 +184136,9 @@
             "19370": {
                 "name": "QEL 4s NA Invite Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Invite_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183954,6 +184149,9 @@
             "19371": {
                 "name": "QEL 4s NA Div1 First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Div1_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -183964,6 +184162,9 @@
             "19372": {
                 "name": "QEL 4s NA Div1 Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Div1_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -183974,6 +184175,9 @@
             "19373": {
                 "name": "QEL 4s NA Div1 Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Div1_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -183984,6 +184188,9 @@
             "19374": {
                 "name": "QEL 4s NA Div1 Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Div1_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -183994,6 +184201,9 @@
             "19375": {
                 "name": "QEL 4s NA Div2 First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Div2_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -184004,6 +184214,9 @@
             "19376": {
                 "name": "QEL 4s NA Div2 Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Div2_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -184014,6 +184227,9 @@
             "19377": {
                 "name": "QEL 4s NA Div2 Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Div2_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -184024,6 +184240,9 @@
             "19378": {
                 "name": "QEL 4s NA Div2 Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Div2_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -184034,6 +184253,9 @@
             "19379": {
                 "name": "QEL 4s NA Div3 First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Div3_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -184044,6 +184266,9 @@
             "19380": {
                 "name": "QEL 4s NA Div3 Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Div3_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -184054,6 +184279,9 @@
             "19381": {
                 "name": "QEL 4s NA Div3 Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Div3_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -184064,6 +184292,9 @@
             "19382": {
                 "name": "QEL 4s NA Div3 Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_NA_Div3_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -184074,6 +184305,9 @@
             "19383": {
                 "name": "QEL 4s EU Invite First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Invite_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -184084,6 +184318,9 @@
             "19384": {
                 "name": "QEL 4s EU Invite Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Invite_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -184094,6 +184331,9 @@
             "19385": {
                 "name": "QEL 4s EU Invite Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Invite_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -184104,6 +184344,9 @@
             "19386": {
                 "name": "QEL 4s EU Invite Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Invite_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -184114,6 +184357,9 @@
             "19387": {
                 "name": "QEL 4s EU Div1 First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Div1_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -184124,6 +184370,9 @@
             "19388": {
                 "name": "QEL 4s EU Div1 Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Div1_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -184134,6 +184383,9 @@
             "19389": {
                 "name": "QEL 4s EU Div1 Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Div1_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -184144,6 +184396,9 @@
             "19390": {
                 "name": "QEL 4s EU Div1 Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Div1_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -184154,6 +184409,9 @@
             "19391": {
                 "name": "QEL 4s EU Div2 First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Div2_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -184164,6 +184422,9 @@
             "19392": {
                 "name": "QEL 4s EU Div2 Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Div2_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -184174,6 +184435,9 @@
             "19393": {
                 "name": "QEL 4s EU Div2 Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Div2_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -184184,6 +184448,9 @@
             "19394": {
                 "name": "QEL 4s EU Div2 Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Div2_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -184194,6 +184461,9 @@
             "19395": {
                 "name": "QEL 4s EU Div3 First Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Div3_First",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -184204,6 +184474,9 @@
             "19396": {
                 "name": "QEL 4s EU Div3 Second Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Div3_Second",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -184214,6 +184487,9 @@
             "19397": {
                 "name": "QEL 4s EU Div3 Third Place Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Div3_Third",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -184224,6 +184500,9 @@
             "19398": {
                 "name": "QEL 4s EU Div3 Participant Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_EU_Div3_Participant",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -184234,6 +184513,9 @@
             "19399": {
                 "name": "QEL 4s Staff Season 1",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_4s_Staff",
                 "item_description": "#TF_TournamentMedal_Season1",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_staff/qel_staff",
@@ -184244,6 +184526,9 @@
             "19400": {
                 "name": "QEL MGE 2v2 NA Invite First Place 2027",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_MGE_2v2_NA_Invite_First",
                 "item_description": "#TF_TournamentMedal_QEL_MGE_2v2_2027",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -184254,6 +184539,9 @@
             "19401": {
                 "name": "QEL MGE 2v2 NA Invite Second Place 2027",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_MGE_2v2_NA_Invite_Second",
                 "item_description": "#TF_TournamentMedal_QEL_MGE_2v2_2027",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -184264,6 +184552,9 @@
             "19402": {
                 "name": "QEL MGE 2v2 NA Invite Third Place 2027",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_MGE_2v2_NA_Invite_Third",
                 "item_description": "#TF_TournamentMedal_QEL_MGE_2v2_2027",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -184274,6 +184565,9 @@
             "19403": {
                 "name": "QEL MGE 2v2 NA Invite Participant 2027",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_MGE_2v2_NA_Invite_Participant",
                 "item_description": "#TF_TournamentMedal_QEL_MGE_2v2_2027",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -184284,6 +184578,9 @@
             "19404": {
                 "name": "QEL MGE 2v2 EU Invite First Place 2027",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_MGE_2v2_EU_Invite_First",
                 "item_description": "#TF_TournamentMedal_QEL_MGE_2v2_2027",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_first/qel_first",
@@ -184294,6 +184591,9 @@
             "19405": {
                 "name": "QEL MGE 2v2 EU Invite Second Place 2027",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_MGE_2v2_EU_Invite_Second",
                 "item_description": "#TF_TournamentMedal_QEL_MGE_2v2_2027",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_second/qel_second",
@@ -184304,6 +184604,9 @@
             "19406": {
                 "name": "QEL MGE 2v2 EU Invite Third Place 2027",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_MGE_2v2_EU_Invite_Third",
                 "item_description": "#TF_TournamentMedal_QEL_MGE_2v2_2027",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_third/qel_third",
@@ -184314,6 +184617,9 @@
             "19407": {
                 "name": "QEL MGE 2v2 EU Invite Participant 2027",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_MGE_2v2_EU_Invite_Participant",
                 "item_description": "#TF_TournamentMedal_QEL_MGE_2v2_2027",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_participant/qel_participant",
@@ -184324,6 +184630,9 @@
             "19408": {
                 "name": "QEL MGE 2v2 Staff 2027",
                 "prefab": "tournament_medal",
+                "capabilities": {
+                    "paintable": "1"
+                },
                 "item_name": "#TF_TournamentMedal_QEL_MGE_2v2_Staff",
                 "item_description": "#TF_TournamentMedal_QEL_MGE_2v2_2027",
                 "image_inventory": "backpack/workshop/player/items/all_class/qel_staff/qel_staff",

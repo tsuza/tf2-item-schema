@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.605475d1b052dbdf14a9b2e45809c049cfd47987.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -1740,7 +1740,7 @@ Otettu vahinko hidastaa sinua vaikutuksen päätyttyä.</item_description>
 			<name>Mining Light</name>
 			<defindex>48</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>kosmeettinen esine</item_type_name>
+			<item_type_name>lyhty</item_type_name>
 			<item_name>Kaivosvalo</item_name>
 			<item_description>Engineereille, joilla on välkkyjä ideoita.</item_description>
 			<proper_name>false</proper_name>
@@ -3248,7 +3248,7 @@ mutta yhtä pyöreän muotoinen.</item_description>
 			<name>Master&apos;s Yellow Belt</name>
 			<defindex>110</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>hattu</item_type_name>
+			<item_type_name>Hiuspanta</item_type_name>
 			<item_name>Mestarin keltainen vyö</item_name>
 			<item_description>Vain Jarate-mestarilla on oikeus käyttää tätä aiemmin valkoista huivia, jonka ankara harjoittelu on kellastuttanut.</item_description>
 			<proper_name>false</proper_name>
@@ -10272,7 +10272,7 @@ kiroama kuin Silmäterä.</item_description>
 			<name>Horseless Headless Horseman&apos;s Head</name>
 			<defindex>278</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>hattu</item_type_name>
+			<item_type_name>juhlahattu</item_type_name>
 			<item_name>Ratsuttoman Päättömän Ratsumiehen Pää</item_name>
 			<item_description>Hänellä oli sellainen kaiken aikaa...</item_description>
 			<proper_name>false</proper_name>
@@ -10741,7 +10741,7 @@ kiroama kuin Silmäterä.</item_description>
 			<name>Cadaver&apos;s Cranium</name>
 			<defindex>290</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>hattu</item_type_name>
+			<item_type_name>kuontalo</item_type_name>
 			<item_name>Kalmon kallo</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13822,7 +13822,7 @@ Sammuu, unohtuu</item_description>
 			<name>Hero&apos;s Hachimaki</name>
 			<defindex>360</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>päähuivi</item_type_name>
+			<item_type_name>Hiuspanta</item_type_name>
 			<item_name>Sankarin samuraihuivi</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -15584,7 +15584,7 @@ Saat kriittisen lähitaisteluiskun osuttuasi viholliseen tietyllä välimatkalla
 			<name>Humanitarian&apos;s Hachimaki</name>
 			<defindex>408</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>päähuivi</item_type_name>
+			<item_type_name>Hiuspanta</item_type_name>
 			<item_name>Humanitaarin huivi</item_name>
 			<item_description>Japanin katastrofirahastoa tukemassa</item_description>
 			<proper_name>false</proper_name>
@@ -17244,8 +17244,8 @@ Varusta tämä esine yhteen pilkkapaikoistasi. Käytä viestittääksesi uhreill
 			<image_inventory>backpack/player/items/soldier/fdu</image_inventory>
 			<min_ilevel>1</min_ilevel>
 			<max_ilevel>100</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/fdu.9bdd105d9b4c22162983cf0a38f7e31a25ab44eb.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/fdu_large.0c5c80bb8736c0d48ccef5a966457a375dbe7046.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/fdu.21522448cb6ffc6ec7c5d812ff1e753b1d98baf7.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/fdu_large.65e99f1d9d0a3fdeb7afda18c4454ab5696876cc.png</image_url_large>
 			<drop_type>none</drop_type>
 			<item_set>general_suit</item_set>
 			<craft_class>hat</craft_class>
@@ -22065,7 +22065,7 @@ Gamescom 2011</item_description>
 			<name>Under Cover</name>
 			<defindex>558</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>asun osa</item_type_name>
+			<item_type_name>sidetarpeet</item_type_name>
 			<item_name>Salainen alainen</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22736,7 +22736,7 @@ Gamescom 2011</item_description>
 			<name>Apparition&apos;s Aspect</name>
 			<defindex>571</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>naamari</item_type_name>
+			<item_type_name>haamu</item_type_name>
 			<item_name>Ilmaantuva haamu</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -23192,7 +23192,7 @@ Gamescom 2011</item_description>
 			<name>MONOCULUS!</name>
 			<defindex>581</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>hattu</item_type_name>
+			<item_type_name>juhlahattu</item_type_name>
 			<item_name>MONOCULUS!</item_name>
 			<item_description>Juhlista Demon vakavinta lapsuudenvammaa tällä hirvittävällä naamiolla, joka perustuu hänen puuttuvaan, kummittelevaan silmäänsä.</item_description>
 			<proper_name>true</proper_name>
@@ -35711,7 +35711,7 @@ Vaihtoehtoinen tulitus: vapauttaa puuskan ilmaa, joka työntää vihollisia ja a
 			<name>The Hanger-On Hood</name>
 			<defindex>858</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>hattu</item_type_name>
+			<item_type_name>huppu</item_type_name>
 			<item_name>Hupullinen herhiläinen</item_name>
 			<item_description>Suojele identiteettiäsi heiltä, jotka hankaloittavat pahantekoasi, tai jotka löisivät sinua, koska olet pukeutunut kärpäseksi.</item_description>
 			<proper_name>true</proper_name>
@@ -39343,7 +39343,7 @@ Vaihtoehtoinen tulitus: vapauttaa puuskan ilmaa, joka työntää vihollisia ja a
 			<name>The Skull Island Topper</name>
 			<defindex>941</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>hattu</item_type_name>
+			<item_type_name>juhlahattu</item_type_name>
 			<item_name>Kallosaaren knalli</item_name>
 			<item_description>Tämän hirvittävän (mutta harmittoman) noitalakin löysi kaikki-voipa (mutta keskinkertainen) velho Merasmus Haadeksen spiraalin syvyyksistä (heti sisäänkäynnin lähettyviltä).</item_description>
 			<proper_name>true</proper_name>

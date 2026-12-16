@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.605475d1b052dbdf14a9b2e45809c049cfd47987.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -1740,7 +1740,7 @@
 			<name>Mining Light</name>
 			<defindex>48</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>装饰用物品</item_type_name>
+			<item_type_name>灯笼</item_type_name>
 			<item_name>矿灯</item_name>
 			<item_description>专为聪明的工程师提供。</item_description>
 			<proper_name>false</proper_name>
@@ -3248,7 +3248,7 @@
 			<name>Master&apos;s Yellow Belt</name>
 			<defindex>110</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>Headband</item_type_name>
 			<item_name>大师的黄带</item_name>
 			<item_description>只有真正的瓶手道大师，才有资格戴上这条在严酷训练中被染黄的白色头巾。</item_description>
 			<proper_name>false</proper_name>
@@ -10272,7 +10272,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Horseless Headless Horseman&apos;s Head</name>
 			<defindex>278</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>节日帽</item_type_name>
 			<item_name>脱缰的无头骑士南瓜头</item_name>
 			<item_description>他自始至终就只有那颗头...</item_description>
 			<proper_name>false</proper_name>
@@ -10741,7 +10741,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Cadaver&apos;s Cranium</name>
 			<defindex>290</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>头发</item_type_name>
 			<item_name>死尸的头盖骨</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13822,7 +13822,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Hero&apos;s Hachimaki</name>
 			<defindex>360</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>花色丝质大手帕</item_type_name>
+			<item_type_name>Headband</item_type_name>
 			<item_name>英雄的头带</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -15584,7 +15584,7 @@ https://wiki.teamfortress.com/</item_description>
 			<name>Humanitarian&apos;s Hachimaki</name>
 			<defindex>408</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>花色丝质大手帕</item_type_name>
+			<item_type_name>Headband</item_type_name>
 			<item_name>人道主义者的钵卷头巾</item_name>
 			<item_description>支持了日本灾后救援工作</item_description>
 			<proper_name>false</proper_name>
@@ -17244,8 +17244,8 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<image_inventory>backpack/player/items/soldier/fdu</image_inventory>
 			<min_ilevel>1</min_ilevel>
 			<max_ilevel>100</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/fdu.9bdd105d9b4c22162983cf0a38f7e31a25ab44eb.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/fdu_large.0c5c80bb8736c0d48ccef5a966457a375dbe7046.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/fdu.21522448cb6ffc6ec7c5d812ff1e753b1d98baf7.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/fdu_large.65e99f1d9d0a3fdeb7afda18c4454ab5696876cc.png</image_url_large>
 			<drop_type>none</drop_type>
 			<item_set>general_suit</item_set>
 			<craft_class>hat</craft_class>
@@ -22066,7 +22066,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Under Cover</name>
 			<defindex>558</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>服装</item_type_name>
+			<item_type_name>绷带</item_type_name>
 			<item_name>隐形怪人的面容</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22737,7 +22737,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Apparition&apos;s Aspect</name>
 			<defindex>571</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>面具</item_type_name>
+			<item_type_name>鬼魂</item_type_name>
 			<item_name>幽灵面罩</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -23193,7 +23193,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>MONOCULUS!</name>
 			<defindex>581</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>节日帽</item_type_name>
 			<item_name>独眼怪胎！</item_name>
 			<item_description>为了纪念爆破手小时候所受过的最严重的伤，特此按照他失去的左眼制作了这个可怕的面具。</item_description>
 			<proper_name>true</proper_name>
@@ -26072,7 +26072,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bow Tie</item_type_name>
+			<item_type_name>有领结</item_type_name>
 			<item_name>绅士的蝴蝶结</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -35712,7 +35712,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Hanger-On Hood</name>
 			<defindex>858</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>兜帽</item_type_name>
 			<item_name>大反派的飞蛾兜帽</item_name>
 			<item_description>戴上此帽后自动得到以下效果：保护你免受因为策划邪恶活动而遭到的惩罚；别人不会因为你这身像一只飞蛾的蠢样而扁你。</item_description>
 			<proper_name>true</proper_name>
@@ -39344,7 +39344,7 @@ Vossler 公司全天然人工鱼肉制品</item_description>
 			<name>The Skull Island Topper</name>
 			<defindex>941</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>帽子</item_type_name>
+			<item_type_name>节日帽</item_type_name>
 			<item_name>骷髅岛主</item_name>
 			<item_description>这顶可怕无比（人畜无害）的巫师帽是由全知全能（平庸至极）的巫师马拉莫斯在地狱（的入口不远处）发现的。</item_description>
 			<proper_name>true</proper_name>

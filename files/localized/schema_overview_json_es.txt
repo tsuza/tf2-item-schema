@@ -1,7 +1,7 @@
 {
 	"result": {
 		"status": 1,
-		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.605475d1b052dbdf14a9b2e45809c049cfd47987.txt",
+		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt",
 		"qualities": {
 			"Normal": 0,
 			"rarity1": 1,
@@ -11751,42 +11751,42 @@
 				"id": 429,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Aegis"
+				"name": "Égida celestial"
 			},
 			{
 				"system": "unusual_celestialdial_teamcolor_blue",
 				"id": 430,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Aegis"
+				"name": "Égida celestial"
 			},
 			{
 				"system": "unusual_celestialdial_purple_parent",
 				"id": 431,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Dial"
+				"name": "Dial celestial"
 			},
 			{
 				"system": "unusual_celestialdial_green_parent",
 				"id": 432,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Gyre"
+				"name": "Vórtice celestial"
 			},
 			{
 				"system": "unusual_companygift_teamcolor_red",
 				"id": 433,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Company Gift"
+				"name": "Regalo de la empresa"
 			},
 			{
 				"system": "unusual_companygift_teamcolor_blue",
 				"id": 434,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Company Gift"
+				"name": "Regalo de la empresa"
 			},
 			{
 				"system": "unusual_fimbulwinter_teamcolor_red",
@@ -11807,21 +11807,21 @@
 				"id": 437,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Gilded Snowflakes"
+				"name": "Copos de nieve dorados"
 			},
 			{
 				"system": "unusual_gildedsnowflakes_teamcolor_blue",
 				"id": 438,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Gilded Snowflakes"
+				"name": "Copos de nieve dorados"
 			},
 			{
 				"system": "unusual_gildedsnowflakes_parent_white",
 				"id": 439,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Blessed Snowflakes"
+				"name": "Copos de nieve bendecidos"
 			},
 			{
 				"system": "weapon_unusual_hot",
@@ -13343,7 +13343,7 @@
 				"system": "utaunt_spiralcool_green_parent",
 				"id": 3243,
 				"attach_to_rootbone": false,
-				"name": "Hexed Helix"
+				"name": "Espiral encantada"
 			},
 			{
 				"system": "utaunt_spiralcool_orange_parent",
@@ -13379,31 +13379,31 @@
 				"system": "utaunt_ornamental_orb_parent",
 				"id": 3249,
 				"attach_to_rootbone": false,
-				"name": "Ornamental Orb"
+				"name": "Orbe ornamental"
 			},
 			{
 				"system": "utaunt_winterwisp_teamcolor_red",
 				"id": 3250,
 				"attach_to_rootbone": false,
-				"name": "Splendent Snow Festival"
+				"name": "Festival de nieve resplandeciente"
 			},
 			{
 				"system": "utaunt_winterwisp_teamcolor_blue",
 				"id": 3251,
 				"attach_to_rootbone": false,
-				"name": "Splendent Snow Festival"
+				"name": "Festival de nieve resplandeciente"
 			},
 			{
 				"system": "utaunt_winterwisp_purple_parent",
 				"id": 3252,
 				"attach_to_rootbone": false,
-				"name": "Alluring Snow Festival"
+				"name": "Festival de nieve cautivadora"
 			},
 			{
 				"system": "utaunt_winterwisp_green_parent",
 				"id": 3253,
 				"attach_to_rootbone": false,
-				"name": "Mystic Snow Festival"
+				"name": "Festival de nieve mística"
 			},
 			{
 				"system": "killstreak_eyeglow_4_teamcolor_red",

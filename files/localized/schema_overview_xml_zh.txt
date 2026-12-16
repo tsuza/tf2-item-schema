@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.605475d1b052dbdf14a9b2e45809c049cfd47987.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
 	<qualities>
 		<Normal>0</Normal>
 		<rarity1>1</rarity1>
@@ -11710,77 +11710,77 @@
 			<id>429</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Aegis</name>
+			<name>天界庇佑</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_teamcolor_blue</system>
 			<id>430</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Aegis</name>
+			<name>天界庇佑</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_purple_parent</system>
 			<id>431</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Dial</name>
+			<name>天界表盘</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_green_parent</system>
 			<id>432</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Gyre</name>
+			<name>天界漩涡</name>
 		</particle>
 		<particle>
 			<system>unusual_companygift_teamcolor_red</system>
 			<id>433</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Company Gift</name>
+			<name>企业福利</name>
 		</particle>
 		<particle>
 			<system>unusual_companygift_teamcolor_blue</system>
 			<id>434</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Company Gift</name>
+			<name>企业福利</name>
 		</particle>
 		<particle>
 			<system>unusual_fimbulwinter_teamcolor_red</system>
 			<id>435</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Fimbulwinter</name>
+			<name>雷暴寒冬</name>
 		</particle>
 		<particle>
 			<system>unusual_fimbulwinter_teamcolor_blue</system>
 			<id>436</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Fimbulwinter</name>
+			<name>雷暴寒冬</name>
 		</particle>
 		<particle>
 			<system>unusual_gildedsnowflakes_teamcolor_red</system>
 			<id>437</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Gilded Snowflakes</name>
+			<name>金灿雪花</name>
 		</particle>
 		<particle>
 			<system>unusual_gildedsnowflakes_teamcolor_blue</system>
 			<id>438</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Gilded Snowflakes</name>
+			<name>金灿雪花</name>
 		</particle>
 		<particle>
 			<system>unusual_gildedsnowflakes_parent_white</system>
 			<id>439</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Blessed Snowflakes</name>
+			<name>祝圣雪花</name>
 		</particle>
 		<particle>
 			<system>weapon_unusual_hot</system>
@@ -13314,7 +13314,7 @@
 			<system>utaunt_spiralcool_purple_parent</system>
 			<id>3245</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Wicked Whirl</name>
+			<name>邪灵卷风</name>
 		</particle>
 		<particle>
 			<system>utaunt_frost_whirlwind6_teamcolor_red</system>
@@ -13332,37 +13332,37 @@
 			<system>utaunt_frost_whirlwind6_aurora_parent</system>
 			<id>3248</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Boreal Maelstrom</name>
+			<name>极光漩涡</name>
 		</particle>
 		<particle>
 			<system>utaunt_ornamental_orb_parent</system>
 			<id>3249</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Ornamental Orb</name>
+			<name>雪景球</name>
 		</particle>
 		<particle>
 			<system>utaunt_winterwisp_teamcolor_red</system>
 			<id>3250</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Splendent Snow Festival</name>
+			<name>闪耀冰雪节</name>
 		</particle>
 		<particle>
 			<system>utaunt_winterwisp_teamcolor_blue</system>
 			<id>3251</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Splendent Snow Festival</name>
+			<name>闪耀冰雪节</name>
 		</particle>
 		<particle>
 			<system>utaunt_winterwisp_purple_parent</system>
 			<id>3252</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Alluring Snow Festival</name>
+			<name>迷人冰雪节</name>
 		</particle>
 		<particle>
 			<system>utaunt_winterwisp_green_parent</system>
 			<id>3253</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Mystic Snow Festival</name>
+			<name>神秘冰雪节</name>
 		</particle>
 		<particle>
 			<system>killstreak_eyeglow_4_teamcolor_red</system>

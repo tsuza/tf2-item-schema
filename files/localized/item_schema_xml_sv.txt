@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.605475d1b052dbdf14a9b2e45809c049cfd47987.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -1740,7 +1740,7 @@ Absorberad skada saktar ned dig när effekten avtar.</item_description>
 			<name>Mining Light</name>
 			<defindex>48</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kosmetiskt föremål</item_type_name>
+			<item_type_name>Lykta</item_type_name>
 			<item_name>Gruvlampa</item_name>
 			<item_description>För ingenjörer med ljusa idéer.</item_description>
 			<proper_name>false</proper_name>
@@ -3248,7 +3248,7 @@ men precis lika rundat upptill.</item_description>
 			<name>Master&apos;s Yellow Belt</name>
 			<defindex>110</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Diadem</item_type_name>
 			<item_name>Mästarens gula bälte</item_name>
 			<item_description>Bara en Jarate-mästare förtjänar rätten att bära denna en gång så vita bandana, som nu fläckats gul av hårdträningens prövningar.</item_description>
 			<proper_name>false</proper_name>
@@ -10273,7 +10273,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Horseless Headless Horseman&apos;s Head</name>
 			<defindex>278</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Högtidshatt</item_type_name>
 			<item_name>Hästlöse Huvudlöse Horsemanns Huvud</item_name>
 			<item_description>Han hade ett hela tiden...</item_description>
 			<proper_name>false</proper_name>
@@ -10742,7 +10742,7 @@ de som bor i Ögländaren.</item_description>
 			<name>Cadaver&apos;s Cranium</name>
 			<defindex>290</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Hår</item_type_name>
 			<item_name>Kadavrets Kranium</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13822,7 +13822,7 @@ Svimmar, missar krig</item_description>
 			<name>Hero&apos;s Hachimaki</name>
 			<defindex>360</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bandana</item_type_name>
+			<item_type_name>Diadem</item_type_name>
 			<item_name>Hjältens Hachimaki</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -15584,7 +15584,7 @@ Få en kritisk träff med ditt närstridsvapen efter kollision med en fiende på
 			<name>Humanitarian&apos;s Hachimaki</name>
 			<defindex>408</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bandana</item_type_name>
+			<item_type_name>Diadem</item_type_name>
 			<item_name>Humanitärens Hachimaki</item_name>
 			<item_description>Stöder katastrofhjälpen i Japan</item_description>
 			<proper_name>false</proper_name>
@@ -17244,8 +17244,8 @@ Utrusta detta föremål i en hånplats. Aktivera det för att berätta för dina
 			<image_inventory>backpack/player/items/soldier/fdu</image_inventory>
 			<min_ilevel>1</min_ilevel>
 			<max_ilevel>100</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/fdu.9bdd105d9b4c22162983cf0a38f7e31a25ab44eb.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/fdu_large.0c5c80bb8736c0d48ccef5a966457a375dbe7046.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/fdu.21522448cb6ffc6ec7c5d812ff1e753b1d98baf7.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/fdu_large.65e99f1d9d0a3fdeb7afda18c4454ab5696876cc.png</image_url_large>
 			<drop_type>none</drop_type>
 			<item_set>general_suit</item_set>
 			<craft_class>hat</craft_class>
@@ -22066,7 +22066,7 @@ Gamescom 2011</item_description>
 			<name>Under Cover</name>
 			<defindex>558</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostymdel</item_type_name>
+			<item_type_name>Bandage</item_type_name>
 			<item_name>Täckmanteln</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22737,7 +22737,7 @@ Gamescom 2011</item_description>
 			<name>Apparition&apos;s Aspect</name>
 			<defindex>571</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Mask</item_type_name>
+			<item_type_name>Spöke</item_type_name>
 			<item_name>Spökbildens Synpunkt</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -23193,7 +23193,7 @@ Gamescom 2011</item_description>
 			<name>MONOCULUS!</name>
 			<defindex>581</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Högtidshatt</item_type_name>
 			<item_name>MONOCULUS!</item_name>
 			<item_description>Fira Demomannens mest allvarliga barndomsskada med denna ohyggliga mask baserad på hans saknade, hemsökta öga.</item_description>
 			<proper_name>true</proper_name>
@@ -27424,7 +27424,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<defindex>667</defindex>
 			<item_class>tf_wearable</item_class>
 			<item_type_name>Högtidshatt</item_type_name>
-			<item_name>Den Huvudsakliga Gåvan</item_name>
+			<item_name>Den huvudsakliga gåvan</item_name>
 			<item_description>God Smul, allihopa! Må era allehanda högtider vara lyckliga (eller dystra, beroende på din kulturs traditioner) med detta ultra-sällsynta TF-föremål, donerat av Steam-användaren BANG!</item_description>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -35711,7 +35711,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Hanger-On Hood</name>
 			<defindex>858</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Huva</item_type_name>
 			<item_name>Påhängar-huvan</item_name>
 			<item_description>Skydda din civila identitet från de som skulle göra dig illa för din delaktighet i illdåd, och de som skulle slå dig i magen för att klä dig som en mal.</item_description>
 			<proper_name>true</proper_name>
@@ -39343,7 +39343,7 @@ Alternativattack: Frigör en luftstöt som knuffar tillbaka fiender och projekti
 			<name>The Skull Island Topper</name>
 			<defindex>941</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hatt</item_type_name>
+			<item_type_name>Högtidshatt</item_type_name>
 			<item_name>Dödskalleöns Huvudprydnad</item_name>
 			<item_description>Den allsmäktiga (mediokra) trollkarlen Merasmus hittade denna skrämmande (ofarliga) häxhatt i Hadesspiralens djup (precis vid ingången av Hadesspilaren).</item_description>
 			<proper_name>true</proper_name>

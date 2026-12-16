@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.605475d1b052dbdf14a9b2e45809c049cfd47987.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -1740,7 +1740,7 @@ Damage absorbed will slow you when the effect ends.</item_description>
 			<name>Mining Light</name>
 			<defindex>48</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Cosmetic Item</item_type_name>
+			<item_type_name>Lantern</item_type_name>
 			<item_name>Mining Light</item_name>
 			<item_description>For Engineers with bright ideas.</item_description>
 			<proper_name>false</proper_name>
@@ -3248,7 +3248,7 @@ but just as round on top.</item_description>
 			<name>Master&apos;s Yellow Belt</name>
 			<defindex>110</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hat</item_type_name>
+			<item_type_name>Headband</item_type_name>
 			<item_name>Master&apos;s Yellow Belt</item_name>
 			<item_description>Only a master of Jarate earns the right to wear this once-white bandanna, stained yellow from the rigors of a harsh training regimen.</item_description>
 			<proper_name>false</proper_name>
@@ -10274,7 +10274,7 @@ those that dwell within the Eyelander.</item_description>
 			<name>Horseless Headless Horseman&apos;s Head</name>
 			<defindex>278</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hat</item_type_name>
+			<item_type_name>Holiday Hat</item_type_name>
 			<item_name>Horseless Headless Horsemann&apos;s Head</item_name>
 			<item_description>He had one all along...</item_description>
 			<proper_name>false</proper_name>
@@ -10743,7 +10743,7 @@ those that dwell within the Eyelander.</item_description>
 			<name>Cadaver&apos;s Cranium</name>
 			<defindex>290</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hat</item_type_name>
+			<item_type_name>Hair</item_type_name>
 			<item_name>Cadaver&apos;s Cranium</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -13823,7 +13823,7 @@ Blacks out, misses war</item_description>
 			<name>Hero&apos;s Hachimaki</name>
 			<defindex>360</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bandana</item_type_name>
+			<item_type_name>Headband</item_type_name>
 			<item_name>Hero&apos;s Hachimaki</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -15585,7 +15585,7 @@ Gain a critical melee strike after impacting an enemy at distance.</item_descrip
 			<name>Humanitarian&apos;s Hachimaki</name>
 			<defindex>408</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bandana</item_type_name>
+			<item_type_name>Headband</item_type_name>
 			<item_name>Humanitarian&apos;s Hachimaki</item_name>
 			<item_description>Supporting Japanese disaster relief</item_description>
 			<proper_name>false</proper_name>
@@ -17245,8 +17245,8 @@ Equip this item in a Taunt Slot. Activate to tell your victims you are making a 
 			<image_inventory>backpack/player/items/soldier/fdu</image_inventory>
 			<min_ilevel>1</min_ilevel>
 			<max_ilevel>100</max_ilevel>
-			<image_url>http://media.steampowered.com/apps/440/icons/fdu.9bdd105d9b4c22162983cf0a38f7e31a25ab44eb.png</image_url>
-			<image_url_large>http://media.steampowered.com/apps/440/icons/fdu_large.0c5c80bb8736c0d48ccef5a966457a375dbe7046.png</image_url_large>
+			<image_url>http://media.steampowered.com/apps/440/icons/fdu.21522448cb6ffc6ec7c5d812ff1e753b1d98baf7.png</image_url>
+			<image_url_large>http://media.steampowered.com/apps/440/icons/fdu_large.65e99f1d9d0a3fdeb7afda18c4454ab5696876cc.png</image_url_large>
 			<drop_type>none</drop_type>
 			<item_set>general_suit</item_set>
 			<craft_class>hat</craft_class>
@@ -22067,7 +22067,7 @@ Gamescom 2011</item_description>
 			<name>Under Cover</name>
 			<defindex>558</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Costume Piece</item_type_name>
+			<item_type_name>Bandages</item_type_name>
 			<item_name>Under Cover</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -22738,7 +22738,7 @@ Gamescom 2011</item_description>
 			<name>Apparition&apos;s Aspect</name>
 			<defindex>571</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Mask</item_type_name>
+			<item_type_name>Ghost</item_type_name>
 			<item_name>Apparition&apos;s Aspect</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -23194,7 +23194,7 @@ Gamescom 2011</item_description>
 			<name>MONOCULUS!</name>
 			<defindex>581</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hat</item_type_name>
+			<item_type_name>Holiday Hat</item_type_name>
 			<item_name>MONOCULUS!</item_name>
 			<item_description>Celebrate the Demo&apos;s most serious childhood injury with this gruesome mask based on his missing, haunted eye.</item_description>
 			<proper_name>true</proper_name>
@@ -35712,7 +35712,7 @@ Alt-Fire: Release a blast of air that pushes enemies and projectiles and extingu
 			<name>The Hanger-On Hood</name>
 			<defindex>858</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hat</item_type_name>
+			<item_type_name>Hood</item_type_name>
 			<item_name>Hanger-On Hood</item_name>
 			<item_description>Protect your civilian identity from those who would harm you for your complicity in nefarious deeds, and those who would punch you in the stomach for dressing up like a moth.</item_description>
 			<proper_name>true</proper_name>
@@ -39344,7 +39344,7 @@ Alt-Fire: Release a blast of air that pushes enemies and projectiles and extingu
 			<name>The Skull Island Topper</name>
 			<defindex>941</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hat</item_type_name>
+			<item_type_name>Holiday Hat</item_type_name>
 			<item_name>Skull Island Topper</item_name>
 			<item_description>This terrifying (innocuous) witching cap was found by the all-powerful (mediocre) wizard Merasmus in the depths of the Hades Spiral (right near the entrance of the Hades Spiral).</item_description>
 			<proper_name>true</proper_name>
