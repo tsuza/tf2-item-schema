@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -21457,7 +21457,7 @@ Gamescom 2011</item_description>
 			<name>Wrap Battler</name>
 			<defindex>546</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Головной убор</item_type_name>
 			<item_name>Бинтоплет</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21509,7 +21509,7 @@ Gamescom 2011</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Шаль</item_type_name>
+			<item_type_name>Бинты</item_type_name>
 			<item_name>Б-анх!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22393,7 +22393,7 @@ Gamescom 2011</item_description>
 			<name>Holy Hunter</name>
 			<defindex>564</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Часть костюма</item_type_name>
+			<item_type_name>Головной убор</item_type_name>
 			<item_name>Святой охотник</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -47760,7 +47760,7 @@ Gamescom 2011</item_description>
 			<name>The Nabler</name>
 			<defindex>1124</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Маска</item_type_name>
+			<item_type_name>Робо-голова</item_type_name>
 			<item_name>Болтун</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>

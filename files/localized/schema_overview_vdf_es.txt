@@ -1,7 +1,7 @@
 "result"
 {
 	"status"	"1"
-	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt"
+	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt"
 	"qualities"
 	{
 		"Normal"	"0"
@@ -13216,7 +13216,7 @@ Matar a objetivos en llamas da un subidón de velocidad."
 			"id"	"435"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Fimbulwinter"
+			"name"	"Fimbulvierno"
 		}
 		"418"
 		{
@@ -13224,7 +13224,7 @@ Matar a objetivos en llamas da un subidón de velocidad."
 			"id"	"436"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Fimbulwinter"
+			"name"	"Fimbulvierno"
 		}
 		"419"
 		{
@@ -15030,35 +15030,35 @@ Matar a objetivos en llamas da un subidón de velocidad."
 			"system"	"utaunt_spiralcool_orange_parent"
 			"id"	"3244"
 			"attach_to_rootbone"	"0"
-			"name"	"Twisting Trance"
+			"name"	"Trance retorcido"
 		}
 		"676"
 		{
 			"system"	"utaunt_spiralcool_purple_parent"
 			"id"	"3245"
 			"attach_to_rootbone"	"0"
-			"name"	"Wicked Whirl"
+			"name"	"Remolino perverso"
 		}
 		"677"
 		{
-			"system"	"utaunt_frost_whirlwind6_teamcolor_red"
+			"system"	"utaunt_frost_whirlwind11_teamcolor_red"
 			"id"	"3246"
 			"attach_to_rootbone"	"0"
-			"name"	"Rivalry Surge"
+			"name"	"Impulso de rivalidad"
 		}
 		"678"
 		{
-			"system"	"utaunt_frost_whirlwind6_teamcolor_blue"
+			"system"	"utaunt_frost_whirlwind11_teamcolor_blue"
 			"id"	"3247"
 			"attach_to_rootbone"	"0"
-			"name"	"Rivalry Surge"
+			"name"	"Impulso de rivalidad"
 		}
 		"679"
 		{
-			"system"	"utaunt_frost_whirlwind6_aurora_parent"
+			"system"	"utaunt_frost_whirlwind11_aurora_parent"
 			"id"	"3248"
 			"attach_to_rootbone"	"0"
-			"name"	"Boreal Maelstrom"
+			"name"	"Vorágine boreal"
 		}
 		"680"
 		{

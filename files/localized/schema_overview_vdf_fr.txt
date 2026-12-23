@@ -1,7 +1,7 @@
 "result"
 {
 	"status"	"1"
-	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt"
+	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt"
 	"qualities"
 	{
 		"Normal"	"0"
@@ -13170,7 +13170,7 @@ Tuer un ennemi enflammé avec cette arme vous accordera un bonus de vitesse."
 			"id"	"429"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Aegis"
+			"name"	"Égide céleste"
 		}
 		"412"
 		{
@@ -13178,7 +13178,7 @@ Tuer un ennemi enflammé avec cette arme vous accordera un bonus de vitesse."
 			"id"	"430"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Aegis"
+			"name"	"Égide céleste"
 		}
 		"413"
 		{
@@ -13186,7 +13186,7 @@ Tuer un ennemi enflammé avec cette arme vous accordera un bonus de vitesse."
 			"id"	"431"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Dial"
+			"name"	"Cadran céleste"
 		}
 		"414"
 		{
@@ -13194,7 +13194,7 @@ Tuer un ennemi enflammé avec cette arme vous accordera un bonus de vitesse."
 			"id"	"432"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Gyre"
+			"name"	"Spirale céleste"
 		}
 		"415"
 		{
@@ -13202,7 +13202,7 @@ Tuer un ennemi enflammé avec cette arme vous accordera un bonus de vitesse."
 			"id"	"433"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Company Gift"
+			"name"	"Prime de fidélité"
 		}
 		"416"
 		{
@@ -13210,7 +13210,7 @@ Tuer un ennemi enflammé avec cette arme vous accordera un bonus de vitesse."
 			"id"	"434"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Company Gift"
+			"name"	"Prime de fidélité"
 		}
 		"417"
 		{
@@ -13218,7 +13218,7 @@ Tuer un ennemi enflammé avec cette arme vous accordera un bonus de vitesse."
 			"id"	"435"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Fimbulwinter"
+			"name"	"Fimbulvetr"
 		}
 		"418"
 		{
@@ -13226,7 +13226,7 @@ Tuer un ennemi enflammé avec cette arme vous accordera un bonus de vitesse."
 			"id"	"436"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Fimbulwinter"
+			"name"	"Fimbulvetr"
 		}
 		"419"
 		{
@@ -13234,7 +13234,7 @@ Tuer un ennemi enflammé avec cette arme vous accordera un bonus de vitesse."
 			"id"	"437"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Gilded Snowflakes"
+			"name"	"Flocons dorés"
 		}
 		"420"
 		{
@@ -13242,7 +13242,7 @@ Tuer un ennemi enflammé avec cette arme vous accordera un bonus de vitesse."
 			"id"	"438"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Gilded Snowflakes"
+			"name"	"Flocons dorés"
 		}
 		"421"
 		{
@@ -13250,7 +13250,7 @@ Tuer un ennemi enflammé avec cette arme vous accordera un bonus de vitesse."
 			"id"	"439"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Blessed Snowflakes"
+			"name"	"Flocons bénis"
 		}
 		"422"
 		{
@@ -15025,77 +15025,77 @@ Tuer un ennemi enflammé avec cette arme vous accordera un bonus de vitesse."
 			"system"	"utaunt_spiralcool_green_parent"
 			"id"	"3243"
 			"attach_to_rootbone"	"0"
-			"name"	"Hexed Helix"
+			"name"	"Spirale maudite"
 		}
 		"675"
 		{
 			"system"	"utaunt_spiralcool_orange_parent"
 			"id"	"3244"
 			"attach_to_rootbone"	"0"
-			"name"	"Twisting Trance"
+			"name"	"Transe tourbillonnante"
 		}
 		"676"
 		{
 			"system"	"utaunt_spiralcool_purple_parent"
 			"id"	"3245"
 			"attach_to_rootbone"	"0"
-			"name"	"Wicked Whirl"
+			"name"	"Tornade maléfique"
 		}
 		"677"
 		{
-			"system"	"utaunt_frost_whirlwind6_teamcolor_red"
+			"system"	"utaunt_frost_whirlwind11_teamcolor_red"
 			"id"	"3246"
 			"attach_to_rootbone"	"0"
-			"name"	"Rivalry Surge"
+			"name"	"Rivalité tumultueuse"
 		}
 		"678"
 		{
-			"system"	"utaunt_frost_whirlwind6_teamcolor_blue"
+			"system"	"utaunt_frost_whirlwind11_teamcolor_blue"
 			"id"	"3247"
 			"attach_to_rootbone"	"0"
-			"name"	"Rivalry Surge"
+			"name"	"Rivalité tumultueuse"
 		}
 		"679"
 		{
-			"system"	"utaunt_frost_whirlwind6_aurora_parent"
+			"system"	"utaunt_frost_whirlwind11_aurora_parent"
 			"id"	"3248"
 			"attach_to_rootbone"	"0"
-			"name"	"Boreal Maelstrom"
+			"name"	"Malstrom boréal"
 		}
 		"680"
 		{
 			"system"	"utaunt_ornamental_orb_parent"
 			"id"	"3249"
 			"attach_to_rootbone"	"0"
-			"name"	"Ornamental Orb"
+			"name"	"Orbe ornemental"
 		}
 		"681"
 		{
 			"system"	"utaunt_winterwisp_teamcolor_red"
 			"id"	"3250"
 			"attach_to_rootbone"	"0"
-			"name"	"Splendent Snow Festival"
+			"name"	"Festival de la neige splendide"
 		}
 		"682"
 		{
 			"system"	"utaunt_winterwisp_teamcolor_blue"
 			"id"	"3251"
 			"attach_to_rootbone"	"0"
-			"name"	"Splendent Snow Festival"
+			"name"	"Festival de la neige splendide"
 		}
 		"683"
 		{
 			"system"	"utaunt_winterwisp_purple_parent"
 			"id"	"3252"
 			"attach_to_rootbone"	"0"
-			"name"	"Alluring Snow Festival"
+			"name"	"Fête de la neige envoutante"
 		}
 		"684"
 		{
 			"system"	"utaunt_winterwisp_green_parent"
 			"id"	"3253"
 			"attach_to_rootbone"	"0"
-			"name"	"Mystic Snow Festival"
+			"name"	"Festival de la neige mystique"
 		}
 		"685"
 		{

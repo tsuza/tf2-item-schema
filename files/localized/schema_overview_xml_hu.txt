@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt</items_game_url>
 	<qualities>
 		<Normal>0</Normal>
 		<rarity1>1</rarity1>
@@ -13318,19 +13318,19 @@ A halálos találat égő játékoson sebességbónuszt ad.</description_string>
 			<name>Komisz örvény</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_teamcolor_red</system>
+			<system>utaunt_frost_whirlwind11_teamcolor_red</system>
 			<id>3246</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
 			<name>Versengő hullám</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_teamcolor_blue</system>
+			<system>utaunt_frost_whirlwind11_teamcolor_blue</system>
 			<id>3247</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
 			<name>Versengő hullám</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_aurora_parent</system>
+			<system>utaunt_frost_whirlwind11_aurora_parent</system>
 			<id>3248</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
 			<name>Északi forgatag</name>

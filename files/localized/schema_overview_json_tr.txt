@@ -1,7 +1,7 @@
 {
 	"result": {
 		"status": 1,
-		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt",
+		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt",
 		"qualities": {
 			"Normal": 0,
 			"rarity1": 1,
@@ -11458,21 +11458,21 @@
 				"id": 387,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Sizzling Aroma"
+				"name": "Alevli Aroma"
 			},
 			{
 				"system": "unusual_deadlyaroma_teamcolor_blue",
 				"id": 388,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Sizzling Aroma"
+				"name": "Alevli Aroma"
 			},
 			{
 				"system": "unusual_deadlyaroma_green_parent",
 				"id": 389,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Toxic Aroma"
+				"name": "Zehirli Aroma"
 			},
 			{
 				"system": "unusual_conductor_teamc_teamcolor_red",
@@ -11500,21 +11500,21 @@
 				"id": 393,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Chromatic Blaze"
+				"name": "Renkli Alev"
 			},
 			{
 				"system": "unusual_ombre_parent_teal",
 				"id": 394,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Frostfire"
+				"name": "Buz Ateşi"
 			},
 			{
 				"system": "unusual_ombre_parent_spectrum",
 				"id": 395,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Spectrum Inferno"
+				"name": "Mor Ötesi Alev"
 			},
 			{
 				"system": "unusual_calmsnowfall_parent",
@@ -11584,7 +11584,7 @@
 				"id": 405,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Cryogenic"
+				"name": "Kriyojenik"
 			},
 			{
 				"system": "coin_spin",
@@ -11618,14 +11618,14 @@
 				"id": 410,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Floral Growth"
+				"name": "Çiçek Açmış"
 			},
 			{
 				"system": "unusual_vinethorn_teamcolor_blue",
 				"id": 411,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Floral Growth"
+				"name": "Çiçek Açmış"
 			},
 			{
 				"system": "unusual_spaceorbit_parent",
@@ -11751,28 +11751,28 @@
 				"id": 429,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Aegis"
+				"name": "Yıldız Kalkanı"
 			},
 			{
 				"system": "unusual_celestialdial_teamcolor_blue",
 				"id": 430,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Aegis"
+				"name": "Yıldız Kalkanı"
 			},
 			{
 				"system": "unusual_celestialdial_purple_parent",
 				"id": 431,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Dial"
+				"name": "Yıldız Kadranı"
 			},
 			{
 				"system": "unusual_celestialdial_green_parent",
 				"id": 432,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Gyre"
+				"name": "Yıldız Girdabı"
 			},
 			{
 				"system": "unusual_companygift_teamcolor_red",
@@ -13175,13 +13175,13 @@
 				"system": "utaunt_burningdesire_green_parent",
 				"id": 3215,
 				"attach_to_rootbone": false,
-				"name": "Scorching Sensation"
+				"name": "Kavurucu His"
 			},
 			{
 				"system": "utaunt_burningdesire_orange_parent",
 				"id": 3216,
 				"attach_to_rootbone": false,
-				"name": "Burning Sensation"
+				"name": "Yakıcı His"
 			},
 			{
 				"system": "utaunt_spacecoated_2colored_parent_pb",
@@ -13358,19 +13358,19 @@
 				"name": "Wicked Whirl"
 			},
 			{
-				"system": "utaunt_frost_whirlwind6_teamcolor_red",
+				"system": "utaunt_frost_whirlwind11_teamcolor_red",
 				"id": 3246,
 				"attach_to_rootbone": false,
 				"name": "Rivalry Surge"
 			},
 			{
-				"system": "utaunt_frost_whirlwind6_teamcolor_blue",
+				"system": "utaunt_frost_whirlwind11_teamcolor_blue",
 				"id": 3247,
 				"attach_to_rootbone": false,
 				"name": "Rivalry Surge"
 			},
 			{
-				"system": "utaunt_frost_whirlwind6_aurora_parent",
+				"system": "utaunt_frost_whirlwind11_aurora_parent",
 				"id": 3248,
 				"attach_to_rootbone": false,
 				"name": "Boreal Maelstrom"
@@ -13379,7 +13379,7 @@
 				"system": "utaunt_ornamental_orb_parent",
 				"id": 3249,
 				"attach_to_rootbone": false,
-				"name": "Ornamental Orb"
+				"name": "Süs Küresi"
 			},
 			{
 				"system": "utaunt_winterwisp_teamcolor_red",

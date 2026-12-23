@@ -1,7 +1,7 @@
 {
 	"result": {
 		"status": 1,
-		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt",
+		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt",
 		"items": [
 			{
 				"name": "TF_WEAPON_BAT",
@@ -15258,7 +15258,7 @@
 				"name": "Honcho's Headgear",
 				"defindex": 391,
 				"item_class": "tf_wearable",
-				"item_type_name": "모자",
+				"item_type_name": "머리장식",
 				"item_name": "사령관의 머리장식",
 				"item_description": "이 모자는 척 봐도 뭘 뜻하는지 다 쓰여있습니다.\n(참고 사항: 이 모자에는 아무것도 쓰여있지 않습니다.)",
 				"proper_name": false,
@@ -22140,7 +22140,7 @@
 				"name": "Wrap Battler",
 				"defindex": 546,
 				"item_class": "tf_wearable",
-				"item_type_name": "역할 의상",
+				"item_type_name": "모자",
 				"item_name": "포장랩 배틀러",
 				"proper_name": true,
 				"item_slot": "misc",
@@ -22194,7 +22194,7 @@
 				"name": "B-ankh!",
 				"defindex": 547,
 				"item_class": "tf_wearable",
-				"item_type_name": "판초",
+				"item_type_name": "붕대",
 				"item_name": "바앙크!",
 				"proper_name": false,
 				"item_slot": "misc",
@@ -23112,7 +23112,7 @@
 				"name": "Holy Hunter",
 				"defindex": 564,
 				"item_class": "tf_wearable",
-				"item_type_name": "역할 의상",
+				"item_type_name": "모자",
 				"item_name": "성스러운 사냥꾼",
 				"proper_name": true,
 				"item_slot": "misc",
@@ -49387,7 +49387,7 @@
 				"name": "The Nabler",
 				"defindex": 1124,
 				"item_class": "tf_wearable",
-				"item_type_name": "가면",
+				"item_type_name": "로봇 머리",
 				"item_name": "Nabler",
 				"proper_name": true,
 				"item_slot": "misc",

@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -14780,7 +14780,7 @@ el otro en todo lo demás.</item_description>
 			<name>Honcho&apos;s Headgear</name>
 			<defindex>391</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Sombrero</item_type_name>
+			<item_type_name>Tocado</item_type_name>
 			<item_name>Gorra de General</item_name>
 			<item_description>Este sombrero tiene escrita por todas partes la palabra maldad.
 (Nota del Departamento Legal: Este sombrero no tiene nada escrito.)</item_description>
@@ -21438,7 +21438,7 @@ Gamescom 2011</item_description>
 			<name>Wrap Battler</name>
 			<defindex>546</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Sombrero</item_type_name>
 			<item_name>Vendas de Combate</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21490,7 +21490,7 @@ Gamescom 2011</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Fular</item_type_name>
+			<item_type_name>Vendas</item_type_name>
 			<item_name>¡B-anj!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22374,7 +22374,7 @@ Gamescom 2011</item_description>
 			<name>Holy Hunter</name>
 			<defindex>564</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Accesorio de Disfraz</item_type_name>
+			<item_type_name>Sombrero</item_type_name>
 			<item_name>El Cazador Sagrado</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -26067,7 +26067,7 @@ Se pueden aplicar adhesivos personalizados a este artículo.</item_description>
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bow Tie</item_type_name>
+			<item_type_name>Pajarita</item_type_name>
 			<item_name>Dr. Whoa</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -47738,7 +47738,7 @@ Inspirado en el corto de TF2 &apos;Fecha de caducidad&apos;.</item_description>
 			<name>The Nabler</name>
 			<defindex>1124</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Máscara</item_type_name>
+			<item_type_name>Cabeza Robótica</item_type_name>
 			<item_name>El Nabler</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>

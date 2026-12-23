@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt</items_game_url>
 	<qualities>
 		<Normal>0</Normal>
 		<rarity1>1</rarity1>
@@ -11709,28 +11709,28 @@ Dræbende slag på brændende spillere giver en hastighedsforøgelse.</descripti
 			<id>429</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Aegis</name>
+			<name>Himmelsk Ægide</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_teamcolor_blue</system>
 			<id>430</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Aegis</name>
+			<name>Himmelsk Ægide</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_purple_parent</system>
 			<id>431</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Dial</name>
+			<name>Himmelsk Skive</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_green_parent</system>
 			<id>432</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Gyre</name>
+			<name>Himmelsk Hvirvel</name>
 		</particle>
 		<particle>
 			<system>unusual_companygift_teamcolor_red</system>
@@ -13316,19 +13316,19 @@ Dræbende slag på brændende spillere giver en hastighedsforøgelse.</descripti
 			<name>Wicked Whirl</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_teamcolor_red</system>
+			<system>utaunt_frost_whirlwind11_teamcolor_red</system>
 			<id>3246</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
 			<name>Rivalry Surge</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_teamcolor_blue</system>
+			<system>utaunt_frost_whirlwind11_teamcolor_blue</system>
 			<id>3247</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
 			<name>Rivalry Surge</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_aurora_parent</system>
+			<system>utaunt_frost_whirlwind11_aurora_parent</system>
 			<id>3248</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
 			<name>Boreal Maelstrom</name>
@@ -13337,7 +13337,7 @@ Dræbende slag på brændende spillere giver en hastighedsforøgelse.</descripti
 			<system>utaunt_ornamental_orb_parent</system>
 			<id>3249</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Ornamental Orb</name>
+			<name>Snekugle</name>
 		</particle>
 		<particle>
 			<system>utaunt_winterwisp_teamcolor_red</system>

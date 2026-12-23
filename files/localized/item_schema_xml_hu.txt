@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -14785,7 +14785,7 @@ a másikat meg minden máson.</item_description>
 			<name>Honcho&apos;s Headgear</name>
 			<defindex>391</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>sapka</item_type_name>
+			<item_type_name>fejfedő</item_type_name>
 			<item_name>Tisztes Tányérsapka</item_name>
 			<item_description>Erről a sapkáról sugárzik a keménység.
 (Megjegyzés a jogi részlegtől: a sapka nem sugárzik.)</item_description>
@@ -21444,7 +21444,7 @@ Gamescom 2011</item_description>
 			<name>Wrap Battler</name>
 			<defindex>546</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>sapka</item_type_name>
 			<item_name>A Becsavart Ütős</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21496,7 +21496,7 @@ Gamescom 2011</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>poncsó</item_type_name>
+			<item_type_name>pólya</item_type_name>
 			<item_name>B-ankh!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22380,7 +22380,7 @@ Gamescom 2011</item_description>
 			<name>Holy Hunter</name>
 			<defindex>564</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>jelmezdarab</item_type_name>
+			<item_type_name>sapka</item_type_name>
 			<item_name>A Szent Vadász</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -47744,7 +47744,7 @@ Az „Expiration Date” c. TF2 film ihlette.</item_description>
 			<name>The Nabler</name>
 			<defindex>1124</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>álarc</item_type_name>
+			<item_type_name>robotfej</item_type_name>
 			<item_name>A Nabler</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>

@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt</items_game_url>
 	<qualities>
 		<Normal>0</Normal>
 		<rarity1>1</rarity1>
@@ -11419,21 +11419,21 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			<id>387</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Sizzling Aroma</name>
+			<name>Alevli Aroma</name>
 		</particle>
 		<particle>
 			<system>unusual_deadlyaroma_teamcolor_blue</system>
 			<id>388</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Sizzling Aroma</name>
+			<name>Alevli Aroma</name>
 		</particle>
 		<particle>
 			<system>unusual_deadlyaroma_green_parent</system>
 			<id>389</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Toxic Aroma</name>
+			<name>Zehirli Aroma</name>
 		</particle>
 		<particle>
 			<system>unusual_conductor_teamc_teamcolor_red</system>
@@ -11461,21 +11461,21 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			<id>393</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Chromatic Blaze</name>
+			<name>Renkli Alev</name>
 		</particle>
 		<particle>
 			<system>unusual_ombre_parent_teal</system>
 			<id>394</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Frostfire</name>
+			<name>Buz Ateşi</name>
 		</particle>
 		<particle>
 			<system>unusual_ombre_parent_spectrum</system>
 			<id>395</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Spectrum Inferno</name>
+			<name>Mor Ötesi Alev</name>
 		</particle>
 		<particle>
 			<system>unusual_calmsnowfall_parent</system>
@@ -11545,7 +11545,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			<id>405</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Cryogenic</name>
+			<name>Kriyojenik</name>
 		</particle>
 		<particle>
 			<system>coin_spin</system>
@@ -11579,14 +11579,14 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			<id>410</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Floral Growth</name>
+			<name>Çiçek Açmış</name>
 		</particle>
 		<particle>
 			<system>unusual_vinethorn_teamcolor_blue</system>
 			<id>411</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Floral Growth</name>
+			<name>Çiçek Açmış</name>
 		</particle>
 		<particle>
 			<system>unusual_spaceorbit_parent</system>
@@ -11712,28 +11712,28 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			<id>429</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Aegis</name>
+			<name>Yıldız Kalkanı</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_teamcolor_blue</system>
 			<id>430</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Aegis</name>
+			<name>Yıldız Kalkanı</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_purple_parent</system>
 			<id>431</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Dial</name>
+			<name>Yıldız Kadranı</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_green_parent</system>
 			<id>432</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Gyre</name>
+			<name>Yıldız Girdabı</name>
 		</particle>
 		<particle>
 			<system>unusual_companygift_teamcolor_red</system>
@@ -13136,13 +13136,13 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			<system>utaunt_burningdesire_green_parent</system>
 			<id>3215</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Scorching Sensation</name>
+			<name>Kavurucu His</name>
 		</particle>
 		<particle>
 			<system>utaunt_burningdesire_orange_parent</system>
 			<id>3216</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Burning Sensation</name>
+			<name>Yakıcı His</name>
 		</particle>
 		<particle>
 			<system>utaunt_spacecoated_2colored_parent_pb</system>
@@ -13319,19 +13319,19 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			<name>Wicked Whirl</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_teamcolor_red</system>
+			<system>utaunt_frost_whirlwind11_teamcolor_red</system>
 			<id>3246</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
 			<name>Rivalry Surge</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_teamcolor_blue</system>
+			<system>utaunt_frost_whirlwind11_teamcolor_blue</system>
 			<id>3247</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
 			<name>Rivalry Surge</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_aurora_parent</system>
+			<system>utaunt_frost_whirlwind11_aurora_parent</system>
 			<id>3248</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
 			<name>Boreal Maelstrom</name>
@@ -13340,7 +13340,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			<system>utaunt_ornamental_orb_parent</system>
 			<id>3249</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Ornamental Orb</name>
+			<name>Süs Küresi</name>
 		</particle>
 		<particle>
 			<system>utaunt_winterwisp_teamcolor_red</system>

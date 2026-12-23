@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -21649,7 +21649,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Wrap Battler</name>
 			<defindex>546</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Chapéu</item_type_name>
 			<item_name>O Combatente Enfaixado</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21701,7 +21701,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Xaile</item_type_name>
+			<item_type_name>Ligaduras</item_type_name>
 			<item_name>B-Ankh!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22585,7 +22585,7 @@ Mostra a tua lealdade com um laço de cores claras à volta do teu pescoço.</it
 			<name>Holy Hunter</name>
 			<defindex>564</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Parte de Fato</item_type_name>
+			<item_type_name>Chapéu</item_type_name>
 			<item_name>O Caçador Sagrado</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -48441,7 +48441,7 @@ Inspirado pelo filme do TF2 &apos;Expiration Date&apos;</item_description>
 			<name>The Nabler</name>
 			<defindex>1124</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Máscara</item_type_name>
+			<item_type_name>Cabeça Robótica</item_type_name>
 			<item_name>Nabler</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>

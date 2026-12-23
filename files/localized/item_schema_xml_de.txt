@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -14784,7 +14784,7 @@ und das zweite auf alles andere.</item_description>
 			<name>Honcho&apos;s Headgear</name>
 			<defindex>391</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Hut</item_type_name>
+			<item_type_name>Kopfbedeckung</item_type_name>
 			<item_name>Cheffes Kopfbedeckung</item_name>
 			<item_description>Auf diesem Hut stehen überall abscheuliche Dinge.
 (Anmerkung der Rechtsabteilung: Auf diesem Hut steht rein gar nichts.)</item_description>
@@ -21443,7 +21443,7 @@ Gamescom 2011</item_description>
 			<name>Wrap Battler</name>
 			<defindex>546</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostümteil</item_type_name>
+			<item_type_name>Hut</item_type_name>
 			<item_name>Der Binden-Kämpfer</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -21495,7 +21495,7 @@ Gamescom 2011</item_description>
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Überwurf</item_type_name>
+			<item_type_name>Bandagen</item_type_name>
 			<item_name>B-Ankh!</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -22379,7 +22379,7 @@ Gamescom 2011</item_description>
 			<name>Holy Hunter</name>
 			<defindex>564</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Kostümteil</item_type_name>
+			<item_type_name>Hut</item_type_name>
 			<item_name>Der heilige Häscher</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>
@@ -26072,7 +26072,7 @@ Eigene Aufkleber können an diesen Gegenstand angebracht werden.</item_descripti
 			<name>Bowtie</name>
 			<defindex>639</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Bow Tie</item_type_name>
+			<item_type_name>Fliege</item_type_name>
 			<item_name>Dr. Whoa</item_name>
 			<proper_name>false</proper_name>
 			<item_slot>misc</item_slot>
@@ -47743,7 +47743,7 @@ Inspiriert vom TF2-Film „Expiration Date“</item_description>
 			<name>The Nabler</name>
 			<defindex>1124</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>Maske</item_type_name>
+			<item_type_name>Roboterkopf</item_type_name>
 			<item_name>Der Nabler</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>

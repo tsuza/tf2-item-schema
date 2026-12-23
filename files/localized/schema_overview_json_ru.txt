@@ -1,7 +1,7 @@
 {
 	"result": {
 		"status": 1,
-		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt",
+		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt",
 		"qualities": {
 			"Normal": 0,
 			"rarity1": 1,
@@ -11751,77 +11751,77 @@
 				"id": 429,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Aegis"
+				"name": "Орбитальные обороты"
 			},
 			{
 				"system": "unusual_celestialdial_teamcolor_blue",
 				"id": 430,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Aegis"
+				"name": "Орбитальные обороты"
 			},
 			{
 				"system": "unusual_celestialdial_purple_parent",
 				"id": 431,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Dial"
+				"name": "Космическое кружение"
 			},
 			{
 				"system": "unusual_celestialdial_green_parent",
 				"id": 432,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Celestial Gyre"
+				"name": "Вселенское вращение"
 			},
 			{
 				"system": "unusual_companygift_teamcolor_red",
 				"id": 433,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Company Gift"
+				"name": "Подарок от фирмы"
 			},
 			{
 				"system": "unusual_companygift_teamcolor_blue",
 				"id": 434,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Company Gift"
+				"name": "Подарок от фирмы"
 			},
 			{
 				"system": "unusual_fimbulwinter_teamcolor_red",
 				"id": 435,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Fimbulwinter"
+				"name": "Фимбульветр"
 			},
 			{
 				"system": "unusual_fimbulwinter_teamcolor_blue",
 				"id": 436,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Fimbulwinter"
+				"name": "Фимбульветр"
 			},
 			{
 				"system": "unusual_gildedsnowflakes_teamcolor_red",
 				"id": 437,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Gilded Snowflakes"
+				"name": "Золочёные снежинки"
 			},
 			{
 				"system": "unusual_gildedsnowflakes_teamcolor_blue",
 				"id": 438,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Gilded Snowflakes"
+				"name": "Золочёные снежинки"
 			},
 			{
 				"system": "unusual_gildedsnowflakes_parent_white",
 				"id": 439,
 				"attach_to_rootbone": true,
 				"attachment": "unusual",
-				"name": "Blessed Snowflakes"
+				"name": "Благословенные снежинки"
 			},
 			{
 				"system": "weapon_unusual_hot",
@@ -13343,67 +13343,67 @@
 				"system": "utaunt_spiralcool_green_parent",
 				"id": 3243,
 				"attach_to_rootbone": false,
-				"name": "Hexed Helix"
+				"name": "Спиритическая спираль"
 			},
 			{
 				"system": "utaunt_spiralcool_orange_parent",
 				"id": 3244,
 				"attach_to_rootbone": false,
-				"name": "Twisting Trance"
+				"name": "Колдовское кружение"
 			},
 			{
 				"system": "utaunt_spiralcool_purple_parent",
 				"id": 3245,
 				"attach_to_rootbone": false,
-				"name": "Wicked Whirl"
+				"name": "Ведьминский вихрь"
 			},
 			{
-				"system": "utaunt_frost_whirlwind6_teamcolor_red",
+				"system": "utaunt_frost_whirlwind11_teamcolor_red",
 				"id": 3246,
 				"attach_to_rootbone": false,
-				"name": "Rivalry Surge"
+				"name": "Вьюга враждования"
 			},
 			{
-				"system": "utaunt_frost_whirlwind6_teamcolor_blue",
+				"system": "utaunt_frost_whirlwind11_teamcolor_blue",
 				"id": 3247,
 				"attach_to_rootbone": false,
-				"name": "Rivalry Surge"
+				"name": "Вьюга враждования"
 			},
 			{
-				"system": "utaunt_frost_whirlwind6_aurora_parent",
+				"system": "utaunt_frost_whirlwind11_aurora_parent",
 				"id": 3248,
 				"attach_to_rootbone": false,
-				"name": "Boreal Maelstrom"
+				"name": "Заполярное завихрение"
 			},
 			{
 				"system": "utaunt_ornamental_orb_parent",
 				"id": 3249,
 				"attach_to_rootbone": false,
-				"name": "Ornamental Orb"
+				"name": "Атмо-сфера праздника"
 			},
 			{
 				"system": "utaunt_winterwisp_teamcolor_red",
 				"id": 3250,
 				"attach_to_rootbone": false,
-				"name": "Splendent Snow Festival"
+				"name": "Блистающий снежный фестиваль"
 			},
 			{
 				"system": "utaunt_winterwisp_teamcolor_blue",
 				"id": 3251,
 				"attach_to_rootbone": false,
-				"name": "Splendent Snow Festival"
+				"name": "Блистающий снежный фестиваль"
 			},
 			{
 				"system": "utaunt_winterwisp_purple_parent",
 				"id": 3252,
 				"attach_to_rootbone": false,
-				"name": "Alluring Snow Festival"
+				"name": "Чарующий снежный фестиваль"
 			},
 			{
 				"system": "utaunt_winterwisp_green_parent",
 				"id": 3253,
 				"attach_to_rootbone": false,
-				"name": "Mystic Snow Festival"
+				"name": "Мистический снежный фестиваль"
 			},
 			{
 				"system": "killstreak_eyeglow_4_teamcolor_red",

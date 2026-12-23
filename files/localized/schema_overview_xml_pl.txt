@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt</items_game_url>
 	<qualities>
 		<Normal>0</Normal>
 		<rarity1>1</rarity1>
@@ -11732,77 +11732,77 @@ Zabicie podpalonego wroga przyznaje premię do szybkości</description_string>
 			<id>429</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Aegis</name>
+			<name>niebiańska egida</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_teamcolor_blue</system>
 			<id>430</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Aegis</name>
+			<name>niebiańska egida</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_purple_parent</system>
 			<id>431</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Dial</name>
+			<name>niebiański cyferblat</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_green_parent</system>
 			<id>432</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Gyre</name>
+			<name>niebiański wir</name>
 		</particle>
 		<particle>
 			<system>unusual_companygift_teamcolor_red</system>
 			<id>433</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Company Gift</name>
+			<name>prezent firmowy</name>
 		</particle>
 		<particle>
 			<system>unusual_companygift_teamcolor_blue</system>
 			<id>434</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Company Gift</name>
+			<name>prezent firmowy</name>
 		</particle>
 		<particle>
 			<system>unusual_fimbulwinter_teamcolor_red</system>
 			<id>435</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Fimbulwinter</name>
+			<name>fimbulvinter</name>
 		</particle>
 		<particle>
 			<system>unusual_fimbulwinter_teamcolor_blue</system>
 			<id>436</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Fimbulwinter</name>
+			<name>fimbulvinter</name>
 		</particle>
 		<particle>
 			<system>unusual_gildedsnowflakes_teamcolor_red</system>
 			<id>437</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Gilded Snowflakes</name>
+			<name>pozłacane płatki śniegu</name>
 		</particle>
 		<particle>
 			<system>unusual_gildedsnowflakes_teamcolor_blue</system>
 			<id>438</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Gilded Snowflakes</name>
+			<name>pozłacane płatki śniegu</name>
 		</particle>
 		<particle>
 			<system>unusual_gildedsnowflakes_parent_white</system>
 			<id>439</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Blessed Snowflakes</name>
+			<name>błogosławione płatki śniegu</name>
 		</particle>
 		<particle>
 			<system>weapon_unusual_hot</system>
@@ -13324,67 +13324,67 @@ Zabicie podpalonego wroga przyznaje premię do szybkości</description_string>
 			<system>utaunt_spiralcool_green_parent</system>
 			<id>3243</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Hexed Helix</name>
+			<name>zaczarowana spirala</name>
 		</particle>
 		<particle>
 			<system>utaunt_spiralcool_orange_parent</system>
 			<id>3244</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Twisting Trance</name>
+			<name>skręcający trans</name>
 		</particle>
 		<particle>
 			<system>utaunt_spiralcool_purple_parent</system>
 			<id>3245</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Wicked Whirl</name>
+			<name>nikczemny wir</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_teamcolor_red</system>
+			<system>utaunt_frost_whirlwind11_teamcolor_red</system>
 			<id>3246</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Rivalry Surge</name>
+			<name>wzrost rywalizacji</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_teamcolor_blue</system>
+			<system>utaunt_frost_whirlwind11_teamcolor_blue</system>
 			<id>3247</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Rivalry Surge</name>
+			<name>wzrost rywalizacji</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_aurora_parent</system>
+			<system>utaunt_frost_whirlwind11_aurora_parent</system>
 			<id>3248</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Boreal Maelstrom</name>
+			<name>północny wir</name>
 		</particle>
 		<particle>
 			<system>utaunt_ornamental_orb_parent</system>
 			<id>3249</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Ornamental Orb</name>
+			<name>świąteczna kula</name>
 		</particle>
 		<particle>
 			<system>utaunt_winterwisp_teamcolor_red</system>
 			<id>3250</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Splendent Snow Festival</name>
+			<name>wspaniały śnieżny festiwal</name>
 		</particle>
 		<particle>
 			<system>utaunt_winterwisp_teamcolor_blue</system>
 			<id>3251</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Splendent Snow Festival</name>
+			<name>wspaniały śnieżny festiwal</name>
 		</particle>
 		<particle>
 			<system>utaunt_winterwisp_purple_parent</system>
 			<id>3252</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Alluring Snow Festival</name>
+			<name>urzekający śnieżny festiwal</name>
 		</particle>
 		<particle>
 			<system>utaunt_winterwisp_green_parent</system>
 			<id>3253</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Mystic Snow Festival</name>
+			<name>mistyczny śnieżny festiwal</name>
 		</particle>
 		<particle>
 			<system>killstreak_eyeglow_4_teamcolor_red</system>

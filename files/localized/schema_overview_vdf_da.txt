@@ -1,7 +1,7 @@
 "result"
 {
 	"status"	"1"
-	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt"
+	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt"
 	"qualities"
 	{
 		"Normal"	"0"
@@ -13167,7 +13167,7 @@ Dræbende slag på brændende spillere giver en hastighedsforøgelse."
 			"id"	"429"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Aegis"
+			"name"	"Himmelsk Ægide"
 		}
 		"412"
 		{
@@ -13175,7 +13175,7 @@ Dræbende slag på brændende spillere giver en hastighedsforøgelse."
 			"id"	"430"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Aegis"
+			"name"	"Himmelsk Ægide"
 		}
 		"413"
 		{
@@ -13183,7 +13183,7 @@ Dræbende slag på brændende spillere giver en hastighedsforøgelse."
 			"id"	"431"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Dial"
+			"name"	"Himmelsk Skive"
 		}
 		"414"
 		{
@@ -13191,7 +13191,7 @@ Dræbende slag på brændende spillere giver en hastighedsforøgelse."
 			"id"	"432"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Gyre"
+			"name"	"Himmelsk Hvirvel"
 		}
 		"415"
 		{
@@ -15040,21 +15040,21 @@ Dræbende slag på brændende spillere giver en hastighedsforøgelse."
 		}
 		"677"
 		{
-			"system"	"utaunt_frost_whirlwind6_teamcolor_red"
+			"system"	"utaunt_frost_whirlwind11_teamcolor_red"
 			"id"	"3246"
 			"attach_to_rootbone"	"0"
 			"name"	"Rivalry Surge"
 		}
 		"678"
 		{
-			"system"	"utaunt_frost_whirlwind6_teamcolor_blue"
+			"system"	"utaunt_frost_whirlwind11_teamcolor_blue"
 			"id"	"3247"
 			"attach_to_rootbone"	"0"
 			"name"	"Rivalry Surge"
 		}
 		"679"
 		{
-			"system"	"utaunt_frost_whirlwind6_aurora_parent"
+			"system"	"utaunt_frost_whirlwind11_aurora_parent"
 			"id"	"3248"
 			"attach_to_rootbone"	"0"
 			"name"	"Boreal Maelstrom"
@@ -15064,7 +15064,7 @@ Dræbende slag på brændende spillere giver en hastighedsforøgelse."
 			"system"	"utaunt_ornamental_orb_parent"
 			"id"	"3249"
 			"attach_to_rootbone"	"0"
-			"name"	"Ornamental Orb"
+			"name"	"Snekugle"
 		}
 		"681"
 		{

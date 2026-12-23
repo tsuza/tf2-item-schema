@@ -1,7 +1,7 @@
 "result"
 {
 	"status"	"1"
-	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt"
+	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt"
 	"qualities"
 	{
 		"Normal"	"0"
@@ -13194,7 +13194,7 @@
 			"id"	"429"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Aegis"
+			"name"	"Орбитальные обороты"
 		}
 		"412"
 		{
@@ -13202,7 +13202,7 @@
 			"id"	"430"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Aegis"
+			"name"	"Орбитальные обороты"
 		}
 		"413"
 		{
@@ -13210,7 +13210,7 @@
 			"id"	"431"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Dial"
+			"name"	"Космическое кружение"
 		}
 		"414"
 		{
@@ -13218,7 +13218,7 @@
 			"id"	"432"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Gyre"
+			"name"	"Вселенское вращение"
 		}
 		"415"
 		{
@@ -13226,7 +13226,7 @@
 			"id"	"433"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Company Gift"
+			"name"	"Подарок от фирмы"
 		}
 		"416"
 		{
@@ -13234,7 +13234,7 @@
 			"id"	"434"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Company Gift"
+			"name"	"Подарок от фирмы"
 		}
 		"417"
 		{
@@ -13242,7 +13242,7 @@
 			"id"	"435"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Fimbulwinter"
+			"name"	"Фимбульветр"
 		}
 		"418"
 		{
@@ -13250,7 +13250,7 @@
 			"id"	"436"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Fimbulwinter"
+			"name"	"Фимбульветр"
 		}
 		"419"
 		{
@@ -13258,7 +13258,7 @@
 			"id"	"437"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Gilded Snowflakes"
+			"name"	"Золочёные снежинки"
 		}
 		"420"
 		{
@@ -13266,7 +13266,7 @@
 			"id"	"438"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Gilded Snowflakes"
+			"name"	"Золочёные снежинки"
 		}
 		"421"
 		{
@@ -13274,7 +13274,7 @@
 			"id"	"439"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Blessed Snowflakes"
+			"name"	"Благословенные снежинки"
 		}
 		"422"
 		{
@@ -15049,77 +15049,77 @@
 			"system"	"utaunt_spiralcool_green_parent"
 			"id"	"3243"
 			"attach_to_rootbone"	"0"
-			"name"	"Hexed Helix"
+			"name"	"Спиритическая спираль"
 		}
 		"675"
 		{
 			"system"	"utaunt_spiralcool_orange_parent"
 			"id"	"3244"
 			"attach_to_rootbone"	"0"
-			"name"	"Twisting Trance"
+			"name"	"Колдовское кружение"
 		}
 		"676"
 		{
 			"system"	"utaunt_spiralcool_purple_parent"
 			"id"	"3245"
 			"attach_to_rootbone"	"0"
-			"name"	"Wicked Whirl"
+			"name"	"Ведьминский вихрь"
 		}
 		"677"
 		{
-			"system"	"utaunt_frost_whirlwind6_teamcolor_red"
+			"system"	"utaunt_frost_whirlwind11_teamcolor_red"
 			"id"	"3246"
 			"attach_to_rootbone"	"0"
-			"name"	"Rivalry Surge"
+			"name"	"Вьюга враждования"
 		}
 		"678"
 		{
-			"system"	"utaunt_frost_whirlwind6_teamcolor_blue"
+			"system"	"utaunt_frost_whirlwind11_teamcolor_blue"
 			"id"	"3247"
 			"attach_to_rootbone"	"0"
-			"name"	"Rivalry Surge"
+			"name"	"Вьюга враждования"
 		}
 		"679"
 		{
-			"system"	"utaunt_frost_whirlwind6_aurora_parent"
+			"system"	"utaunt_frost_whirlwind11_aurora_parent"
 			"id"	"3248"
 			"attach_to_rootbone"	"0"
-			"name"	"Boreal Maelstrom"
+			"name"	"Заполярное завихрение"
 		}
 		"680"
 		{
 			"system"	"utaunt_ornamental_orb_parent"
 			"id"	"3249"
 			"attach_to_rootbone"	"0"
-			"name"	"Ornamental Orb"
+			"name"	"Атмо-сфера праздника"
 		}
 		"681"
 		{
 			"system"	"utaunt_winterwisp_teamcolor_red"
 			"id"	"3250"
 			"attach_to_rootbone"	"0"
-			"name"	"Splendent Snow Festival"
+			"name"	"Блистающий снежный фестиваль"
 		}
 		"682"
 		{
 			"system"	"utaunt_winterwisp_teamcolor_blue"
 			"id"	"3251"
 			"attach_to_rootbone"	"0"
-			"name"	"Splendent Snow Festival"
+			"name"	"Блистающий снежный фестиваль"
 		}
 		"683"
 		{
 			"system"	"utaunt_winterwisp_purple_parent"
 			"id"	"3252"
 			"attach_to_rootbone"	"0"
-			"name"	"Alluring Snow Festival"
+			"name"	"Чарующий снежный фестиваль"
 		}
 		"684"
 		{
 			"system"	"utaunt_winterwisp_green_parent"
 			"id"	"3253"
 			"attach_to_rootbone"	"0"
-			"name"	"Mystic Snow Festival"
+			"name"	"Мистический снежный фестиваль"
 		}
 		"685"
 		{

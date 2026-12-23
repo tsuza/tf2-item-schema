@@ -1,7 +1,7 @@
 {
 	"result": {
 		"status": 1,
-		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt",
+		"items_game_url": "http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt",
 		"qualities": {
 			"Normal": 0,
 			"rarity1": 1,
@@ -13358,19 +13358,19 @@
 				"name": "ウィキッド・ワール"
 			},
 			{
-				"system": "utaunt_frost_whirlwind6_teamcolor_red",
+				"system": "utaunt_frost_whirlwind11_teamcolor_red",
 				"id": 3246,
 				"attach_to_rootbone": false,
 				"name": "ライバルリー・サージ"
 			},
 			{
-				"system": "utaunt_frost_whirlwind6_teamcolor_blue",
+				"system": "utaunt_frost_whirlwind11_teamcolor_blue",
 				"id": 3247,
 				"attach_to_rootbone": false,
 				"name": "ライバルリー・サージ"
 			},
 			{
-				"system": "utaunt_frost_whirlwind6_aurora_parent",
+				"system": "utaunt_frost_whirlwind11_aurora_parent",
 				"id": 3248,
 				"attach_to_rootbone": false,
 				"name": "ボレアル・メイルストローム"

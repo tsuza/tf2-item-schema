@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt</items_game_url>
 	<items>
 		<item>
 			<name>TF_WEAPON_BAT</name>
@@ -14734,7 +14734,7 @@
 			<name>Honcho&apos;s Headgear</name>
 			<defindex>391</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Hat</item_type_name>
+			<item_type_name>#TF_Wearable_Headgear</item_type_name>
 			<item_name>#TF_HonchosHeadgear</item_name>
 			<item_description>#TF_HonchosHeadgear_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -21403,7 +21403,7 @@
 			<name>Wrap Battler</name>
 			<defindex>546</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Hat</item_type_name>
 			<item_name>#TF_Hwn_ScoutHat</item_name>
 			<item_description>#TF_Hwn_ScoutHat_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -21456,7 +21456,7 @@
 			<name>B-ankh!</name>
 			<defindex>547</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Wrap</item_type_name>
+			<item_type_name>#TF_Wearable_Bandages</item_type_name>
 			<item_name>#TF_Hwn_ScoutMisc1</item_name>
 			<item_description>#TF_Hwn_ScoutMisc1_Desc</item_description>
 			<proper_name>false</proper_name>
@@ -22357,7 +22357,7 @@
 			<name>Holy Hunter</name>
 			<defindex>564</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Costume</item_type_name>
+			<item_type_name>#TF_Wearable_Hat</item_type_name>
 			<item_name>#TF_Hwn_SniperHat</item_name>
 			<item_description>#TF_Hwn_SniperHat_Desc</item_description>
 			<proper_name>true</proper_name>
@@ -47697,7 +47697,7 @@
 			<name>The Nabler</name>
 			<defindex>1124</defindex>
 			<item_class>tf_wearable</item_class>
-			<item_type_name>#TF_Wearable_Mask</item_type_name>
+			<item_type_name>#TF_Wearable_RoboticHead</item_type_name>
 			<item_name>#TF_Nabler</item_name>
 			<proper_name>true</proper_name>
 			<item_slot>misc</item_slot>

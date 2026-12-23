@@ -1,7 +1,7 @@
 "result"
 {
 	"status"	"1"
-	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt"
+	"items_game_url"	"http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt"
 	"qualities"
 	{
 		"Normal"	"0"
@@ -12835,7 +12835,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"id"	"387"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Sizzling Aroma"
+			"name"	"Alevli Aroma"
 		}
 		"370"
 		{
@@ -12843,7 +12843,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"id"	"388"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Sizzling Aroma"
+			"name"	"Alevli Aroma"
 		}
 		"371"
 		{
@@ -12851,7 +12851,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"id"	"389"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Toxic Aroma"
+			"name"	"Zehirli Aroma"
 		}
 		"372"
 		{
@@ -12883,7 +12883,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"id"	"393"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Chromatic Blaze"
+			"name"	"Renkli Alev"
 		}
 		"376"
 		{
@@ -12891,7 +12891,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"id"	"394"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Frostfire"
+			"name"	"Buz Ateşi"
 		}
 		"377"
 		{
@@ -12899,7 +12899,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"id"	"395"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Spectrum Inferno"
+			"name"	"Mor Ötesi Alev"
 		}
 		"378"
 		{
@@ -12979,7 +12979,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"id"	"405"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Cryogenic"
+			"name"	"Kriyojenik"
 		}
 		"388"
 		{
@@ -13018,7 +13018,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"id"	"410"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Floral Growth"
+			"name"	"Çiçek Açmış"
 		}
 		"393"
 		{
@@ -13026,7 +13026,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"id"	"411"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Floral Growth"
+			"name"	"Çiçek Açmış"
 		}
 		"394"
 		{
@@ -13170,7 +13170,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"id"	"429"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Aegis"
+			"name"	"Yıldız Kalkanı"
 		}
 		"412"
 		{
@@ -13178,7 +13178,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"id"	"430"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Aegis"
+			"name"	"Yıldız Kalkanı"
 		}
 		"413"
 		{
@@ -13186,7 +13186,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"id"	"431"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Dial"
+			"name"	"Yıldız Kadranı"
 		}
 		"414"
 		{
@@ -13194,7 +13194,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"id"	"432"
 			"attach_to_rootbone"	"1"
 			"attachment"	"unusual"
-			"name"	"Celestial Gyre"
+			"name"	"Yıldız Girdabı"
 		}
 		"415"
 		{
@@ -14829,14 +14829,14 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"system"	"utaunt_burningdesire_green_parent"
 			"id"	"3215"
 			"attach_to_rootbone"	"0"
-			"name"	"Scorching Sensation"
+			"name"	"Kavurucu His"
 		}
 		"647"
 		{
 			"system"	"utaunt_burningdesire_orange_parent"
 			"id"	"3216"
 			"attach_to_rootbone"	"0"
-			"name"	"Burning Sensation"
+			"name"	"Yakıcı His"
 		}
 		"648"
 		{
@@ -15043,21 +15043,21 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 		}
 		"677"
 		{
-			"system"	"utaunt_frost_whirlwind6_teamcolor_red"
+			"system"	"utaunt_frost_whirlwind11_teamcolor_red"
 			"id"	"3246"
 			"attach_to_rootbone"	"0"
 			"name"	"Rivalry Surge"
 		}
 		"678"
 		{
-			"system"	"utaunt_frost_whirlwind6_teamcolor_blue"
+			"system"	"utaunt_frost_whirlwind11_teamcolor_blue"
 			"id"	"3247"
 			"attach_to_rootbone"	"0"
 			"name"	"Rivalry Surge"
 		}
 		"679"
 		{
-			"system"	"utaunt_frost_whirlwind6_aurora_parent"
+			"system"	"utaunt_frost_whirlwind11_aurora_parent"
 			"id"	"3248"
 			"attach_to_rootbone"	"0"
 			"name"	"Boreal Maelstrom"
@@ -15067,7 +15067,7 @@ Bu silahla yanan oyunculara ölüm vuruşu yaparsanız hız bonusu kazanırsın�
 			"system"	"utaunt_ornamental_orb_parent"
 			"id"	"3249"
 			"attach_to_rootbone"	"0"
-			"name"	"Ornamental Orb"
+			"name"	"Süs Küresi"
 		}
 		"681"
 		{

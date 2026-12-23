@@ -2,7 +2,7 @@
 <!DOCTYPE result>
 <result>
 	<status>1</status>
-	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f9367606def397d6c3ff9137f049aea7189321c.txt</items_game_url>
+	<items_game_url>http://media.steampowered.com/apps/440/scripts/items/items_game.9f4cfaedea9f7b331d3811f62a67a0ff6f57cc0e.txt</items_game_url>
 	<qualities>
 		<Normal>0</Normal>
 		<rarity1>1</rarity1>
@@ -11710,77 +11710,77 @@ I colpi fatali inflitti ai giocatori in fiamme forniscono un bonus di velocità.
 			<id>429</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Aegis</name>
+			<name>Egida celeste</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_teamcolor_blue</system>
 			<id>430</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Aegis</name>
+			<name>Egida celeste</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_purple_parent</system>
 			<id>431</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Dial</name>
+			<name>Quadrante celeste</name>
 		</particle>
 		<particle>
 			<system>unusual_celestialdial_green_parent</system>
 			<id>432</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Celestial Gyre</name>
+			<name>Vortice celeste</name>
 		</particle>
 		<particle>
 			<system>unusual_companygift_teamcolor_red</system>
 			<id>433</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Company Gift</name>
+			<name>Regalo aziendale</name>
 		</particle>
 		<particle>
 			<system>unusual_companygift_teamcolor_blue</system>
 			<id>434</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Company Gift</name>
+			<name>Regalo aziendale</name>
 		</particle>
 		<particle>
 			<system>unusual_fimbulwinter_teamcolor_red</system>
 			<id>435</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Fimbulwinter</name>
+			<name>Fimbulinverno</name>
 		</particle>
 		<particle>
 			<system>unusual_fimbulwinter_teamcolor_blue</system>
 			<id>436</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Fimbulwinter</name>
+			<name>Fimbulinverno</name>
 		</particle>
 		<particle>
 			<system>unusual_gildedsnowflakes_teamcolor_red</system>
 			<id>437</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Gilded Snowflakes</name>
+			<name>Fiocchi di neve dorati</name>
 		</particle>
 		<particle>
 			<system>unusual_gildedsnowflakes_teamcolor_blue</system>
 			<id>438</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Gilded Snowflakes</name>
+			<name>Fiocchi di neve dorati</name>
 		</particle>
 		<particle>
 			<system>unusual_gildedsnowflakes_parent_white</system>
 			<id>439</id>
 			<attach_to_rootbone>true</attach_to_rootbone>
 			<attachment>unusual</attachment>
-			<name>Blessed Snowflakes</name>
+			<name>Fiocchi di neve benedetti</name>
 		</particle>
 		<particle>
 			<system>weapon_unusual_hot</system>
@@ -13302,34 +13302,34 @@ I colpi fatali inflitti ai giocatori in fiamme forniscono un bonus di velocità.
 			<system>utaunt_spiralcool_green_parent</system>
 			<id>3243</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Hexed Helix</name>
+			<name>Elica maledetta</name>
 		</particle>
 		<particle>
 			<system>utaunt_spiralcool_orange_parent</system>
 			<id>3244</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Twisting Trance</name>
+			<name>Ipnosi contorta</name>
 		</particle>
 		<particle>
 			<system>utaunt_spiralcool_purple_parent</system>
 			<id>3245</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Wicked Whirl</name>
+			<name>Vortice maligno</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_teamcolor_red</system>
+			<system>utaunt_frost_whirlwind11_teamcolor_red</system>
 			<id>3246</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Rivalry Surge</name>
+			<name>Ondata della rivalità</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_teamcolor_blue</system>
+			<system>utaunt_frost_whirlwind11_teamcolor_blue</system>
 			<id>3247</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
-			<name>Rivalry Surge</name>
+			<name>Ondata della rivalità</name>
 		</particle>
 		<particle>
-			<system>utaunt_frost_whirlwind6_aurora_parent</system>
+			<system>utaunt_frost_whirlwind11_aurora_parent</system>
 			<id>3248</id>
 			<attach_to_rootbone>false</attach_to_rootbone>
 			<name>Boreal Maelstrom</name>
